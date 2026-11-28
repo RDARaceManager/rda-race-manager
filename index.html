@@ -413,7 +413,7 @@
 </dialog>
 <script src="data.js?v=449"></script>
 <script src="rda-push.js?v=6"></script>
-<script src="app.js?v=rda-natale-v2"></script>
+<script src="app.js?v=rda-jolly-2027-v1"></script>
 <script src="car-card.js?v=gt7-1"></script>
 <script>
 
@@ -487,11 +487,7 @@
     decision.querySelector('.decision-copy').append(Object.assign(document.createElement('p'), {textContent:text}));
   }
   document.querySelectorAll('[data-go="race-news"]').forEach(entry => entry.addEventListener('click', () => {
-    root.querySelector('#race-news-front').hidden = false;
-    root.querySelector('#race-news-detail').hidden = true;
-    if (pages.feature) pages.feature.hidden = true;
-    if (pages.extra) pages.extra.hidden = true;
-    if (pages.voice) pages.voice.hidden = true;
+    Object.values(pages).forEach(section => { section.hidden = section !== pages.front; });
   }));
   const pages = {
     front: root.querySelector('#race-news-front'),
@@ -499,68 +495,35 @@
   };
   root.dataset.newsAvailable = 'true';
   const edition = data.raceNewsEdition;
-  if (edition?.eventId === String(race.eventId) && [2, 3, 4, 5].includes(edition.pages?.length) &&
+  if (edition?.eventId === String(race.eventId) && Array.isArray(edition.pages) && edition.pages.length >= 2 &&
       edition.pages.every(page => typeof page === 'string' && /^[A-Za-z0-9+/]+={0,2}$/.test(page))) {
     root.querySelector('header').hidden = true;
-    if (edition.pages.length >= 3) {
-      pages.feature = document.createElement('section');
-      pages.feature.id = 'race-news-feature';
-      pages.feature.hidden = true;
-      pages.detail.before(pages.feature);
-      const controls = document.createElement('div');
-      controls.className = 'news-page-end';
-      for (const destination of ['front', 'detail']) {
-        const button = document.createElement('button');
-        button.type = 'button';
-        button.dataset.newsTurn = destination;
-        controls.append(button);
+    const order = [];
+    const keys = [];
+    edition.pages.forEach((encoded,index) => {
+      const key = index === 0 ? 'front' : edition.pages.length === 2 || index === 2 ? 'detail' : index === 1 ? 'feature' : index === 3 ? 'extra' : index === 4 ? 'voice' : 'edition_' + index;
+      let section = pages[key];
+      if (!section) {
+        section = document.createElement('section');
+        section.id = 'race-news-' + key;
+        pages[key] = section;
+        if (index === 1) pages.detail.before(section); else order[index-1].after(section);
       }
-      pages.feature.append(controls);
-      pages.front.querySelector('[data-news-turn]').dataset.newsTurn = 'feature';
-      pages.detail.querySelector('[data-news-turn]').dataset.newsTurn = 'feature';
-    }
-    if (edition.pages.length >= 4) {
-      pages.extra = document.createElement('section');
-      pages.extra.id = 'race-news-extra';
-      pages.extra.hidden = true;
-      pages.detail.after(pages.extra);
-      const controls = document.createElement('div');
-      controls.className = 'news-page-end';
-      const back = document.createElement('button');
-      back.type = 'button';
-      back.dataset.newsTurn = 'detail';
-      controls.append(back);
-      pages.extra.append(controls);
-      const next = document.createElement('button');
-      next.type = 'button';
-      next.dataset.newsTurn = 'extra';
-      pages.detail.querySelector('.news-page-end').append(next);
-    }
-    if (edition.pages.length === 5) {
-      pages.voice = document.createElement('section');
-      pages.voice.id = 'race-news-voice';
-      pages.voice.hidden = true;
-      pages.extra.after(pages.voice);
-      const controls = document.createElement('div');
-      controls.className = 'news-page-end';
-      const back = document.createElement('button');
-      back.type = 'button';
-      back.dataset.newsTurn = 'extra';
-      controls.append(back);
-      pages.voice.append(controls);
-      const next = document.createElement('button');
-      next.type = 'button';
-      next.dataset.newsTurn = 'voice';
-      pages.extra.querySelector('.news-page-end').append(next);
-    }
-    const order = [pages.front, pages.feature, pages.detail, pages.extra, pages.voice].filter(Boolean);
-    order.forEach((section, index) => {
-      const turn = section.querySelector('.news-page-end');
-      const image = new Image();
-      image.src = 'data:image/jpeg;base64,' + edition.pages[index];
-      image.alt = 'RDA Race News, pagina ' + (index + 1);
+      section.hidden = index !== 0;
+      section.dataset.newsIndex = String(index);
+      const controls = document.createElement('div');controls.className = 'news-page-end';
+      const image = new Image();image.src = 'data:image/jpeg;base64,' + encoded;
+      const title = Array.isArray(edition.pageTitles) ? edition.pageTitles[index] : '';
+      image.alt = 'RDA Race News, pagina ' + (index + 1) + (typeof title === 'string' ? ': ' + title : '');
       image.style.cssText = 'display:block;width:100%;height:auto';
-      section.replaceChildren(image, turn);
+      section.replaceChildren(image,controls);order.push(section);keys.push(key);
+    });
+    order.forEach((section,index) => {
+      const controls = section.querySelector('.news-page-end');
+      for (const destination of [index-1,index+1]) {
+        if (destination < 0 || destination >= order.length) continue;
+        const button = document.createElement('button');button.type = 'button';button.dataset.newsTurn = keys[destination];controls.append(button);
+      }
     });
   }
   function showPage(current, next) {
@@ -573,7 +536,7 @@
   root.querySelectorAll('[data-news-turn]').forEach(button => {
     const current = button.closest('section');
     const next = pages[button.dataset.newsTurn];
-    const forward = current === pages.front || next === pages.voice && current === pages.extra || next === pages.extra && current === pages.detail || (current === pages.feature && next === pages.detail);
+    const forward = current.dataset.newsIndex !== undefined && next.dataset.newsIndex !== undefined ? Number(next.dataset.newsIndex) > Number(current.dataset.newsIndex) : current === pages.front || current === pages.feature && next === pages.detail;
     button.textContent = forward ? 'Afferra e tira ←' : '→ Afferra per tornare';
     let drag = null;
     let ignoreClick = false;
