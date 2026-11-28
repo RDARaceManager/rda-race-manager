@@ -634,7 +634,10 @@ function rdaLicenceCard(d){
   const tile=today
     ?`<button type="button" id="rdaPenaltyToday">${total}<small>Penalità di oggi · Vedi comunicati →</small></button>`
     :`<span>${total}</span>`;
-  return `<h3>Patente RDA</h3><div class="identity-stats"><span>Punti Patente RDA: <b>${points} / 10</b></span>${tile}</div>`;
+  const jy=Number(d.rdaJollyYear);
+  const jolly=Number.isInteger(jy)&&jy>=2027
+    ?`<h3>Jolly tecnico ${rdaEscape(jy)}</h3><div class="identity-stats"><span>${d.rdaJollyActive!==true?'Disponibile dal 1° gennaio 2027':d.rdaJollyAvailable===true?'Disponibile: <b>1 / 1</b>':'Utilizzato: <b>0 / 1</b>'}</span><span>Recupero autorizzato dal CDA · non cumulabile</span></div>`:'';
+  return `<h3>Patente RDA</h3><div class="identity-stats"><span>Punti Patente RDA: <b>${points} / 10</b></span>${tile}</div>${jolly}`;
 }
 
 function rdaPenaltyDate(value){
