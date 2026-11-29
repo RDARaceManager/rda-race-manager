@@ -254,7 +254,7 @@ function rdaCalendarArtwork(year,month){
 }
 function renderCalendar(){
   const races=arr('completedRaces'),future=arr('futureRaces');
-  if(!calendarCursor){const lr=latestRace(),nr=future[0],now=new Date();calendarCursor=nr?{y:nr.year,m:nr.month}:lr?{y:lr.year,m:lr.month}:{y:now.getFullYear(),m:now.getMonth()+1}}
+  if(!calendarCursor){const lr=latestRace(),nr=future[0],now=new Date();calendarCursor=now.getFullYear()===2026&&now.getMonth()===10?{y:2026,m:12}:nr?{y:nr.year,m:nr.month}:lr?{y:lr.year,m:lr.month}:{y:now.getFullYear(),m:now.getMonth()+1}}
   rdaCalendarArtwork(calendarCursor.y,calendarCursor.m);
   $('#monthTitle').textContent=`${months[calendarCursor.m-1]} ${calendarCursor.y}`;$('#calendarYearPill').textContent=calendarCursor.y;
   const first=new Date(Date.UTC(calendarCursor.y,calendarCursor.m-1,1)),days=new Date(Date.UTC(calendarCursor.y,calendarCursor.m,0)).getUTCDate(),prevDays=new Date(Date.UTC(calendarCursor.y,calendarCursor.m-1,0)).getUTCDate(),start=(first.getUTCDay()+6)%7;let html='';
