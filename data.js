@@ -150,6 +150,34 @@ window.RDA_DATA = {
     },
     {
       "pos": 10,
+      "name": "gancio-criptico",
+      "car": "Huracan GT3 '15",
+      "carId": 220,
+      "session": "21:00",
+      "time": "51:22.687",
+      "status": "FINITO",
+      "rdaSeconds": 0,
+      "rdaLastPlace": false,
+      "rdaZeroRanking": false,
+      "rdaLabel": "",
+      "originalTime": ""
+    },
+    {
+      "pos": 11,
+      "name": "Vimdav",
+      "car": "Huracan GT3 '15",
+      "carId": 220,
+      "session": "21:00",
+      "time": "51:22.965",
+      "status": "FINITO",
+      "rdaSeconds": 0,
+      "rdaLastPlace": false,
+      "rdaZeroRanking": false,
+      "rdaLabel": "",
+      "originalTime": ""
+    },
+    {
+      "pos": 12,
       "name": "cambridgino92",
       "car": "Huracan GT3 '15",
       "carId": 220,
@@ -163,7 +191,35 @@ window.RDA_DATA = {
       "originalTime": ""
     },
     {
-      "pos": 11,
+      "pos": 13,
+      "name": "Playaz-136",
+      "car": "Huracan GT3 '15",
+      "carId": 220,
+      "session": "21:00",
+      "time": "51:43.357",
+      "status": "FINITO",
+      "rdaSeconds": 0,
+      "rdaLastPlace": false,
+      "rdaZeroRanking": false,
+      "rdaLabel": "",
+      "originalTime": ""
+    },
+    {
+      "pos": 14,
+      "name": "Squilybrio",
+      "car": "Huracan GT3 '15",
+      "carId": 220,
+      "session": "21:00",
+      "time": "52:02.601",
+      "status": "FINITO",
+      "rdaSeconds": 0,
+      "rdaLastPlace": false,
+      "rdaZeroRanking": false,
+      "rdaLabel": "",
+      "originalTime": ""
+    },
+    {
+      "pos": 15,
       "name": "illibrosnavi",
       "car": "Huracan GT3 '15",
       "carId": 220,
@@ -177,7 +233,7 @@ window.RDA_DATA = {
       "originalTime": ""
     },
     {
-      "pos": 12,
+      "pos": 16,
       "name": "ICIOmnt",
       "car": "Huracan GT3 '15",
       "carId": 220,
@@ -191,7 +247,7 @@ window.RDA_DATA = {
       "originalTime": ""
     },
     {
-      "pos": 13,
+      "pos": 17,
       "name": "VanMike91",
       "car": "Huracan GT3 '15",
       "carId": 220,
@@ -205,7 +261,21 @@ window.RDA_DATA = {
       "originalTime": ""
     },
     {
-      "pos": 14,
+      "pos": 18,
+      "name": "Dom_78_furious",
+      "car": "Huracan GT3 '15",
+      "carId": 220,
+      "session": "21:00",
+      "time": "53:03.343",
+      "status": "FINITO",
+      "rdaSeconds": 0,
+      "rdaLastPlace": false,
+      "rdaZeroRanking": false,
+      "rdaLabel": "",
+      "originalTime": ""
+    },
+    {
+      "pos": 19,
       "name": "luglio88",
       "car": "Huracan GT3 '15",
       "carId": 220,
@@ -219,7 +289,7 @@ window.RDA_DATA = {
       "originalTime": ""
     },
     {
-      "pos": 15,
+      "pos": 20,
       "name": "luigigar89",
       "car": "Huracan GT3 '15",
       "carId": 220,
@@ -233,7 +303,7 @@ window.RDA_DATA = {
       "originalTime": ""
     },
     {
-      "pos": 16,
+      "pos": 21,
       "name": "TeamGood_Nando",
       "car": "Huracan GT3 '15",
       "carId": 220,
@@ -247,7 +317,7 @@ window.RDA_DATA = {
       "originalTime": ""
     },
     {
-      "pos": 17,
+      "pos": 22,
       "name": "Pasky_Alfa",
       "car": "Huracan GT3 '15",
       "carId": 220,
@@ -261,7 +331,7 @@ window.RDA_DATA = {
       "originalTime": ""
     },
     {
-      "pos": 18,
+      "pos": 23,
       "name": "Ivlaisdead",
       "car": "Huracan GT3 '15",
       "carId": 220,
@@ -275,7 +345,7 @@ window.RDA_DATA = {
       "originalTime": ""
     },
     {
-      "pos": 19,
+      "pos": 24,
       "name": "lucap1969",
       "car": "Huracan GT3 '15",
       "carId": 220,
@@ -289,7 +359,21 @@ window.RDA_DATA = {
       "originalTime": ""
     },
     {
-      "pos": 20,
+      "pos": 25,
+      "name": "danilomarika89",
+      "car": "Huracan GT3 '15",
+      "carId": 220,
+      "session": "21:00",
+      "time": "—",
+      "status": "11 giri",
+      "rdaSeconds": 0,
+      "rdaLastPlace": false,
+      "rdaZeroRanking": false,
+      "rdaLabel": "",
+      "originalTime": ""
+    },
+    {
+      "pos": 26,
       "name": "ony89traccia",
       "car": "Huracan GT3 '15",
       "carId": 220,
@@ -303,7 +387,7 @@ window.RDA_DATA = {
       "originalTime": ""
     },
     {
-      "pos": 21,
+      "pos": 27,
       "name": "Knowhere_7",
       "car": "Huracan GT3 '15",
       "carId": 220,
@@ -317,7 +401,7 @@ window.RDA_DATA = {
       "originalTime": ""
     },
     {
-      "pos": 22,
+      "pos": 28,
       "name": "Onmanuel-Btw_09",
       "car": "Huracan GT3 '15",
       "carId": 220,
@@ -354,18 +438,18 @@ window.RDA_DATA = {
     },
     {
       "pos": 5,
+      "name": "gancio-criptico",
+      "pts": 195
+    },
+    {
+      "pos": 6,
       "name": "NICOLACI1966",
       "pts": 185
     },
     {
-      "pos": 6,
+      "pos": 7,
       "name": "forte984riso",
       "pts": 174
-    },
-    {
-      "pos": 7,
-      "name": "gancio-criptico",
-      "pts": 168
     },
     {
       "pos": 8,
@@ -405,7 +489,7 @@ window.RDA_DATA = {
     {
       "pos": 15,
       "name": "cambridgino92",
-      "pts": 89
+      "pts": 84
     },
     {
       "pos": 16,
@@ -414,18 +498,18 @@ window.RDA_DATA = {
     },
     {
       "pos": 17,
-      "name": "luigigar89",
-      "pts": 77
+      "name": "Squilybrio",
+      "pts": 80
     },
     {
       "pos": 18,
-      "name": "xxsiculo96xx",
-      "pts": 69
+      "name": "luigigar89",
+      "pts": 72
     },
     {
       "pos": 19,
-      "name": "luglio88",
-      "pts": 67
+      "name": "xxsiculo96xx",
+      "pts": 69
     },
     {
       "pos": 20,
@@ -434,43 +518,43 @@ window.RDA_DATA = {
     },
     {
       "pos": 21,
-      "name": "illibrosnavi",
-      "pts": 63
-    },
-    {
-      "pos": 22,
-      "name": "Squilybrio",
+      "name": "luglio88",
       "pts": 62
     },
     {
-      "pos": 23,
+      "pos": 22,
       "name": "Caciotta_95",
       "pts": 61
     },
     {
-      "pos": 24,
+      "pos": 23,
       "name": "ony89traccia",
       "pts": 58
     },
     {
-      "pos": 25,
+      "pos": 24,
       "name": "AT29Andrea",
       "pts": 56
     },
     {
-      "pos": 26,
+      "pos": 25,
       "name": "marcoalparco",
       "pts": 56
     },
     {
+      "pos": 26,
+      "name": "Vimdav",
+      "pts": 55
+    },
+    {
       "pos": 27,
-      "name": "Pasky_Alfa",
-      "pts": 53
+      "name": "illibrosnavi",
+      "pts": 54
     },
     {
       "pos": 28,
-      "name": "Ivlaisdead",
-      "pts": 52
+      "name": "Playaz-136",
+      "pts": 54
     },
     {
       "pos": 29,
@@ -479,88 +563,88 @@ window.RDA_DATA = {
     },
     {
       "pos": 30,
+      "name": "Pasky_Alfa",
+      "pts": 48
+    },
+    {
+      "pos": 31,
+      "name": "Ivlaisdead",
+      "pts": 47
+    },
+    {
+      "pos": 32,
       "name": "Cinciripini79",
       "pts": 44
     },
     {
-      "pos": 31,
+      "pos": 33,
       "name": "Daniel_Cesare81",
       "pts": 40
     },
     {
-      "pos": 32,
+      "pos": 34,
       "name": "MikaelDubbio",
       "pts": 38
     },
     {
-      "pos": 33,
-      "name": "ICIOmnt",
-      "pts": 37
-    },
-    {
-      "pos": 34,
+      "pos": 35,
       "name": "Mauri8156",
       "pts": 36
     },
     {
-      "pos": 35,
+      "pos": 36,
       "name": "andrecalimero73",
       "pts": 34
     },
     {
-      "pos": 36,
+      "pos": 37,
       "name": "mezzo_tabacco",
       "pts": 34
     },
     {
-      "pos": 37,
-      "name": "Playaz-136",
-      "pts": 34
-    },
-    {
       "pos": 38,
-      "name": "lucap1969",
-      "pts": 33
-    },
-    {
-      "pos": 39,
       "name": "DOMIX90P",
       "pts": 31
     },
     {
+      "pos": 39,
+      "name": "Dom_78_furious",
+      "pts": 30
+    },
+    {
       "pos": 40,
-      "name": "Vimdav",
+      "name": "ICIOmnt",
       "pts": 30
     },
     {
       "pos": 41,
+      "name": "lucap1969",
+      "pts": 28
+    },
+    {
+      "pos": 42,
       "name": "tony123230",
       "pts": 26
     },
     {
-      "pos": 42,
+      "pos": 43,
       "name": "lamonaca72",
       "pts": 23
     },
     {
-      "pos": 43,
+      "pos": 44,
       "name": "Fantasmino7794",
       "pts": 21
     },
     {
-      "pos": 44,
+      "pos": 45,
       "name": "jnior_billokillo",
       "pts": 21
     },
     {
-      "pos": 45,
-      "name": "VanMike91",
-      "pts": 20
-    },
-    {
       "pos": 46,
-      "name": "Dom_78_furious",
-      "pts": 17
+      "name": "danilomarika89",
+      "pts": 19
     },
     {
       "pos": 47,
@@ -569,23 +653,23 @@ window.RDA_DATA = {
     },
     {
       "pos": 48,
-      "name": "TeamGood_Nando",
-      "pts": 15
+      "name": "VanMike91",
+      "pts": 14
     },
     {
       "pos": 49,
-      "name": "danilomarika89",
-      "pts": 13
-    },
-    {
-      "pos": 50,
       "name": "ERT_G_Ap83",
       "pts": 11
     },
     {
-      "pos": 51,
+      "pos": 50,
       "name": "kakovts",
       "pts": 11
+    },
+    {
+      "pos": 51,
+      "name": "TeamGood_Nando",
+      "pts": 10
     },
     {
       "pos": 52,
@@ -742,12 +826,12 @@ window.RDA_DATA = {
     {
       "pos": 8,
       "name": "gancio-criptico",
-      "elo": 558.31,
-      "ranking": 558.31,
+      "elo": 557.6,
+      "ranking": 557.6,
       "championships": 4,
-      "races": 23,
+      "races": 24,
       "quarterBonus": 0,
-      "rankingBase": 558.31
+      "rankingBase": 557.6
     },
     {
       "pos": 9,
@@ -811,16 +895,6 @@ window.RDA_DATA = {
     },
     {
       "pos": 15,
-      "name": "luigigar89",
-      "elo": 362.32,
-      "ranking": 362.32,
-      "championships": 4,
-      "races": 26,
-      "quarterBonus": 0,
-      "rankingBase": 362.32
-    },
-    {
-      "pos": 16,
       "name": "Onmanuel-Btw_09",
       "elo": 361.47,
       "ranking": 361.47,
@@ -828,6 +902,16 @@ window.RDA_DATA = {
       "races": 27,
       "quarterBonus": 0,
       "rankingBase": 361.47
+    },
+    {
+      "pos": 16,
+      "name": "luigigar89",
+      "elo": 358.75,
+      "ranking": 358.75,
+      "championships": 4,
+      "races": 26,
+      "quarterBonus": 0,
+      "rankingBase": 358.75
     },
     {
       "pos": 17,
@@ -861,16 +945,6 @@ window.RDA_DATA = {
     },
     {
       "pos": 20,
-      "name": "luglio88",
-      "elo": 244.06,
-      "ranking": 244.06,
-      "championships": 4,
-      "races": 25,
-      "quarterBonus": 0,
-      "rankingBase": 244.06
-    },
-    {
-      "pos": 21,
       "name": "UBy20_97",
       "elo": 243.67,
       "ranking": 243.67,
@@ -878,6 +952,16 @@ window.RDA_DATA = {
       "races": 11,
       "quarterBonus": 0,
       "rankingBase": 243.67
+    },
+    {
+      "pos": 21,
+      "name": "luglio88",
+      "elo": 239.9,
+      "ranking": 239.9,
+      "championships": 4,
+      "races": 25,
+      "quarterBonus": 0,
+      "rankingBase": 239.9
     },
     {
       "pos": 22,
@@ -911,16 +995,6 @@ window.RDA_DATA = {
     },
     {
       "pos": 25,
-      "name": "cambridgino92",
-      "elo": 223.69,
-      "ranking": 223.69,
-      "championships": 4,
-      "races": 24,
-      "quarterBonus": 0,
-      "rankingBase": 223.69
-    },
-    {
-      "pos": 26,
       "name": "G-BERNA",
       "elo": 222.92,
       "ranking": 222.92,
@@ -928,6 +1002,16 @@ window.RDA_DATA = {
       "races": 19,
       "quarterBonus": 0,
       "rankingBase": 222.92
+    },
+    {
+      "pos": 26,
+      "name": "cambridgino92",
+      "elo": 220.12,
+      "ranking": 220.12,
+      "championships": 4,
+      "races": 24,
+      "quarterBonus": 0,
+      "rankingBase": 220.12
     },
     {
       "pos": 27,
@@ -942,22 +1026,22 @@ window.RDA_DATA = {
     {
       "pos": 28,
       "name": "Squilybrio",
-      "elo": 212.62,
-      "ranking": 212.62,
+      "elo": 218.1,
+      "ranking": 218.1,
       "championships": 4,
-      "races": 22,
+      "races": 23,
       "quarterBonus": 0,
-      "rankingBase": 212.62
+      "rankingBase": 218.1
     },
     {
       "pos": 29,
       "name": "illibrosnavi",
-      "elo": 211.67,
-      "ranking": 211.67,
+      "elo": 204.17,
+      "ranking": 204.17,
       "championships": 4,
       "races": 22,
       "quarterBonus": 0,
-      "rankingBase": 211.67
+      "rankingBase": 204.17
     },
     {
       "pos": 30,
@@ -981,16 +1065,26 @@ window.RDA_DATA = {
     },
     {
       "pos": 32,
-      "name": "Ivlaisdead",
-      "elo": 169.75,
-      "ranking": 169.75,
+      "name": "Playaz-136",
+      "elo": 172.08,
+      "ranking": 172.08,
       "championships": 3,
-      "races": 13,
+      "races": 11,
       "quarterBonus": 0,
-      "rankingBase": 169.75
+      "rankingBase": 172.08
     },
     {
       "pos": 33,
+      "name": "Ivlaisdead",
+      "elo": 164.75,
+      "ranking": 164.75,
+      "championships": 3,
+      "races": 13,
+      "quarterBonus": 0,
+      "rankingBase": 164.75
+    },
+    {
+      "pos": 34,
       "name": "familydidoschy",
       "elo": 163.75,
       "ranking": 163.75,
@@ -998,16 +1092,6 @@ window.RDA_DATA = {
       "races": 4,
       "quarterBonus": 0,
       "rankingBase": 163.75
-    },
-    {
-      "pos": 34,
-      "name": "Playaz-136",
-      "elo": 161.25,
-      "ranking": 161.25,
-      "championships": 3,
-      "races": 10,
-      "quarterBonus": 0,
-      "rankingBase": 161.25
     },
     {
       "pos": 35,
@@ -1061,16 +1145,6 @@ window.RDA_DATA = {
     },
     {
       "pos": 40,
-      "name": "Pasky_Alfa",
-      "elo": 144.63,
-      "ranking": 144.63,
-      "championships": 4,
-      "races": 26,
-      "quarterBonus": 0,
-      "rankingBase": 144.63
-    },
-    {
-      "pos": 41,
       "name": "ghostman_79",
       "elo": 142.5,
       "ranking": 142.5,
@@ -1078,6 +1152,16 @@ window.RDA_DATA = {
       "races": 4,
       "quarterBonus": 0,
       "rankingBase": 142.5
+    },
+    {
+      "pos": 41,
+      "name": "Pasky_Alfa",
+      "elo": 141.06,
+      "ranking": 141.06,
+      "championships": 4,
+      "races": 26,
+      "quarterBonus": 0,
+      "rankingBase": 141.06
     },
     {
       "pos": 42,
@@ -1102,12 +1186,12 @@ window.RDA_DATA = {
     {
       "pos": 44,
       "name": "Dom_78_furious",
-      "elo": 106.67,
-      "ranking": 106.67,
+      "elo": 115.83,
+      "ranking": 115.83,
       "championships": 3,
-      "races": 9,
+      "races": 10,
       "quarterBonus": 0,
-      "rankingBase": 106.67
+      "rankingBase": 115.83
     },
     {
       "pos": 45,
@@ -1131,16 +1215,6 @@ window.RDA_DATA = {
     },
     {
       "pos": 47,
-      "name": "ICIOmnt",
-      "elo": 74.25,
-      "ranking": 74.25,
-      "championships": 3,
-      "races": 12,
-      "quarterBonus": 0,
-      "rankingBase": 74.25
-    },
-    {
-      "pos": 48,
       "name": "Cinciripini79",
       "elo": 73.33,
       "ranking": 73.33,
@@ -1150,14 +1224,24 @@ window.RDA_DATA = {
       "rankingBase": 73.33
     },
     {
-      "pos": 49,
+      "pos": 48,
       "name": "danilomarika89",
-      "elo": 65.62,
-      "ranking": 65.62,
+      "elo": 68.38,
+      "ranking": 68.38,
       "championships": 3,
-      "races": 18,
+      "races": 19,
       "quarterBonus": 0,
-      "rankingBase": 65.62
+      "rankingBase": 68.38
+    },
+    {
+      "pos": 49,
+      "name": "ICIOmnt",
+      "elo": 65.5,
+      "ranking": 65.5,
+      "championships": 3,
+      "races": 12,
+      "quarterBonus": 0,
+      "rankingBase": 65.5
     },
     {
       "pos": 50,
@@ -1172,12 +1256,12 @@ window.RDA_DATA = {
     {
       "pos": 51,
       "name": "lucap1969",
-      "elo": 46.25,
-      "ranking": 46.25,
+      "elo": 40.0,
+      "ranking": 40.0,
       "championships": 2,
       "races": 8,
       "quarterBonus": 0,
-      "rankingBase": 46.25
+      "rankingBase": 40.0
     },
     {
       "pos": 52,
@@ -1574,11 +1658,11 @@ window.RDA_DATA = {
     },
     {
       "name": "gancio-criptico",
-      "races": 24,
+      "races": 25,
       "wins": 1,
       "podiums": 2,
-      "elo": 558.31,
-      "ranking": 558.31,
+      "elo": 557.6,
+      "ranking": 557.6,
       "driver_id": 21,
       "psn": "",
       "nicknameSecondary": "Davide 76",
@@ -1592,7 +1676,7 @@ window.RDA_DATA = {
       "rdaJollyAvailable": false,
       "rdaJollyUsedAt": null,
       "quarterBonus": 0,
-      "rankingBase": 558.31
+      "rankingBase": 557.6
     },
     {
       "name": "MMRT_CERQUI83",
@@ -1763,28 +1847,6 @@ window.RDA_DATA = {
       "rankingBase": 399.0
     },
     {
-      "name": "luigigar89",
-      "races": 34,
-      "wins": 0,
-      "podiums": 1,
-      "elo": 362.32,
-      "ranking": 362.32,
-      "driver_id": 183,
-      "psn": "luigigar89",
-      "nicknameSecondary": "LGX_29",
-      "nicknameRacing": "",
-      "titles": [],
-      "championshipPodiums": [],
-      "rdaLicencePoints": 10,
-      "rdaPenaltyCount": 0,
-      "rdaJollyYear": 2027,
-      "rdaJollyActive": false,
-      "rdaJollyAvailable": false,
-      "rdaJollyUsedAt": null,
-      "quarterBonus": 0,
-      "rankingBase": 362.32
-    },
-    {
       "name": "Onmanuel-Btw_09",
       "races": 85,
       "wins": 0,
@@ -1805,6 +1867,28 @@ window.RDA_DATA = {
       "rdaJollyUsedAt": null,
       "quarterBonus": 0,
       "rankingBase": 361.47
+    },
+    {
+      "name": "luigigar89",
+      "races": 34,
+      "wins": 0,
+      "podiums": 1,
+      "elo": 358.75,
+      "ranking": 358.75,
+      "driver_id": 183,
+      "psn": "luigigar89",
+      "nicknameSecondary": "LGX_29",
+      "nicknameRacing": "",
+      "titles": [],
+      "championshipPodiums": [],
+      "rdaLicencePoints": 10,
+      "rdaPenaltyCount": 0,
+      "rdaJollyYear": 2027,
+      "rdaJollyActive": false,
+      "rdaJollyAvailable": false,
+      "rdaJollyUsedAt": null,
+      "quarterBonus": 0,
+      "rankingBase": 358.75
     },
     {
       "name": "xxsiculo96xx",
@@ -1873,29 +1957,6 @@ window.RDA_DATA = {
       "rankingBase": 263.33
     },
     {
-      "name": "luglio88",
-      "races": 74,
-      "wins": 0,
-      "podiums": 1,
-      "elo": 244.06,
-      "ranking": 244.06,
-      "driver_id": 30,
-      "psn": "luglio 88",
-      "nicknameSecondary": "Luglio 88",
-      "nicknameRacing": "",
-      "titles": [],
-      "championshipPodiums": [],
-      "rdaLicencePoints": 10,
-      "rdaPenaltyCount": 2,
-      "rdaJollyYear": 2027,
-      "rdaJollyActive": false,
-      "rdaJollyAvailable": false,
-      "rdaJollyUsedAt": null,
-      "rdaLatestPenaltyAt": "2026-10-18T08:03:26+00:00",
-      "quarterBonus": 0,
-      "rankingBase": 244.06
-    },
-    {
       "name": "UBy20_97",
       "races": 13,
       "wins": 3,
@@ -1916,6 +1977,29 @@ window.RDA_DATA = {
       "rdaJollyUsedAt": null,
       "quarterBonus": 0,
       "rankingBase": 243.67
+    },
+    {
+      "name": "luglio88",
+      "races": 74,
+      "wins": 0,
+      "podiums": 1,
+      "elo": 239.9,
+      "ranking": 239.9,
+      "driver_id": 30,
+      "psn": "luglio 88",
+      "nicknameSecondary": "Luglio 88",
+      "nicknameRacing": "",
+      "titles": [],
+      "championshipPodiums": [],
+      "rdaLicencePoints": 10,
+      "rdaPenaltyCount": 2,
+      "rdaJollyYear": 2027,
+      "rdaJollyActive": false,
+      "rdaJollyAvailable": false,
+      "rdaJollyUsedAt": null,
+      "rdaLatestPenaltyAt": "2026-10-18T08:03:26+00:00",
+      "quarterBonus": 0,
+      "rankingBase": 239.9
     },
     {
       "name": "blmta73",
@@ -1985,28 +2069,6 @@ window.RDA_DATA = {
       "rankingBase": 231.88
     },
     {
-      "name": "cambridgino92",
-      "races": 30,
-      "wins": 0,
-      "podiums": 0,
-      "elo": 223.69,
-      "ranking": 223.69,
-      "driver_id": 187,
-      "psn": "cambridgino92",
-      "nicknameSecondary": "JackX19",
-      "nicknameRacing": "",
-      "titles": [],
-      "championshipPodiums": [],
-      "rdaLicencePoints": 10,
-      "rdaPenaltyCount": 0,
-      "rdaJollyYear": 2027,
-      "rdaJollyActive": false,
-      "rdaJollyAvailable": false,
-      "rdaJollyUsedAt": null,
-      "quarterBonus": 0,
-      "rankingBase": 223.69
-    },
-    {
       "name": "G-BERNA",
       "races": 63,
       "wins": 0,
@@ -2034,6 +2096,28 @@ window.RDA_DATA = {
       "rdaJollyUsedAt": null,
       "quarterBonus": 0,
       "rankingBase": 222.92
+    },
+    {
+      "name": "cambridgino92",
+      "races": 30,
+      "wins": 0,
+      "podiums": 0,
+      "elo": 220.12,
+      "ranking": 220.12,
+      "driver_id": 187,
+      "psn": "cambridgino92",
+      "nicknameSecondary": "JackX19",
+      "nicknameRacing": "",
+      "titles": [],
+      "championshipPodiums": [],
+      "rdaLicencePoints": 10,
+      "rdaPenaltyCount": 0,
+      "rdaJollyYear": 2027,
+      "rdaJollyActive": false,
+      "rdaJollyAvailable": false,
+      "rdaJollyUsedAt": null,
+      "quarterBonus": 0,
+      "rankingBase": 220.12
     },
     {
       "name": "Svenom_21",
@@ -2091,11 +2175,11 @@ window.RDA_DATA = {
     },
     {
       "name": "Squilybrio",
-      "races": 41,
+      "races": 42,
       "wins": 0,
       "podiums": 0,
-      "elo": 212.62,
-      "ranking": 212.62,
+      "elo": 218.1,
+      "ranking": 218.1,
       "driver_id": 46,
       "psn": "Squilybrio",
       "nicknameSecondary": "Gabriele",
@@ -2109,15 +2193,15 @@ window.RDA_DATA = {
       "rdaJollyAvailable": false,
       "rdaJollyUsedAt": null,
       "quarterBonus": 0,
-      "rankingBase": 212.62
+      "rankingBase": 218.1
     },
     {
       "name": "illibrosnavi",
       "races": 57,
       "wins": 0,
       "podiums": 1,
-      "elo": 211.67,
-      "ranking": 211.67,
+      "elo": 204.17,
+      "ranking": 204.17,
       "driver_id": 41,
       "psn": "",
       "nicknameSecondary": "Billion@ire",
@@ -2132,7 +2216,7 @@ window.RDA_DATA = {
       "rdaJollyUsedAt": null,
       "rdaLatestPenaltyAt": "2026-11-13T11:39:19+00:00",
       "quarterBonus": 0,
-      "rankingBase": 211.67
+      "rankingBase": 204.17
     },
     {
       "name": "sorgialon",
@@ -2180,12 +2264,34 @@ window.RDA_DATA = {
       "rankingBase": 190.0
     },
     {
+      "name": "Playaz-136",
+      "races": 13,
+      "wins": 0,
+      "podiums": 0,
+      "elo": 172.08,
+      "ranking": 172.08,
+      "driver_id": 213,
+      "psn": "",
+      "nicknameSecondary": "",
+      "nicknameRacing": "",
+      "titles": [],
+      "championshipPodiums": [],
+      "rdaLicencePoints": 10,
+      "rdaPenaltyCount": 0,
+      "rdaJollyYear": 2027,
+      "rdaJollyActive": false,
+      "rdaJollyAvailable": false,
+      "rdaJollyUsedAt": null,
+      "quarterBonus": 0,
+      "rankingBase": 172.08
+    },
+    {
       "name": "Ivlaisdead",
       "races": 47,
       "wins": 0,
       "podiums": 0,
-      "elo": 169.75,
-      "ranking": 169.75,
+      "elo": 164.75,
+      "ranking": 164.75,
       "driver_id": 179,
       "psn": "Ivlai",
       "nicknameSecondary": "Ivlaisdead",
@@ -2200,7 +2306,7 @@ window.RDA_DATA = {
       "rdaJollyUsedAt": null,
       "rdaLatestPenaltyAt": "2026-11-15T12:44:01+00:00",
       "quarterBonus": 0,
-      "rankingBase": 169.75
+      "rankingBase": 164.75
     },
     {
       "name": "familydidoschy",
@@ -2225,30 +2331,8 @@ window.RDA_DATA = {
       "rankingBase": 163.75
     },
     {
-      "name": "Playaz-136",
-      "races": 12,
-      "wins": 0,
-      "podiums": 0,
-      "elo": 161.25,
-      "ranking": 161.25,
-      "driver_id": 213,
-      "psn": "",
-      "nicknameSecondary": "",
-      "nicknameRacing": "",
-      "titles": [],
-      "championshipPodiums": [],
-      "rdaLicencePoints": 10,
-      "rdaPenaltyCount": 0,
-      "rdaJollyYear": 2027,
-      "rdaJollyActive": false,
-      "rdaJollyAvailable": false,
-      "rdaJollyUsedAt": null,
-      "quarterBonus": 0,
-      "rankingBase": 161.25
-    },
-    {
       "name": "Vimdav",
-      "races": 73,
+      "races": 74,
       "wins": 0,
       "podiums": 2,
       "elo": 156.4,
@@ -2357,28 +2441,6 @@ window.RDA_DATA = {
       "rankingBase": 147.5
     },
     {
-      "name": "Pasky_Alfa",
-      "races": 76,
-      "wins": 0,
-      "podiums": 0,
-      "elo": 144.63,
-      "ranking": 144.63,
-      "driver_id": 43,
-      "psn": "pasky-alfa",
-      "nicknameSecondary": "Pasky",
-      "nicknameRacing": "",
-      "titles": [],
-      "championshipPodiums": [],
-      "rdaLicencePoints": 10,
-      "rdaPenaltyCount": 0,
-      "rdaJollyYear": 2027,
-      "rdaJollyActive": false,
-      "rdaJollyAvailable": false,
-      "rdaJollyUsedAt": null,
-      "quarterBonus": 0,
-      "rankingBase": 144.63
-    },
-    {
       "name": "ghostman_79",
       "races": 16,
       "wins": 0,
@@ -2399,6 +2461,28 @@ window.RDA_DATA = {
       "rdaJollyUsedAt": null,
       "quarterBonus": 0,
       "rankingBase": 142.5
+    },
+    {
+      "name": "Pasky_Alfa",
+      "races": 76,
+      "wins": 0,
+      "podiums": 0,
+      "elo": 141.06,
+      "ranking": 141.06,
+      "driver_id": 43,
+      "psn": "pasky-alfa",
+      "nicknameSecondary": "Pasky",
+      "nicknameRacing": "",
+      "titles": [],
+      "championshipPodiums": [],
+      "rdaLicencePoints": 10,
+      "rdaPenaltyCount": 0,
+      "rdaJollyYear": 2027,
+      "rdaJollyActive": false,
+      "rdaJollyAvailable": false,
+      "rdaJollyUsedAt": null,
+      "quarterBonus": 0,
+      "rankingBase": 141.06
     },
     {
       "name": "kakovts",
@@ -2446,11 +2530,11 @@ window.RDA_DATA = {
     },
     {
       "name": "Dom_78_furious",
-      "races": 33,
+      "races": 34,
       "wins": 0,
       "podiums": 0,
-      "elo": 106.67,
-      "ranking": 106.67,
+      "elo": 115.83,
+      "ranking": 115.83,
       "driver_id": 74,
       "psn": "",
       "nicknameSecondary": "",
@@ -2464,7 +2548,7 @@ window.RDA_DATA = {
       "rdaJollyAvailable": false,
       "rdaJollyUsedAt": null,
       "quarterBonus": 0,
-      "rankingBase": 106.67
+      "rankingBase": 115.83
     },
     {
       "name": "marcoalparco",
@@ -2511,28 +2595,6 @@ window.RDA_DATA = {
       "rankingBase": 85.21
     },
     {
-      "name": "ICIOmnt",
-      "races": 43,
-      "wins": 0,
-      "podiums": 0,
-      "elo": 74.25,
-      "ranking": 74.25,
-      "driver_id": 66,
-      "psn": "Iciomnt",
-      "nicknameSecondary": "ICIO'-'",
-      "nicknameRacing": "",
-      "titles": [],
-      "championshipPodiums": [],
-      "rdaLicencePoints": 10,
-      "rdaPenaltyCount": 0,
-      "rdaJollyYear": 2027,
-      "rdaJollyActive": false,
-      "rdaJollyAvailable": false,
-      "rdaJollyUsedAt": null,
-      "quarterBonus": 0,
-      "rankingBase": 74.25
-    },
-    {
       "name": "Cinciripini79",
       "races": 25,
       "wins": 2,
@@ -2556,11 +2618,11 @@ window.RDA_DATA = {
     },
     {
       "name": "danilomarika89",
-      "races": 58,
+      "races": 59,
       "wins": 0,
       "podiums": 0,
-      "elo": 65.62,
-      "ranking": 65.62,
+      "elo": 68.38,
+      "ranking": 68.38,
       "driver_id": 80,
       "psn": "danilomarika89",
       "nicknameSecondary": "Danilokush",
@@ -2574,7 +2636,29 @@ window.RDA_DATA = {
       "rdaJollyAvailable": false,
       "rdaJollyUsedAt": null,
       "quarterBonus": 0,
-      "rankingBase": 65.62
+      "rankingBase": 68.38
+    },
+    {
+      "name": "ICIOmnt",
+      "races": 43,
+      "wins": 0,
+      "podiums": 0,
+      "elo": 65.5,
+      "ranking": 65.5,
+      "driver_id": 66,
+      "psn": "Iciomnt",
+      "nicknameSecondary": "ICIO'-'",
+      "nicknameRacing": "",
+      "titles": [],
+      "championshipPodiums": [],
+      "rdaLicencePoints": 10,
+      "rdaPenaltyCount": 0,
+      "rdaJollyYear": 2027,
+      "rdaJollyActive": false,
+      "rdaJollyAvailable": false,
+      "rdaJollyUsedAt": null,
+      "quarterBonus": 0,
+      "rankingBase": 65.5
     },
     {
       "name": "DOMIX90P",
@@ -2603,8 +2687,8 @@ window.RDA_DATA = {
       "races": 29,
       "wins": 0,
       "podiums": 0,
-      "elo": 46.25,
-      "ranking": 46.25,
+      "elo": 40.0,
+      "ranking": 40.0,
       "driver_id": 146,
       "psn": "lucap1969",
       "nicknameSecondary": "TRC_BARAKINO69",
@@ -2618,7 +2702,7 @@ window.RDA_DATA = {
       "rdaJollyAvailable": false,
       "rdaJollyUsedAt": null,
       "quarterBonus": 0,
-      "rankingBase": 46.25
+      "rankingBase": 40.0
     },
     {
       "name": "Aktarus1970",
@@ -6279,12 +6363,12 @@ window.RDA_DATA = {
     {
       "pos": 8,
       "name": "gancio-criptico",
-      "elo": 558.31,
-      "ranking": 558.31,
+      "elo": 557.6,
+      "ranking": 557.6,
       "championships": 4,
-      "races": 23,
+      "races": 24,
       "quarterBonus": 0,
-      "rankingBase": 558.31
+      "rankingBase": 557.6
     },
     {
       "pos": 9,
@@ -6348,16 +6432,6 @@ window.RDA_DATA = {
     },
     {
       "pos": 15,
-      "name": "luigigar89",
-      "elo": 362.32,
-      "ranking": 362.32,
-      "championships": 4,
-      "races": 26,
-      "quarterBonus": 0,
-      "rankingBase": 362.32
-    },
-    {
-      "pos": 16,
       "name": "Onmanuel-Btw_09",
       "elo": 361.47,
       "ranking": 361.47,
@@ -6365,6 +6439,16 @@ window.RDA_DATA = {
       "races": 27,
       "quarterBonus": 0,
       "rankingBase": 361.47
+    },
+    {
+      "pos": 16,
+      "name": "luigigar89",
+      "elo": 358.75,
+      "ranking": 358.75,
+      "championships": 4,
+      "races": 26,
+      "quarterBonus": 0,
+      "rankingBase": 358.75
     },
     {
       "pos": 17,
@@ -6398,16 +6482,6 @@ window.RDA_DATA = {
     },
     {
       "pos": 20,
-      "name": "luglio88",
-      "elo": 244.06,
-      "ranking": 244.06,
-      "championships": 4,
-      "races": 25,
-      "quarterBonus": 0,
-      "rankingBase": 244.06
-    },
-    {
-      "pos": 21,
       "name": "UBy20_97",
       "elo": 243.67,
       "ranking": 243.67,
@@ -6415,6 +6489,16 @@ window.RDA_DATA = {
       "races": 11,
       "quarterBonus": 0,
       "rankingBase": 243.67
+    },
+    {
+      "pos": 21,
+      "name": "luglio88",
+      "elo": 239.9,
+      "ranking": 239.9,
+      "championships": 4,
+      "races": 25,
+      "quarterBonus": 0,
+      "rankingBase": 239.9
     },
     {
       "pos": 22,
@@ -6448,16 +6532,6 @@ window.RDA_DATA = {
     },
     {
       "pos": 25,
-      "name": "cambridgino92",
-      "elo": 223.69,
-      "ranking": 223.69,
-      "championships": 4,
-      "races": 24,
-      "quarterBonus": 0,
-      "rankingBase": 223.69
-    },
-    {
-      "pos": 26,
       "name": "G-BERNA",
       "elo": 222.92,
       "ranking": 222.92,
@@ -6465,6 +6539,16 @@ window.RDA_DATA = {
       "races": 19,
       "quarterBonus": 0,
       "rankingBase": 222.92
+    },
+    {
+      "pos": 26,
+      "name": "cambridgino92",
+      "elo": 220.12,
+      "ranking": 220.12,
+      "championships": 4,
+      "races": 24,
+      "quarterBonus": 0,
+      "rankingBase": 220.12
     },
     {
       "pos": 27,
@@ -6479,22 +6563,22 @@ window.RDA_DATA = {
     {
       "pos": 28,
       "name": "Squilybrio",
-      "elo": 212.62,
-      "ranking": 212.62,
+      "elo": 218.1,
+      "ranking": 218.1,
       "championships": 4,
-      "races": 22,
+      "races": 23,
       "quarterBonus": 0,
-      "rankingBase": 212.62
+      "rankingBase": 218.1
     },
     {
       "pos": 29,
       "name": "illibrosnavi",
-      "elo": 211.67,
-      "ranking": 211.67,
+      "elo": 204.17,
+      "ranking": 204.17,
       "championships": 4,
       "races": 22,
       "quarterBonus": 0,
-      "rankingBase": 211.67
+      "rankingBase": 204.17
     },
     {
       "pos": 30,
@@ -6518,16 +6602,26 @@ window.RDA_DATA = {
     },
     {
       "pos": 32,
-      "name": "Ivlaisdead",
-      "elo": 169.75,
-      "ranking": 169.75,
+      "name": "Playaz-136",
+      "elo": 172.08,
+      "ranking": 172.08,
       "championships": 3,
-      "races": 13,
+      "races": 11,
       "quarterBonus": 0,
-      "rankingBase": 169.75
+      "rankingBase": 172.08
     },
     {
       "pos": 33,
+      "name": "Ivlaisdead",
+      "elo": 164.75,
+      "ranking": 164.75,
+      "championships": 3,
+      "races": 13,
+      "quarterBonus": 0,
+      "rankingBase": 164.75
+    },
+    {
+      "pos": 34,
       "name": "familydidoschy",
       "elo": 163.75,
       "ranking": 163.75,
@@ -6535,16 +6629,6 @@ window.RDA_DATA = {
       "races": 4,
       "quarterBonus": 0,
       "rankingBase": 163.75
-    },
-    {
-      "pos": 34,
-      "name": "Playaz-136",
-      "elo": 161.25,
-      "ranking": 161.25,
-      "championships": 3,
-      "races": 10,
-      "quarterBonus": 0,
-      "rankingBase": 161.25
     },
     {
       "pos": 35,
@@ -6598,16 +6682,6 @@ window.RDA_DATA = {
     },
     {
       "pos": 40,
-      "name": "Pasky_Alfa",
-      "elo": 144.63,
-      "ranking": 144.63,
-      "championships": 4,
-      "races": 26,
-      "quarterBonus": 0,
-      "rankingBase": 144.63
-    },
-    {
-      "pos": 41,
       "name": "ghostman_79",
       "elo": 142.5,
       "ranking": 142.5,
@@ -6615,6 +6689,16 @@ window.RDA_DATA = {
       "races": 4,
       "quarterBonus": 0,
       "rankingBase": 142.5
+    },
+    {
+      "pos": 41,
+      "name": "Pasky_Alfa",
+      "elo": 141.06,
+      "ranking": 141.06,
+      "championships": 4,
+      "races": 26,
+      "quarterBonus": 0,
+      "rankingBase": 141.06
     },
     {
       "pos": 42,
@@ -6639,12 +6723,12 @@ window.RDA_DATA = {
     {
       "pos": 44,
       "name": "Dom_78_furious",
-      "elo": 106.67,
-      "ranking": 106.67,
+      "elo": 115.83,
+      "ranking": 115.83,
       "championships": 3,
-      "races": 9,
+      "races": 10,
       "quarterBonus": 0,
-      "rankingBase": 106.67
+      "rankingBase": 115.83
     },
     {
       "pos": 45,
@@ -6668,16 +6752,6 @@ window.RDA_DATA = {
     },
     {
       "pos": 47,
-      "name": "ICIOmnt",
-      "elo": 74.25,
-      "ranking": 74.25,
-      "championships": 3,
-      "races": 12,
-      "quarterBonus": 0,
-      "rankingBase": 74.25
-    },
-    {
-      "pos": 48,
       "name": "Cinciripini79",
       "elo": 73.33,
       "ranking": 73.33,
@@ -6687,14 +6761,24 @@ window.RDA_DATA = {
       "rankingBase": 73.33
     },
     {
-      "pos": 49,
+      "pos": 48,
       "name": "danilomarika89",
-      "elo": 65.62,
-      "ranking": 65.62,
+      "elo": 68.38,
+      "ranking": 68.38,
       "championships": 3,
-      "races": 18,
+      "races": 19,
       "quarterBonus": 0,
-      "rankingBase": 65.62
+      "rankingBase": 68.38
+    },
+    {
+      "pos": 49,
+      "name": "ICIOmnt",
+      "elo": 65.5,
+      "ranking": 65.5,
+      "championships": 3,
+      "races": 12,
+      "quarterBonus": 0,
+      "rankingBase": 65.5
     },
     {
       "pos": 50,
@@ -6709,12 +6793,12 @@ window.RDA_DATA = {
     {
       "pos": 51,
       "name": "lucap1969",
-      "elo": 46.25,
-      "ranking": 46.25,
+      "elo": 40.0,
+      "ranking": 40.0,
       "championships": 2,
       "races": 8,
       "quarterBonus": 0,
-      "rankingBase": 46.25
+      "rankingBase": 40.0
     },
     {
       "pos": 52,
@@ -8292,6 +8376,14 @@ window.RDA_DATA = {
         },
         {
           "pos": 5,
+          "name": "gancio-criptico",
+          "pts": 195,
+          "races": 7,
+          "wins": 0,
+          "podiums": 1
+        },
+        {
+          "pos": 6,
           "name": "NICOLACI1966",
           "pts": 185,
           "races": 7,
@@ -8299,20 +8391,12 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 6,
+          "pos": 7,
           "name": "forte984riso",
           "pts": 174,
           "races": 4,
           "wins": 1,
           "podiums": 3
-        },
-        {
-          "pos": 7,
-          "name": "gancio-criptico",
-          "pts": 168,
-          "races": 6,
-          "wins": 0,
-          "podiums": 1
         },
         {
           "pos": 8,
@@ -8373,7 +8457,7 @@ window.RDA_DATA = {
         {
           "pos": 15,
           "name": "cambridgino92",
-          "pts": 89,
+          "pts": 84,
           "races": 7,
           "wins": 0,
           "podiums": 0
@@ -8388,25 +8472,25 @@ window.RDA_DATA = {
         },
         {
           "pos": 17,
-          "name": "luigigar89",
-          "pts": 77,
+          "name": "Squilybrio",
+          "pts": 80,
           "races": 7,
           "wins": 0,
           "podiums": 0
         },
         {
           "pos": 18,
-          "name": "xxsiculo96xx",
-          "pts": 69,
-          "races": 3,
+          "name": "luigigar89",
+          "pts": 72,
+          "races": 7,
           "wins": 0,
           "podiums": 0
         },
         {
           "pos": 19,
-          "name": "luglio88",
-          "pts": 67,
-          "races": 6,
+          "name": "xxsiculo96xx",
+          "pts": 69,
+          "races": 3,
           "wins": 0,
           "podiums": 0
         },
@@ -8420,22 +8504,14 @@ window.RDA_DATA = {
         },
         {
           "pos": 21,
-          "name": "illibrosnavi",
-          "pts": 63,
-          "races": 6,
-          "wins": 0,
-          "podiums": 0
-        },
-        {
-          "pos": 22,
-          "name": "Squilybrio",
+          "name": "luglio88",
           "pts": 62,
           "races": 6,
           "wins": 0,
           "podiums": 0
         },
         {
-          "pos": 23,
+          "pos": 22,
           "name": "Caciotta_95",
           "pts": 61,
           "races": 3,
@@ -8443,7 +8519,7 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 24,
+          "pos": 23,
           "name": "ony89traccia",
           "pts": 58,
           "races": 7,
@@ -8451,7 +8527,7 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 25,
+          "pos": 24,
           "name": "AT29Andrea",
           "pts": 56,
           "races": 5,
@@ -8459,7 +8535,7 @@ window.RDA_DATA = {
           "podiums": 1
         },
         {
-          "pos": 26,
+          "pos": 25,
           "name": "marcoalparco",
           "pts": 56,
           "races": 3,
@@ -8467,18 +8543,26 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
+          "pos": 26,
+          "name": "Vimdav",
+          "pts": 55,
+          "races": 2,
+          "wins": 0,
+          "podiums": 0
+        },
+        {
           "pos": 27,
-          "name": "Pasky_Alfa",
-          "pts": 53,
-          "races": 7,
+          "name": "illibrosnavi",
+          "pts": 54,
+          "races": 6,
           "wins": 0,
           "podiums": 0
         },
         {
           "pos": 28,
-          "name": "Ivlaisdead",
-          "pts": 52,
-          "races": 5,
+          "name": "Playaz-136",
+          "pts": 54,
+          "races": 4,
           "wins": 0,
           "podiums": 0
         },
@@ -8492,6 +8576,22 @@ window.RDA_DATA = {
         },
         {
           "pos": 30,
+          "name": "Pasky_Alfa",
+          "pts": 48,
+          "races": 7,
+          "wins": 0,
+          "podiums": 0
+        },
+        {
+          "pos": 31,
+          "name": "Ivlaisdead",
+          "pts": 47,
+          "races": 5,
+          "wins": 0,
+          "podiums": 0
+        },
+        {
+          "pos": 32,
           "name": "Cinciripini79",
           "pts": 44,
           "races": 3,
@@ -8499,7 +8599,7 @@ window.RDA_DATA = {
           "podiums": 1
         },
         {
-          "pos": 31,
+          "pos": 33,
           "name": "Daniel_Cesare81",
           "pts": 40,
           "races": 2,
@@ -8507,7 +8607,7 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 32,
+          "pos": 34,
           "name": "MikaelDubbio",
           "pts": 38,
           "races": 3,
@@ -8515,15 +8615,7 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 33,
-          "name": "ICIOmnt",
-          "pts": 37,
-          "races": 4,
-          "wins": 0,
-          "podiums": 0
-        },
-        {
-          "pos": 34,
+          "pos": 35,
           "name": "Mauri8156",
           "pts": 36,
           "races": 1,
@@ -8531,7 +8623,7 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 35,
+          "pos": 36,
           "name": "andrecalimero73",
           "pts": 34,
           "races": 1,
@@ -8539,7 +8631,7 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 36,
+          "pos": 37,
           "name": "mezzo_tabacco",
           "pts": 34,
           "races": 1,
@@ -8547,23 +8639,7 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 37,
-          "name": "Playaz-136",
-          "pts": 34,
-          "races": 3,
-          "wins": 0,
-          "podiums": 0
-        },
-        {
           "pos": 38,
-          "name": "lucap1969",
-          "pts": 33,
-          "races": 4,
-          "wins": 0,
-          "podiums": 0
-        },
-        {
-          "pos": 39,
           "name": "DOMIX90P",
           "pts": 31,
           "races": 3,
@@ -8571,15 +8647,31 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 40,
-          "name": "Vimdav",
+          "pos": 39,
+          "name": "Dom_78_furious",
           "pts": 30,
-          "races": 1,
+          "races": 4,
+          "wins": 0,
+          "podiums": 0
+        },
+        {
+          "pos": 40,
+          "name": "ICIOmnt",
+          "pts": 30,
+          "races": 4,
           "wins": 0,
           "podiums": 0
         },
         {
           "pos": 41,
+          "name": "lucap1969",
+          "pts": 28,
+          "races": 4,
+          "wins": 0,
+          "podiums": 0
+        },
+        {
+          "pos": 42,
           "name": "tony123230",
           "pts": 26,
           "races": 2,
@@ -8587,7 +8679,7 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 42,
+          "pos": 43,
           "name": "lamonaca72",
           "pts": 23,
           "races": 2,
@@ -8595,7 +8687,7 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 43,
+          "pos": 44,
           "name": "Fantasmino7794",
           "pts": 21,
           "races": 2,
@@ -8603,7 +8695,7 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 44,
+          "pos": 45,
           "name": "jnior_billokillo",
           "pts": 21,
           "races": 4,
@@ -8611,18 +8703,10 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 45,
-          "name": "VanMike91",
-          "pts": 20,
-          "races": 1,
-          "wins": 0,
-          "podiums": 0
-        },
-        {
           "pos": 46,
-          "name": "Dom_78_furious",
-          "pts": 17,
-          "races": 3,
+          "name": "danilomarika89",
+          "pts": 19,
+          "races": 5,
           "wins": 0,
           "podiums": 0
         },
@@ -8636,22 +8720,14 @@ window.RDA_DATA = {
         },
         {
           "pos": 48,
-          "name": "TeamGood_Nando",
-          "pts": 15,
+          "name": "VanMike91",
+          "pts": 14,
           "races": 1,
           "wins": 0,
           "podiums": 0
         },
         {
           "pos": 49,
-          "name": "danilomarika89",
-          "pts": 13,
-          "races": 4,
-          "wins": 0,
-          "podiums": 0
-        },
-        {
-          "pos": 50,
           "name": "ERT_G_Ap83",
           "pts": 11,
           "races": 1,
@@ -8659,10 +8735,18 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 51,
+          "pos": 50,
           "name": "kakovts",
           "pts": 11,
           "races": 2,
+          "wins": 0,
+          "podiums": 0
+        },
+        {
+          "pos": 51,
+          "name": "TeamGood_Nando",
+          "pts": 10,
+          "races": 1,
           "wins": 0,
           "podiums": 0
         },
@@ -9491,11 +9575,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 10,
-          "name": "cambridgino92",
+          "name": "gancio-criptico",
           "car": "Huracan GT3 '15",
           "carId": 220,
-          "session": "23:00",
-          "time": "51:30.874",
+          "session": "21:00",
+          "time": "51:22.687",
           "status": "FINITO",
           "points": 27.0,
           "rdaSeconds": 0,
@@ -9507,11 +9591,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 11,
-          "name": "illibrosnavi",
+          "name": "Vimdav",
           "car": "Huracan GT3 '15",
           "carId": 220,
-          "session": "18:00",
-          "time": "52:05.097",
+          "session": "21:00",
+          "time": "51:22.965",
           "status": "FINITO",
           "points": 25.0,
           "rdaSeconds": 0,
@@ -9523,11 +9607,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 12,
-          "name": "ICIOmnt",
+          "name": "cambridgino92",
           "car": "Huracan GT3 '15",
           "carId": 220,
-          "session": "18:00",
-          "time": "52:29.281",
+          "session": "23:00",
+          "time": "51:30.874",
           "status": "FINITO",
           "points": 22.0,
           "rdaSeconds": 0,
@@ -9539,11 +9623,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 13,
-          "name": "VanMike91",
+          "name": "Playaz-136",
           "car": "Huracan GT3 '15",
           "carId": 220,
-          "session": "18:00",
-          "time": "52:32.022",
+          "session": "21:00",
+          "time": "51:43.357",
           "status": "FINITO",
           "points": 20.0,
           "rdaSeconds": 0,
@@ -9555,44 +9639,44 @@ window.RDA_DATA = {
         },
         {
           "pos": 14,
-          "name": "luglio88",
+          "name": "Squilybrio",
           "car": "Huracan GT3 '15",
           "carId": 220,
-          "session": "15:00",
-          "time": "—",
-          "status": "1 giro",
-          "points": 15.0,
+          "session": "21:00",
+          "time": "52:02.601",
+          "status": "FINITO",
+          "points": 18.0,
           "rdaSeconds": 0,
           "rdaLastPlace": false,
           "rdaZeroRanking": false,
           "rdaLabel": "",
           "originalTime": "",
-          "rankingRacePoints": 75.0
+          "rankingRacePoints": 90.0
         },
         {
           "pos": 15,
-          "name": "luigigar89",
+          "name": "illibrosnavi",
           "car": "Huracan GT3 '15",
           "carId": 220,
-          "session": "23:00",
-          "time": "—",
-          "status": "1 giro",
-          "points": 15.0,
+          "session": "18:00",
+          "time": "52:05.097",
+          "status": "FINITO",
+          "points": 16.0,
           "rdaSeconds": 0,
           "rdaLastPlace": false,
           "rdaZeroRanking": false,
           "rdaLabel": "",
           "originalTime": "",
-          "rankingRacePoints": 75.0
+          "rankingRacePoints": 80.0
         },
         {
           "pos": 16,
-          "name": "TeamGood_Nando",
+          "name": "ICIOmnt",
           "car": "Huracan GT3 '15",
           "carId": 220,
-          "session": "23:00",
-          "time": "—",
-          "status": "1 giro",
+          "session": "18:00",
+          "time": "52:29.281",
+          "status": "FINITO",
           "points": 15.0,
           "rdaSeconds": 0,
           "rdaLastPlace": false,
@@ -9603,54 +9687,150 @@ window.RDA_DATA = {
         },
         {
           "pos": 17,
+          "name": "VanMike91",
+          "car": "Huracan GT3 '15",
+          "carId": 220,
+          "session": "18:00",
+          "time": "52:32.022",
+          "status": "FINITO",
+          "points": 14.0,
+          "rdaSeconds": 0,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "",
+          "originalTime": "",
+          "rankingRacePoints": 70.0
+        },
+        {
+          "pos": 18,
+          "name": "Dom_78_furious",
+          "car": "Huracan GT3 '15",
+          "carId": 220,
+          "session": "21:00",
+          "time": "53:03.343",
+          "status": "FINITO",
+          "points": 13.0,
+          "rdaSeconds": 0,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "",
+          "originalTime": "",
+          "rankingRacePoints": 65.0
+        },
+        {
+          "pos": 19,
+          "name": "luglio88",
+          "car": "Huracan GT3 '15",
+          "carId": 220,
+          "session": "15:00",
+          "time": "—",
+          "status": "1 giro",
+          "points": 10.0,
+          "rdaSeconds": 0,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "",
+          "originalTime": "",
+          "rankingRacePoints": 50.0
+        },
+        {
+          "pos": 20,
+          "name": "luigigar89",
+          "car": "Huracan GT3 '15",
+          "carId": 220,
+          "session": "23:00",
+          "time": "—",
+          "status": "1 giro",
+          "points": 10.0,
+          "rdaSeconds": 0,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "",
+          "originalTime": "",
+          "rankingRacePoints": 50.0
+        },
+        {
+          "pos": 21,
+          "name": "TeamGood_Nando",
+          "car": "Huracan GT3 '15",
+          "carId": 220,
+          "session": "23:00",
+          "time": "—",
+          "status": "1 giro",
+          "points": 10.0,
+          "rdaSeconds": 0,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "",
+          "originalTime": "",
+          "rankingRacePoints": 50.0
+        },
+        {
+          "pos": 22,
           "name": "Pasky_Alfa",
           "car": "Huracan GT3 '15",
           "carId": 220,
           "session": "23:00",
           "time": "—",
           "status": "1 giro",
-          "points": 15.0,
+          "points": 10.0,
           "rdaSeconds": 0,
           "rdaLastPlace": false,
           "rdaZeroRanking": false,
           "rdaLabel": "",
           "originalTime": "",
-          "rankingRacePoints": 75.0
+          "rankingRacePoints": 50.0
         },
         {
-          "pos": 18,
+          "pos": 23,
           "name": "Ivlaisdead",
           "car": "Huracan GT3 '15",
           "carId": 220,
           "session": "23:00",
           "time": "—",
           "status": "1 giro",
-          "points": 15.0,
+          "points": 10.0,
           "rdaSeconds": 0,
           "rdaLastPlace": false,
           "rdaZeroRanking": false,
           "rdaLabel": "",
           "originalTime": "",
-          "rankingRacePoints": 75.0
+          "rankingRacePoints": 50.0
         },
         {
-          "pos": 19,
+          "pos": 24,
           "name": "lucap1969",
           "car": "Huracan GT3 '15",
           "carId": 220,
           "session": "23:00",
           "time": "—",
           "status": "2 giri",
-          "points": 12.0,
+          "points": 7.0,
           "rdaSeconds": 0,
           "rdaLastPlace": false,
           "rdaZeroRanking": false,
           "rdaLabel": "",
           "originalTime": "",
-          "rankingRacePoints": 60.0
+          "rankingRacePoints": 35.0
         },
         {
-          "pos": 20,
+          "pos": 25,
+          "name": "danilomarika89",
+          "car": "Huracan GT3 '15",
+          "carId": 220,
+          "session": "21:00",
+          "time": "—",
+          "status": "11 giri",
+          "points": 6.0,
+          "rdaSeconds": 0,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "",
+          "originalTime": "",
+          "rankingRacePoints": 30.0
+        },
+        {
+          "pos": 26,
           "name": "ony89traccia",
           "car": "Huracan GT3 '15",
           "carId": 220,
@@ -9666,7 +9846,7 @@ window.RDA_DATA = {
           "rankingRacePoints": 0.0
         },
         {
-          "pos": 21,
+          "pos": 27,
           "name": "Knowhere_7",
           "car": "Huracan GT3 '15",
           "carId": 220,
@@ -9682,7 +9862,7 @@ window.RDA_DATA = {
           "rankingRacePoints": 0.0
         },
         {
-          "pos": 22,
+          "pos": 28,
           "name": "Onmanuel-Btw_09",
           "car": "Huracan GT3 '15",
           "carId": 220,
@@ -125789,6 +125969,30 @@ window.RDA_DATA = {
       "championship": "",
       "online": true,
       "url": "regolamenti_rda/5d8db31369f7400e908d1775f3b6b873.pdf"
+    },
+    {
+      "id": "fa1d50e72f864b0381dda5141c852364",
+      "file": "fa1d50e72f864b0381dda5141c852364.pdf",
+      "category": "Gara",
+      "title": "RDA FINALS 2026",
+      "version": "1",
+      "date": "2026-11-29",
+      "championshipId": 16,
+      "championship": "RDA FINALS 2026",
+      "online": true,
+      "url": "regolamenti_rda/fa1d50e72f864b0381dda5141c852364.pdf"
+    },
+    {
+      "id": "a29aa17eee274bdb80ab007aa75c2e46",
+      "file": "a29aa17eee274bdb80ab007aa75c2e46.pdf",
+      "category": "Generali RDA",
+      "title": "Linea_Guida_Sanzioni_RDA_Originale",
+      "version": "1",
+      "date": "2026-11-29",
+      "championshipId": null,
+      "championship": "",
+      "online": true,
+      "url": "regolamenti_rda/a29aa17eee274bdb80ab007aa75c2e46.pdf"
     }
   ],
   "raceBriefings": [
@@ -125850,9 +126054,40 @@ window.RDA_DATA = {
       "championshipId": 16,
       "track": "Blue Moon Bay Speedway - Infield B",
       "master": 0,
-      "settings": {},
-      "source": null,
-      "issue": "Regolamento della gara non ancora pubblicato."
+      "settings": {
+        "requiredTyres": null,
+        "allowedTyres": "Tutto",
+        "tyreType": "Da corsa",
+        "pitStops": "3",
+        "tyreChange": "Si",
+        "fuel": "2x",
+        "wear": "5x",
+        "start": "Dalla griglia con falsa partenza",
+        "bop": "Si",
+        "damage": "Realistici",
+        "initialFuel": "35 litri",
+        "car": "ALFA ROMEO MITO 1.4 T SPORT ’09",
+        "laps": "27",
+        "sessions": [
+          "15:00",
+          "18:00",
+          "21:00",
+          "23:00"
+        ],
+        "warnings": [
+          "Cambio gomme richiesto, ma mescole obbligatorie non specificate nel PDF."
+        ],
+        "effectivePitStops": 3,
+        "tyrePitStops": null,
+        "effectiveTyreChange": "Si"
+      },
+      "source": {
+        "url": "regolamenti_rda/fa1d50e72f864b0381dda5141c852364.pdf",
+        "title": "RDA FINALS 2026",
+        "version": "1",
+        "sha256": "8b83ac683592ccd728bd92ad9c8e89429ff9db11969a2aa4557614387150aafa"
+      },
+      "issue": null
     },
     {
       "eventId": "future-16-2026-12-01-60",
@@ -125863,9 +126098,45 @@ window.RDA_DATA = {
       "championshipId": 16,
       "track": "Tsukuba Circuit",
       "master": 0,
-      "settings": {},
-      "source": null,
-      "issue": "Regolamento della gara non ancora pubblicato."
+      "settings": {
+        "requiredTyres": null,
+        "allowedTyres": "Tutto",
+        "tyreType": "Da corsa",
+        "pitStops": "3",
+        "tyreChange": "Si",
+        "fuel": "2x",
+        "wear": "5x",
+        "start": "Dalla griglia con falsa partenza",
+        "bop": "Si",
+        "damage": "Realistici",
+        "initialFuel": "35 litri",
+        "car": "TOYOTA GR SUPRA RZ ’20",
+        "laps": "30",
+        "sessions": [
+          "15:00",
+          "18:00",
+          "21:00",
+          "23:00"
+        ],
+        "warnings": [
+          "Cambio gomme richiesto, ma mescole obbligatorie non specificate nel PDF."
+        ],
+        "effectivePitStops": 3,
+        "tyrePitStops": null,
+        "effectiveTyreChange": "Si"
+      },
+      "source": {
+        "url": "regolamenti_rda/fa1d50e72f864b0381dda5141c852364.pdf",
+        "title": "RDA FINALS 2026",
+        "version": "1",
+        "sha256": "8b83ac683592ccd728bd92ad9c8e89429ff9db11969a2aa4557614387150aafa"
+      },
+      "issue": null,
+      "car": {
+        "carId": 381,
+        "model": "GR Supra RZ '20",
+        "brand": "Toyota"
+      }
     },
     {
       "eventId": "future-16-2026-12-02-61",
@@ -125876,9 +126147,45 @@ window.RDA_DATA = {
       "championshipId": 16,
       "track": "Autodromo de Interlagos",
       "master": 0,
-      "settings": {},
-      "source": null,
-      "issue": "Regolamento della gara non ancora pubblicato."
+      "settings": {
+        "requiredTyres": null,
+        "allowedTyres": "Tutto",
+        "tyreType": "Da corsa",
+        "pitStops": "3",
+        "tyreChange": "Si",
+        "fuel": "2x",
+        "wear": "5x",
+        "start": "Dalla griglia con falsa partenza",
+        "bop": "Si",
+        "damage": "Realistici",
+        "initialFuel": "35 litri",
+        "car": "MERCEDES-BENZ SLS AMG GR.4 - GR4",
+        "laps": "19",
+        "sessions": [
+          "15:00",
+          "18:00",
+          "21:00",
+          "23:00"
+        ],
+        "warnings": [
+          "Cambio gomme richiesto, ma mescole obbligatorie non specificate nel PDF."
+        ],
+        "effectivePitStops": 3,
+        "tyrePitStops": null,
+        "effectiveTyreChange": "Si"
+      },
+      "source": {
+        "url": "regolamenti_rda/fa1d50e72f864b0381dda5141c852364.pdf",
+        "title": "RDA FINALS 2026",
+        "version": "1",
+        "sha256": "8b83ac683592ccd728bd92ad9c8e89429ff9db11969a2aa4557614387150aafa"
+      },
+      "issue": null,
+      "car": {
+        "carId": 238,
+        "model": "SLS AMG Gr.4",
+        "brand": "AMG"
+      }
     },
     {
       "eventId": "future-16-2026-12-03-62",
@@ -125889,9 +126196,45 @@ window.RDA_DATA = {
       "championshipId": 16,
       "track": "Yas Marina Circuit",
       "master": 0,
-      "settings": {},
-      "source": null,
-      "issue": "Regolamento della gara non ancora pubblicato."
+      "settings": {
+        "requiredTyres": null,
+        "allowedTyres": "Tutto",
+        "tyreType": "Da corsa",
+        "pitStops": "3",
+        "tyreChange": "Si",
+        "fuel": "2x",
+        "wear": "5x",
+        "start": "Dalla griglia con falsa partenza",
+        "bop": "Si",
+        "damage": "Realistici",
+        "initialFuel": "35 litri",
+        "car": "ASTON MARTIN V12 VANTAGE GT3 ’12 - GR3",
+        "laps": "18",
+        "sessions": [
+          "15:00",
+          "18:00",
+          "21:00",
+          "23:00"
+        ],
+        "warnings": [
+          "Cambio gomme richiesto, ma mescole obbligatorie non specificate nel PDF."
+        ],
+        "effectivePitStops": 3,
+        "tyrePitStops": null,
+        "effectiveTyreChange": "Si"
+      },
+      "source": {
+        "url": "regolamenti_rda/fa1d50e72f864b0381dda5141c852364.pdf",
+        "title": "RDA FINALS 2026",
+        "version": "1",
+        "sha256": "8b83ac683592ccd728bd92ad9c8e89429ff9db11969a2aa4557614387150aafa"
+      },
+      "issue": null,
+      "car": {
+        "carId": 181,
+        "model": "V12 Vantage GT3 '12",
+        "brand": "Aston Martin"
+      }
     },
     {
       "eventId": "future-16-2026-12-04-63",
@@ -125902,9 +126245,45 @@ window.RDA_DATA = {
       "championshipId": 16,
       "track": "Circuit Gilles-Villeneuve",
       "master": 0,
-      "settings": {},
-      "source": null,
-      "issue": "Regolamento della gara non ancora pubblicato."
+      "settings": {
+        "requiredTyres": null,
+        "allowedTyres": "Tutto",
+        "tyreType": "Da corsa",
+        "pitStops": "3",
+        "tyreChange": "Si",
+        "fuel": "2x",
+        "wear": "5x",
+        "start": "Dalla griglia con falsa partenza",
+        "bop": "Si",
+        "damage": "Realistici",
+        "initialFuel": "35 litri",
+        "car": "HONDA NSX GT500 ’08 - GR2",
+        "laps": "21",
+        "sessions": [
+          "15:00",
+          "18:00",
+          "21:00",
+          "23:00"
+        ],
+        "warnings": [
+          "Cambio gomme richiesto, ma mescole obbligatorie non specificate nel PDF."
+        ],
+        "effectivePitStops": 3,
+        "tyrePitStops": null,
+        "effectiveTyreChange": "Si"
+      },
+      "source": {
+        "url": "regolamenti_rda/fa1d50e72f864b0381dda5141c852364.pdf",
+        "title": "RDA FINALS 2026",
+        "version": "1",
+        "sha256": "8b83ac683592ccd728bd92ad9c8e89429ff9db11969a2aa4557614387150aafa"
+      },
+      "issue": null,
+      "car": {
+        "carId": 85,
+        "model": "NSX GT500 '08",
+        "brand": "Honda"
+      }
     },
     {
       "eventId": "future-16-2026-12-05-64",
@@ -125915,9 +126294,40 @@ window.RDA_DATA = {
       "championshipId": 16,
       "track": "Red Bull Ring",
       "master": 0,
-      "settings": {},
-      "source": null,
-      "issue": "Regolamento della gara non ancora pubblicato."
+      "settings": {
+        "requiredTyres": null,
+        "allowedTyres": "Tutto",
+        "tyreType": "Da corsa",
+        "pitStops": "3",
+        "tyreChange": "Si",
+        "fuel": "2x",
+        "wear": "5x",
+        "start": "Dalla griglia con falsa partenza",
+        "bop": "Si",
+        "damage": "Realistici",
+        "initialFuel": "35 litri",
+        "car": "AUDI R18 ’16 - GR1",
+        "laps": "21",
+        "sessions": [
+          "15:00",
+          "18:00",
+          "21:00",
+          "23:00"
+        ],
+        "warnings": [
+          "Cambio gomme richiesto, ma mescole obbligatorie non specificate nel PDF."
+        ],
+        "effectivePitStops": 3,
+        "tyrePitStops": null,
+        "effectiveTyreChange": "Si"
+      },
+      "source": {
+        "url": "regolamenti_rda/fa1d50e72f864b0381dda5141c852364.pdf",
+        "title": "RDA FINALS 2026",
+        "version": "1",
+        "sha256": "8b83ac683592ccd728bd92ad9c8e89429ff9db11969a2aa4557614387150aafa"
+      },
+      "issue": null
     },
     {
       "eventId": "future-16-2026-12-09-65",
@@ -125928,9 +126338,45 @@ window.RDA_DATA = {
       "championshipId": 16,
       "track": "Autodrome Lago Maggiore - Centre",
       "master": 0,
-      "settings": {},
-      "source": null,
-      "issue": "Regolamento della gara non ancora pubblicato."
+      "settings": {
+        "requiredTyres": null,
+        "allowedTyres": "Tutto",
+        "tyreType": "Da corsa",
+        "pitStops": "3",
+        "tyreChange": "Si",
+        "fuel": "2x",
+        "wear": "5x",
+        "start": "Dalla griglia con falsa partenza",
+        "bop": "Si",
+        "damage": "Realistici",
+        "initialFuel": "35 litri",
+        "car": "CHEVROLET CAMARO SS ’16",
+        "laps": "27",
+        "sessions": [
+          "15:00",
+          "18:00",
+          "21:00",
+          "23:00"
+        ],
+        "warnings": [
+          "Cambio gomme richiesto, ma mescole obbligatorie non specificate nel PDF."
+        ],
+        "effectivePitStops": 3,
+        "tyrePitStops": null,
+        "effectiveTyreChange": "Si"
+      },
+      "source": {
+        "url": "regolamenti_rda/fa1d50e72f864b0381dda5141c852364.pdf",
+        "title": "RDA FINALS 2026",
+        "version": "1",
+        "sha256": "8b83ac683592ccd728bd92ad9c8e89429ff9db11969a2aa4557614387150aafa"
+      },
+      "issue": null,
+      "car": {
+        "carId": 244,
+        "model": "Camaro SS '16",
+        "brand": "Chevrolet"
+      }
     },
     {
       "eventId": "future-16-2026-12-10-66",
@@ -125941,9 +126387,45 @@ window.RDA_DATA = {
       "championshipId": 16,
       "track": "WeatherTech Raceway Laguna Seca",
       "master": 0,
-      "settings": {},
-      "source": null,
-      "issue": "Regolamento della gara non ancora pubblicato."
+      "settings": {
+        "requiredTyres": null,
+        "allowedTyres": "Tutto",
+        "tyreType": "Da corsa",
+        "pitStops": "3",
+        "tyreChange": "Si",
+        "fuel": "2x",
+        "wear": "5x",
+        "start": "Dalla griglia con falsa partenza",
+        "bop": "Si",
+        "damage": "Realistici",
+        "initialFuel": "35 litri",
+        "car": "GT BY CITROEN GR.4 - GR4",
+        "laps": "21",
+        "sessions": [
+          "15:00",
+          "18:00",
+          "21:00",
+          "23:00"
+        ],
+        "warnings": [
+          "Cambio gomme richiesto, ma mescole obbligatorie non specificate nel PDF."
+        ],
+        "effectivePitStops": 3,
+        "tyrePitStops": null,
+        "effectiveTyreChange": "Si"
+      },
+      "source": {
+        "url": "regolamenti_rda/fa1d50e72f864b0381dda5141c852364.pdf",
+        "title": "RDA FINALS 2026",
+        "version": "1",
+        "sha256": "8b83ac683592ccd728bd92ad9c8e89429ff9db11969a2aa4557614387150aafa"
+      },
+      "issue": null,
+      "car": {
+        "carId": 269,
+        "model": "GT by Citroen Gr.4",
+        "brand": "Citroen"
+      }
     },
     {
       "eventId": "future-16-2026-12-11-67",
@@ -125954,9 +126436,45 @@ window.RDA_DATA = {
       "championshipId": 16,
       "track": "SUGO International Racing Course",
       "master": 0,
-      "settings": {},
-      "source": null,
-      "issue": "Regolamento della gara non ancora pubblicato."
+      "settings": {
+        "requiredTyres": null,
+        "allowedTyres": "Tutto",
+        "tyreType": "Da corsa",
+        "pitStops": "3",
+        "tyreChange": "Si",
+        "fuel": "2x",
+        "wear": "5x",
+        "start": "Dalla griglia con falsa partenza",
+        "bop": "Si",
+        "damage": "Realistici",
+        "initialFuel": "35 litri",
+        "car": "FERRARI 458 ITALIA GT3 ’13 - GR3",
+        "laps": "21",
+        "sessions": [
+          "15:00",
+          "18:00",
+          "21:00",
+          "23:00"
+        ],
+        "warnings": [
+          "Cambio gomme richiesto, ma mescole obbligatorie non specificate nel PDF."
+        ],
+        "effectivePitStops": 3,
+        "tyrePitStops": null,
+        "effectiveTyreChange": "Si"
+      },
+      "source": {
+        "url": "regolamenti_rda/fa1d50e72f864b0381dda5141c852364.pdf",
+        "title": "RDA FINALS 2026",
+        "version": "1",
+        "sha256": "8b83ac683592ccd728bd92ad9c8e89429ff9db11969a2aa4557614387150aafa"
+      },
+      "issue": null,
+      "car": {
+        "carId": 203,
+        "model": "458 Italia GT3 '13",
+        "brand": "Ferrari"
+      }
     },
     {
       "eventId": "future-16-2026-12-12-68",
@@ -125967,9 +126485,45 @@ window.RDA_DATA = {
       "championshipId": 16,
       "track": "Daytona Road Course",
       "master": 0,
-      "settings": {},
-      "source": null,
-      "issue": "Regolamento della gara non ancora pubblicato."
+      "settings": {
+        "requiredTyres": null,
+        "allowedTyres": "Tutto",
+        "tyreType": "Da corsa",
+        "pitStops": "3",
+        "tyreChange": "Si",
+        "fuel": "2x",
+        "wear": "5x",
+        "start": "Dalla griglia con falsa partenza",
+        "bop": "Si",
+        "damage": "Realistici",
+        "initialFuel": "35 litri",
+        "car": "AUDI RS 5 TURBO DTM ’19 - GR2",
+        "laps": "19",
+        "sessions": [
+          "15:00",
+          "18:00",
+          "21:00",
+          "23:00"
+        ],
+        "warnings": [
+          "Cambio gomme richiesto, ma mescole obbligatorie non specificate nel PDF."
+        ],
+        "effectivePitStops": 3,
+        "tyrePitStops": null,
+        "effectiveTyreChange": "Si"
+      },
+      "source": {
+        "url": "regolamenti_rda/fa1d50e72f864b0381dda5141c852364.pdf",
+        "title": "RDA FINALS 2026",
+        "version": "1",
+        "sha256": "8b83ac683592ccd728bd92ad9c8e89429ff9db11969a2aa4557614387150aafa"
+      },
+      "issue": null,
+      "car": {
+        "carId": 467,
+        "model": "RS 5 Turbo DTM '19",
+        "brand": "Audi"
+      }
     },
     {
       "eventId": "future-16-2026-12-13-69",
@@ -125980,9 +126534,45 @@ window.RDA_DATA = {
       "championshipId": 16,
       "track": "Dragon Trail - Litorale",
       "master": 0,
-      "settings": {},
-      "source": null,
-      "issue": "Regolamento della gara non ancora pubblicato."
+      "settings": {
+        "requiredTyres": null,
+        "allowedTyres": "Tutto",
+        "tyreType": "Da corsa",
+        "pitStops": "3",
+        "tyreChange": "Si",
+        "fuel": "2x",
+        "wear": "5x",
+        "start": "Dalla griglia con falsa partenza",
+        "bop": "Si",
+        "damage": "Realistici",
+        "initialFuel": "35 litri",
+        "car": "TOYOTA TS050 - HYBRID ’16 - GR1",
+        "laps": "20",
+        "sessions": [
+          "15:00",
+          "18:00",
+          "21:00",
+          "23:00"
+        ],
+        "warnings": [
+          "Cambio gomme richiesto, ma mescole obbligatorie non specificate nel PDF."
+        ],
+        "effectivePitStops": 3,
+        "tyrePitStops": null,
+        "effectiveTyreChange": "Si"
+      },
+      "source": {
+        "url": "regolamenti_rda/fa1d50e72f864b0381dda5141c852364.pdf",
+        "title": "RDA FINALS 2026",
+        "version": "1",
+        "sha256": "8b83ac683592ccd728bd92ad9c8e89429ff9db11969a2aa4557614387150aafa"
+      },
+      "issue": null,
+      "car": {
+        "carId": 302,
+        "model": "TS050 - Hybrid '16",
+        "brand": "Toyota"
+      }
     },
     {
       "eventId": "future-16-2026-12-14-70",
@@ -125993,9 +126583,45 @@ window.RDA_DATA = {
       "championshipId": 16,
       "track": "Brands Hatch Indy Circuit",
       "master": 0,
-      "settings": {},
-      "source": null,
-      "issue": "Regolamento della gara non ancora pubblicato."
+      "settings": {
+        "requiredTyres": null,
+        "allowedTyres": "Tutto",
+        "tyreType": "Da corsa",
+        "pitStops": "3",
+        "tyreChange": "Si",
+        "fuel": "2x",
+        "wear": "5x",
+        "start": "Dalla griglia con falsa partenza",
+        "bop": "Si",
+        "damage": "Realistici",
+        "initialFuel": "35 litri",
+        "car": "DS 3 RACING ’11",
+        "laps": "30",
+        "sessions": [
+          "15:00",
+          "18:00",
+          "21:00",
+          "23:00"
+        ],
+        "warnings": [
+          "Cambio gomme richiesto, ma mescole obbligatorie non specificate nel PDF."
+        ],
+        "effectivePitStops": 3,
+        "tyrePitStops": null,
+        "effectiveTyreChange": "Si"
+      },
+      "source": {
+        "url": "regolamenti_rda/fa1d50e72f864b0381dda5141c852364.pdf",
+        "title": "RDA FINALS 2026",
+        "version": "1",
+        "sha256": "8b83ac683592ccd728bd92ad9c8e89429ff9db11969a2aa4557614387150aafa"
+      },
+      "issue": null,
+      "car": {
+        "carId": 215,
+        "model": "DS 3 Racing '11",
+        "brand": "DS AUTOMOBILES"
+      }
     },
     {
       "eventId": "future-16-2026-12-15-71",
@@ -126006,9 +126632,40 @@ window.RDA_DATA = {
       "championshipId": 16,
       "track": "Suzuka",
       "master": 0,
-      "settings": {},
-      "source": null,
-      "issue": "Regolamento della gara non ancora pubblicato."
+      "settings": {
+        "requiredTyres": null,
+        "allowedTyres": "Tutto",
+        "tyreType": "Da corsa",
+        "pitStops": "3",
+        "tyreChange": "Si",
+        "fuel": "2x",
+        "wear": "5x",
+        "start": "Dalla griglia con falsa partenza",
+        "bop": "Si",
+        "damage": "Realistici",
+        "initialFuel": "35 litri",
+        "car": "TOYOTA S-FR ’15",
+        "laps": "30",
+        "sessions": [
+          "15:00",
+          "18:00",
+          "21:00",
+          "23:00"
+        ],
+        "warnings": [
+          "Cambio gomme richiesto, ma mescole obbligatorie non specificate nel PDF."
+        ],
+        "effectivePitStops": 3,
+        "tyrePitStops": null,
+        "effectiveTyreChange": "Si"
+      },
+      "source": {
+        "url": "regolamenti_rda/fa1d50e72f864b0381dda5141c852364.pdf",
+        "title": "RDA FINALS 2026",
+        "version": "1",
+        "sha256": "8b83ac683592ccd728bd92ad9c8e89429ff9db11969a2aa4557614387150aafa"
+      },
+      "issue": null
     },
     {
       "eventId": "future-16-2026-12-16-72",
@@ -126019,9 +126676,45 @@ window.RDA_DATA = {
       "championshipId": 16,
       "track": "Kyoto Driving Park - Yamagiwa",
       "master": 0,
-      "settings": {},
-      "source": null,
-      "issue": "Regolamento della gara non ancora pubblicato."
+      "settings": {
+        "requiredTyres": null,
+        "allowedTyres": "Tutto",
+        "tyreType": "Da corsa",
+        "pitStops": "3",
+        "tyreChange": "Si",
+        "fuel": "2x",
+        "wear": "5x",
+        "start": "Dalla griglia con falsa partenza",
+        "bop": "Si",
+        "damage": "Realistici",
+        "initialFuel": "35 litri",
+        "car": "PORSCHE 911 GT3 RS (991) ’16",
+        "laps": "19",
+        "sessions": [
+          "15:00",
+          "18:00",
+          "21:00",
+          "23:00"
+        ],
+        "warnings": [
+          "Cambio gomme richiesto, ma mescole obbligatorie non specificate nel PDF."
+        ],
+        "effectivePitStops": 3,
+        "tyrePitStops": null,
+        "effectiveTyreChange": "Si"
+      },
+      "source": {
+        "url": "regolamenti_rda/fa1d50e72f864b0381dda5141c852364.pdf",
+        "title": "RDA FINALS 2026",
+        "version": "1",
+        "sha256": "8b83ac683592ccd728bd92ad9c8e89429ff9db11969a2aa4557614387150aafa"
+      },
+      "issue": null,
+      "car": {
+        "carId": 287,
+        "model": "911 GT3 RS (991) '16",
+        "brand": "Porsche"
+      }
     },
     {
       "eventId": "future-16-2026-12-17-73",
@@ -126032,9 +126725,45 @@ window.RDA_DATA = {
       "championshipId": 16,
       "track": "Spa-Francorchamps",
       "master": 0,
-      "settings": {},
-      "source": null,
-      "issue": "Regolamento della gara non ancora pubblicato."
+      "settings": {
+        "requiredTyres": null,
+        "allowedTyres": "Tutto",
+        "tyreType": "Da corsa",
+        "pitStops": "3",
+        "tyreChange": "Si",
+        "fuel": "2x",
+        "wear": "5x",
+        "start": "Dalla griglia con falsa partenza",
+        "bop": "Si",
+        "damage": "Realistici",
+        "initialFuel": "35 litri",
+        "car": "SUBARU WRX GR.4 - GR4",
+        "laps": "17",
+        "sessions": [
+          "15:00",
+          "18:00",
+          "21:00",
+          "23:00"
+        ],
+        "warnings": [
+          "Cambio gomme richiesto, ma mescole obbligatorie non specificate nel PDF."
+        ],
+        "effectivePitStops": 3,
+        "tyrePitStops": null,
+        "effectiveTyreChange": "Si"
+      },
+      "source": {
+        "url": "regolamenti_rda/fa1d50e72f864b0381dda5141c852364.pdf",
+        "title": "RDA FINALS 2026",
+        "version": "1",
+        "sha256": "8b83ac683592ccd728bd92ad9c8e89429ff9db11969a2aa4557614387150aafa"
+      },
+      "issue": null,
+      "car": {
+        "carId": 280,
+        "model": "WRX Gr.4",
+        "brand": "Subaru"
+      }
     },
     {
       "eventId": "future-16-2026-12-18-74",
@@ -126045,9 +126774,45 @@ window.RDA_DATA = {
       "championshipId": 16,
       "track": "Dragon Trail - Giardini",
       "master": 0,
-      "settings": {},
-      "source": null,
-      "issue": "Regolamento della gara non ancora pubblicato."
+      "settings": {
+        "requiredTyres": null,
+        "allowedTyres": "Tutto",
+        "tyreType": "Da corsa",
+        "pitStops": "3",
+        "tyreChange": "Si",
+        "fuel": "2x",
+        "wear": "5x",
+        "start": "Dalla griglia con falsa partenza",
+        "bop": "Si",
+        "damage": "Realistici",
+        "initialFuel": "35 litri",
+        "car": "RENAULT SPORT R.S.01 GT3 ’16 - GR3",
+        "laps": "20",
+        "sessions": [
+          "15:00",
+          "18:00",
+          "21:00",
+          "23:00"
+        ],
+        "warnings": [
+          "Cambio gomme richiesto, ma mescole obbligatorie non specificate nel PDF."
+        ],
+        "effectivePitStops": 3,
+        "tyrePitStops": null,
+        "effectiveTyreChange": "Si"
+      },
+      "source": {
+        "url": "regolamenti_rda/fa1d50e72f864b0381dda5141c852364.pdf",
+        "title": "RDA FINALS 2026",
+        "version": "1",
+        "sha256": "8b83ac683592ccd728bd92ad9c8e89429ff9db11969a2aa4557614387150aafa"
+      },
+      "issue": null,
+      "car": {
+        "carId": 231,
+        "model": "R.S.01 GT3 '16",
+        "brand": "Renault"
+      }
     },
     {
       "eventId": "future-16-2026-12-19-75",
@@ -126058,9 +126823,45 @@ window.RDA_DATA = {
       "championshipId": 16,
       "track": "Fuji Speedway",
       "master": 0,
-      "settings": {},
-      "source": null,
-      "issue": "Regolamento della gara non ancora pubblicato."
+      "settings": {
+        "requiredTyres": null,
+        "allowedTyres": "Tutto",
+        "tyreType": "Da corsa",
+        "pitStops": "3",
+        "tyreChange": "Si",
+        "fuel": "2x",
+        "wear": "5x",
+        "start": "Dalla griglia con falsa partenza",
+        "bop": "Si",
+        "damage": "Realistici",
+        "initialFuel": "35 litri",
+        "car": "NISSAN GT-R GT500 ’08 - GR2",
+        "laps": "20",
+        "sessions": [
+          "15:00",
+          "18:00",
+          "21:00",
+          "23:00"
+        ],
+        "warnings": [
+          "Cambio gomme richiesto, ma mescole obbligatorie non specificate nel PDF."
+        ],
+        "effectivePitStops": 3,
+        "tyrePitStops": null,
+        "effectiveTyreChange": "Si"
+      },
+      "source": {
+        "url": "regolamenti_rda/fa1d50e72f864b0381dda5141c852364.pdf",
+        "title": "RDA FINALS 2026",
+        "version": "1",
+        "sha256": "8b83ac683592ccd728bd92ad9c8e89429ff9db11969a2aa4557614387150aafa"
+      },
+      "issue": null,
+      "car": {
+        "carId": 76,
+        "model": "GT-R GT500 '08",
+        "brand": "Nissan"
+      }
     },
     {
       "eventId": "future-16-2026-12-20-76",
@@ -126071,9 +126872,45 @@ window.RDA_DATA = {
       "championshipId": 16,
       "track": "Le Mans",
       "master": 0,
-      "settings": {},
-      "source": null,
-      "issue": "Regolamento della gara non ancora pubblicato."
+      "settings": {
+        "requiredTyres": null,
+        "allowedTyres": "Tutto",
+        "tyreType": "Da corsa",
+        "pitStops": "3",
+        "tyreChange": "Si",
+        "fuel": "2x",
+        "wear": "5x",
+        "start": "Dalla griglia con falsa partenza",
+        "bop": "Si",
+        "damage": "Realistici",
+        "initialFuel": "35 litri",
+        "car": "PEUGEOT 908 HDI FAP ’10 - GR1",
+        "laps": "10",
+        "sessions": [
+          "15:00",
+          "18:00",
+          "21:00",
+          "23:00"
+        ],
+        "warnings": [
+          "Cambio gomme richiesto, ma mescole obbligatorie non specificate nel PDF."
+        ],
+        "effectivePitStops": 3,
+        "tyrePitStops": null,
+        "effectiveTyreChange": "Si"
+      },
+      "source": {
+        "url": "regolamenti_rda/fa1d50e72f864b0381dda5141c852364.pdf",
+        "title": "RDA FINALS 2026",
+        "version": "1",
+        "sha256": "8b83ac683592ccd728bd92ad9c8e89429ff9db11969a2aa4557614387150aafa"
+      },
+      "issue": null,
+      "car": {
+        "carId": 106,
+        "model": "908 HDi FAP '10",
+        "brand": "Peugeot"
+      }
     }
   ],
   "raceNewsEdition": {
