@@ -1,0 +1,32 @@
+/* Calendar art and marks only; existing detail views retain their own styles. */
+.calendar-panel.panel{padding:0;overflow:hidden}
+#rdaCalendarArtwork{width:100%;background:#121e34}
+#rdaCalendarArtwork[hidden]{display:none}
+#rdaCalendarImage{display:block;width:100%;height:auto}
+.calendar-panel .month-head{margin:0;padding:12px;background:linear-gradient(100deg,#29194a,#541479);border-bottom:2px solid #9942df}
+.calendar-panel .week-head{padding:8px 10px 0}
+.calendar-panel .month-grid{padding:0 10px;gap:4px}
+.calendar-panel .day-cell{border-radius:8px;background:#13243c;border:1px solid #293a55;min-height:52px!important;overflow:hidden;isolation:isolate}
+.calendar-panel .day-cell.has-race{background:linear-gradient(130deg,#102f32,#123344);border-color:#267e62}
+.calendar-panel .day-cell.has-race::after{display:none}
+.calendar-panel .day-cell.has-future::after{content:'';display:block;position:absolute;width:9px;height:9px;bottom:5px;right:5px;left:auto;background:#ff365d;border-radius:50%;box-shadow:0 0 9px #ff365d77}
+.rda-brush-cross{position:absolute;inset:0;pointer-events:none;z-index:0}
+.rda-brush-cross::before,.rda-brush-cross::after{content:'';position:absolute;left:-10%;top:37%;width:120%;height:26%;background:repeating-linear-gradient(0deg,transparent 0 1px,#81ffc747 1px 2px,transparent 2px 4px),linear-gradient(90deg,#149b57dd,#35ed82 25%,#61fa9b 58%,#17b96abb);clip-path:polygon(0 17%,7% 22%,2% 5%,14% 12%,19% 2%,32% 9%,44% 4%,57% 10%,72% 1%,81% 10%,96% 4%,92% 20%,100% 14%,96% 38%,100% 47%,94% 61%,99% 75%,89% 73%,94% 95%,80% 89%,72% 100%,58% 92%,46% 98%,34% 89%,22% 98%,15% 87%,2% 96%,7% 75%,0 81%,4% 57%,0 43%,6% 35%);filter:drop-shadow(0 0 3px #2ce89188);transform:rotate(43deg)}
+.rda-brush-cross::after{transform:rotate(-43deg) scaleX(.96);opacity:.9}
+.calendar-panel .has-race .rda-day-number{position:absolute;top:3px;left:4px;padding:1px 3px;border-radius:4px;background:#0b202ce8;color:#effff8;font-size:12px;z-index:1}
+.calendar-panel .out{opacity:.5}
+.calendar-panel .calendar-legend{padding:13px 12px;margin:10px 0 0;font-size:11px;gap:12px}
+.rda-done-legend{color:#34ed93;font-weight:bold;font-size:20px;vertical-align:middle;margin-right:6px}
+.rda-jolly-card{position:relative;display:flex;align-items:center;gap:15px;min-height:96px;padding:12px 15px;margin:18px 0;background:linear-gradient(120deg,#291c43,#111b34);border:1px solid #8a6fbb;border-radius:14px;color:#f4f4fb;box-sizing:border-box}
+.rda-joker{position:relative;flex:0 0 43px;height:62px;border-radius:6px;background:linear-gradient(140deg,#fffdf1,#e9dba8);border:1px solid #d6c17f;transform:rotate(-9deg);box-shadow:3px 7px 18px #0005;display:grid;place-items:center;color:#301d48}
+.rda-joker>b{font-family:'Segoe UI Emoji','Apple Color Emoji',sans-serif;font-size:29px;line-height:1}
+.rda-joker>span{position:absolute;top:3px;left:4px;font-size:9px;font-weight:700}
+.rda-joker>span:last-child{top:auto;left:auto;bottom:3px;right:4px;transform:rotate(180deg)}
+.rda-jolly-body{display:flex;flex:1;min-width:0;align-items:flex-start;flex-direction:column;gap:5px}
+.rda-jolly-body>small{color:#d9bf7e;font-size:10px;letter-spacing:1px}
+.rda-jolly-body>strong{font-size:15px}
+.rda-jolly-body>.rda-jolly-date{font-size:11px;letter-spacing:0;color:#bdcce3}
+.rda-jolly-state{padding:3px 7px;border-radius:5px;background:#e9cc8a;color:#292033;font-size:10px;font-weight:800}
+.rda-jolly-card.used .rda-jolly-state{background:#aeb9ce;color:#152038}
+@media(max-width:440px){.calendar-panel .day-cell{min-height:44px!important}.calendar-panel .month-head strong{font-size:17px}.calendar-panel .week-head span{font-size:10px}.rda-jolly-card{gap:12px;padding:12px}}
+@media(prefers-reduced-motion:reduce){.rda-brush-cross{animation:none}}
