@@ -241,12 +241,24 @@ function mapFileForTrack(name){const n=normTrack(name), wanted=normTrack(trackAl
 function trackMapHtml(name){const f=mapFileForTrack(name);return f?`<img class="real-track-map" src="${f}" alt="Sagoma ${name}">`:''}
 fetch('track_maps/tracks.json').then(r=>r.ok?r.json():[]).then(x=>{trackMapCatalog=Array.isArray(x)?x:[];renderCalendar();renderHome();renderTrackRecords();renderRaceBestLaps();}).catch(()=>{});
 
+function rdaCalendarArtUrl(year,month){
+  if(year===2026&&month===12)return 'assets/rda-calendar/2026-12.jpg';
+  if(year===2027&&month>=1&&month<=12)return 'assets/rda-calendar/2027-'+String(month).padStart(2,'0')+'.jpg';
+  return '';
+}
+function rdaCalendarArtwork(year,month){
+  const box=document.getElementById('rdaCalendarArtwork'),image=document.getElementById('rdaCalendarImage');
+  if(!box||!image)return;
+  const source=rdaCalendarArtUrl(year,month);box.hidden=!source;
+  if(source){image.onerror=()=>{box.hidden=true;};image.alt='Calendario RDA · '+months[month-1]+' '+year;if(image.getAttribute('src')!==source)image.src=source;}
+}
 function renderCalendar(){
   const races=arr('completedRaces'),future=arr('futureRaces');
   if(!calendarCursor){const lr=latestRace(),nr=future[0],now=new Date();calendarCursor=nr?{y:nr.year,m:nr.month}:lr?{y:lr.year,m:lr.month}:{y:now.getFullYear(),m:now.getMonth()+1}}
+  rdaCalendarArtwork(calendarCursor.y,calendarCursor.m);
   $('#monthTitle').textContent=`${months[calendarCursor.m-1]} ${calendarCursor.y}`;$('#calendarYearPill').textContent=calendarCursor.y;
   const first=new Date(Date.UTC(calendarCursor.y,calendarCursor.m-1,1)),days=new Date(Date.UTC(calendarCursor.y,calendarCursor.m,0)).getUTCDate(),prevDays=new Date(Date.UTC(calendarCursor.y,calendarCursor.m-1,0)).getUTCDate(),start=(first.getUTCDay()+6)%7;let html='';
-  for(let i=0;i<42;i++){let y=calendarCursor.y,m=calendarCursor.m,d,out=false;if(i<start){d=prevDays-start+i+1;out=true;m--;if(m===0){m=12;y--}}else if(i>=start+days){d=i-start-days+1;out=true;m++;if(m===13){m=1;y++}}else d=i-start+1;const rr=races.find(r=>r.year===y&&r.month===m&&r.day===d),dayFuture=future.filter(r=>r.year===y&&r.month===m&&r.day===d),fr=dayFuture[0],ev=rr||fr;html+=`<button type="button" class="day-cell ${out?'out':''} ${rr?'has-race':''} ${fr?'has-future':''}" ${ev?`data-event="${ev.eventId}" data-kind="${fr?'future':'done'}" data-date="${y}-${String(m).padStart(2,'0')}-${String(d).padStart(2,'0')}"`:''}>${d}</button>`}
+  for(let i=0;i<42;i++){let y=calendarCursor.y,m=calendarCursor.m,d,out=false;if(i<start){d=prevDays-start+i+1;out=true;m--;if(m===0){m=12;y--}}else if(i>=start+days){d=i-start-days+1;out=true;m++;if(m===13){m=1;y++}}else d=i-start+1;const rr=races.find(r=>r.year===y&&r.month===m&&r.day===d),dayFuture=future.filter(r=>r.year===y&&r.month===m&&r.day===d),fr=dayFuture[0],ev=rr||fr;html+=`<button type="button" class="day-cell ${out?'out':''} ${rr?'has-race':''} ${fr?'has-future':''}" ${ev?`data-event="${ev.eventId}" data-kind="${fr?'future':'done'}" data-date="${y}-${String(m).padStart(2,'0')}-${String(d).padStart(2,'0')}"`:''}><span class="rda-day-number">${d}</span>${rr?'<span class="rda-brush-cross" aria-hidden="true"></span>':''}</button>`}
   $('#monthGrid').innerHTML=html;$$('#monthGrid [data-event]').forEach(b=>b.addEventListener('click',()=>b.dataset.kind==='future'?selectFutureDate(b.dataset.date):selectRace(Number(b.dataset.event))));
 }
 
@@ -433,8 +445,20 @@ function setupRaceArchive(){const a=arr('raceArchive'),s=$('#raceResultSelect');
 function openRaceResult(eventId){go('results');const a=arr('raceArchive'),i=a.findIndex(r=>Number(r.eventId)===Number(eventId)),s=$('#raceResultSelect');if(s&&i>=0){s.value=String(i);renderSelectedRace(i)}}
 
 let selectedRacePodiumChamp=null,selectedFinalPodiumChamp=null;
-function racePodiumStageRDA(rows){const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-return `<div class="race-stage"><div class="drivers">${[rows[1],rows[0],rows[2]].filter(Boolean).map(r=>{const cls=r.pos==1?'gold':r.pos==3?'bronze':'';const image=r.pos==1&&typeof r.car_image==='string'&&/^car_images\/car_[0-9]+\.webp$/.test(r.car_image)?r.car_image:'';return `<article class="driver ${cls}"><div class="identity"><span class="place">${esc(r.pos)}° CLASSIFICATO</span><strong class="name">${esc(r.name)}</strong><span class="time">${esc(r.time||'—')}</span><span class="car">${rdaCarLink(r)}</span></div>${image?`<img class="winner-car-photo" src="${esc(image)}" alt="${esc(r.car||'Auto del vincitore')}" loading="lazy">`:''}<div class="step">${esc(r.pos)}</div></article>`}).join('')}</div></div><footer class="race-footer">RDA · RACING DRIVERS ACADEMY</footer>`}
+const RDA_PODIUM_LIBRARY={"drivers": {"green": {"label": "Verde \u00b7 braccia incrociate", "file": "green.webp"}, "blue": {"label": "Azzurro \u00b7 braccia incrociate", "file": "blue.webp"}, "violet": {"label": "Viola \u00b7 braccia incrociate", "file": "violet.webp"}, "gold": {"label": "Oro \u00b7 braccia incrociate", "file": "gold.webp"}, "red": {"label": "Rosso \u00b7 braccia incrociate", "file": "red.webp"}, "trophy": {"label": "Bianco e viola \u00b7 coppa dorata", "file": "trophy.webp"}, "blueTrophy": {"label": "Bianco e azzurro \u00b7 coppa alzata", "file": "blueTrophy.webp"}, "blackTrophy": {"label": "Nero e viola \u00b7 coppa in mano", "file": "blackTrophy.webp"}, "finger": {"label": "Viola \u00b7 dito alzato", "file": "finger.webp"}, "cheer": {"label": "Bianco e viola \u00b7 braccia alzate", "file": "cheer.webp"}, "whiteChampagne": {"label": "Bianco \u00b7 festa sul podio", "file": "whiteChampagne.webp"}, "blackChampagne": {"label": "Nero \u00b7 festa sul podio", "file": "blackChampagne.webp"}, "jump": {"label": "Bianco e viola \u00b7 esultanza", "file": "jump.webp"}}, "podiums": {"standard": {"label": "RDA \u00b7 palco classico", "file": "standard.webp", "ratio": 1.7768331562167907, "feet": {"first": 49.8, "second": 40.3, "third": 36.4}}, "silver": {"label": "RDA \u00b7 argento", "file": "silver.webp", "ratio": 1.7768331562167907, "feet": {"first": 43.5, "second": 35.8, "third": 32}}, "arena": {"label": "RDA \u00b7 circuito e tribune", "file": "arena.webp", "ratio": 1.7768331562167907, "feet": {"first": 42.5, "second": 35.2, "third": 31.5}}, "studio": {"label": "RDA \u00b7 studio luminoso", "file": "studio.webp", "ratio": 1.5, "feet": {"first": 49.2, "second": 42, "third": 38.7}}, "hosts": {"label": "RDA \u00b7 palco con hostess", "file": "hosts.webp", "ratio": 1.7768331562167907, "feet": {"first": 44.8, "second": 38, "third": 35}}, "christmas": {"label": "Natale \u00b7 box e neve", "file": "christmas.webp", "ratio": 1.5, "feet": {"first": 49, "second": 43, "third": 38.5}}, "christmasStage": {"label": "Natale \u00b7 palco illuminato", "file": "christmasStage.webp", "ratio": 1.7768331562167907, "feet": {"first": 40, "second": 32, "third": 29}}}};
+function racePodiumStageRDA(rows){
+ const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ const race=arr('podiumsByChampionship').find(x=>x.rows===rows)||D.podiumMeta||{};
+ const key=['championshipId','championship','eventId','gara','date','track'].map(k=>race[k]??'').join('|');
+ let n=0;for(const c of key)n=(Math.imul(n,31)+c.charCodeAt(0))>>>0;
+ const lib=RDA_PODIUM_LIBRARY,neutral=['green','blue','violet','gold','red'],winners=['trophy','blueTrophy','blackTrophy','whiteChampagne','blackChampagne','finger','cheer','jump'];
+ const christmas=race.podiumTheme==='christmas'||(!race.podiumTheme&&/natal/i.test(race.championship||race.title||''));
+ const bg=lib.podiums[christmas?'christmas':['standard','silver','arena','studio','hosts'][n%5]];
+ const figures={first:winners[n%winners.length],second:neutral[n%5],third:neutral[(n+2)%5]};
+ const scene=`<div class="rda-podium-art" style="aspect-ratio:${bg.ratio}" aria-label="Podio ufficiale: secondo, primo e terzo classificato"><img class="rda-podium-background" src="assets/rda-podium/${bg.file}" alt="" onerror="this.parentElement.remove()">${[['second',24,2],['third',77,3],['first',50,1]].filter(([, ,pos])=>rows.some(r=>Number(r.pos)===pos)).map(([slot,x])=>{const id=figures[slot],bottom=bg.feet[slot]+(id==='jump'?4:0),height=Math.min(slot==='first'?50:47,97-bottom);return `<img class="rda-podium-figure" src="assets/rda-podium/${lib.drivers[id].file}" alt="${esc(lib.drivers[id].label)}" data-position="${slot}" data-figure="${id}" style="left:${x}%;bottom:${bottom}%;height:${height}%" onerror="this.remove()">`}).join('')}</div>`;
+ return scene+`<div class="rda-podium-identities">${[2,1,3].map(pos=>{const r=rows.find(x=>Number(x.pos)===pos);if(!r)return `<article class="rda-podium-person"><span>${pos}° CLASSIFICATO</span><strong>Non assegnato</strong></article>`;const image=pos===1&&typeof r.car_image==='string'&&/^car_images\/car_[0-9]+\.webp$/.test(r.car_image)?r.car_image:'';return `<article class="rda-podium-person ${pos===1?'rda-podium-winner':''}"><span>${pos}° CLASSIFICATO</span><strong>${esc(r.name)}</strong><b>${esc(r.time||r.status||'—')}</b><span>${rdaCarLink(r)}</span>${image?`<img class="winner-car-photo" src="${esc(image)}" alt="${esc(r.car||'Auto del vincitore')}" loading="lazy">`:''}</article>`}).join('')}</div><footer class="race-footer">RDA · RACING DRIVERS ACADEMY</footer>`;
+}
+
 function bindRacePodiumPhotosRDA(){document.querySelectorAll('#podiumDayFull .winner-car-photo').forEach(img=>img.addEventListener('error',()=>img.remove(),{once:true}))}
 function podiumStageRDA(rows,championship=false){if(!rows||!rows.length)return emptyState(championship?'Podio finale non disponibile':'Nessun podio gara ufficiale');if(!championship)return racePodiumStageRDA(rows);const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); const winner=rows.find(r=>Number(r.pos)===1)||rows[0];return `<div class="ceremony"><canvas class="fireworks" aria-hidden="true"></canvas><button class="motion-control" type="button">Ferma i fuochi d’artificio</button><article class="winner-main"><svg class="trophy" viewBox="0 0 100 110" aria-hidden="true"><defs><linearGradient id="gold" x1="0" x2="1"><stop stop-color="#886025"/><stop offset=".45" stop-color="#ffe6a0"/><stop offset="1" stop-color="#b98a32"/></linearGradient></defs><g fill="url(#gold)"><path d="M28 9H72L67 44Q63 59 50 61Q37 59 33 44Z"/><path d="M45 60H55V86H45Z"/><path d="M33 86H67L73 99H27Z"/><rect x="22" y="99" width="56" height="7" rx="2"/></g><g fill="none" stroke="url(#gold)" stroke-width="7"><path d="M29 16H14V30Q14 48 36 48"/><path d="M71 16H86V30Q86 48 64 48"/></g><path d="M43 15H49L46 45H40Z" fill="#fff3c377"/></svg><div class="champ-title">CAMPIONE RDA</div><div class="winner-name">${esc(winner.name)}</div><div class="season-title">CLASSIFICA FINALE UFFICIALE</div><div class="score"><strong>${esc(winner.pts??0)}</strong><span>PUNTI FINALI</span></div></article><div class="honours">${rows.filter(r=>Number(r.pos)!==1).slice(0,2).map(r=>`<article class="honour ${Number(r.pos)===3?'bronze':''}"><span class="place">${esc(r.pos)}° · ${Number(r.pos)===2?'VICECAMPIONE':'TERZO POSTO'}</span><strong>${esc(r.name)}</strong><div class="points">${esc(r.pts??0)}<small>PUNTI</small></div></article>`).join('')}</div><div class="final-foot">RDA · HALL OF CHAMPIONS</div></div>`;}
 function renderPodiumsByChampionship(){
@@ -624,6 +648,23 @@ function rdaPenaltyTime(r){
   const original=Number(r.rdaSeconds)>0&&r.originalTime?`<br><small>Senza RDA: ${rdaEscape(r.originalTime)}</small>`:'';
   return `<span style="white-space:normal">${time}<br><small>${rdaEscape(r.rdaLabel)}</small>${original}</span>`;
 }
+let rdaJollyDisplayedDriver=null;
+function rdaJollyCard(d,at=new Date()){
+  rdaJollyDisplayedDriver=d;
+  const date=new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Rome'}).format(at);
+  const before=date<'2027-01-01',year=before?2027:Number(date.slice(0,4));
+  const current=Number(d.rdaJollyYear)===year&&d.rdaJollyActive===true;
+  const available=current&&d.rdaJollyAvailable===true;
+  const state=before?'IN ARRIVO':current?(available?'DISPONIBILE · 1 / 1':'UTILIZZATO · 0 / 1'):'DATI DA AGGIORNARE';
+  return `<section data-jolly-date="${date}" class="rda-jolly-card ${before?'pending':available?'available':current?'used':'pending'}" aria-label="Carta Jolly RDA ${year}"><div class="rda-joker" aria-hidden="true"><span>J</span><b>🃏</b><span>J</span></div><div class="rda-jolly-body"><small>JOLLY TECNICO · ${year}</small><strong>Una seconda possibilità</strong><span class="rda-jolly-state">${state}</span>${before?'<small class="rda-jolly-date">Disponibile dal 1 gennaio 2027</small>':''}</div></section>`;
+}
+function rdaRefreshJollyDate(){
+  const card=document.querySelector('.rda-jolly-card');
+  const date=new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Rome'}).format(new Date());
+  if(card&&rdaJollyDisplayedDriver&&card.dataset.jollyDate!==date)card.outerHTML=rdaJollyCard(rdaJollyDisplayedDriver);
+}
+document.addEventListener('visibilitychange',rdaRefreshJollyDate);
+setInterval(rdaRefreshJollyDate,30000);
 function rdaLicenceCard(d){
   const p=Number(d.rdaLicencePoints??10), n=Number(d.rdaPenaltyCount??0);
   const points=Number.isFinite(p)?Math.max(0,Math.min(10,Math.trunc(p))):10;
@@ -634,9 +675,7 @@ function rdaLicenceCard(d){
   const tile=today
     ?`<button type="button" id="rdaPenaltyToday">${total}<small>Penalità di oggi · Vedi comunicati →</small></button>`
     :`<span>${total}</span>`;
-  const jy=Number(d.rdaJollyYear);
-  const jolly=Number.isInteger(jy)&&jy>=2027
-    ?`<h3>Jolly tecnico ${rdaEscape(jy)}</h3><div class="identity-stats"><span>${d.rdaJollyActive!==true?'Disponibile dal 1° gennaio 2027':d.rdaJollyAvailable===true?'Disponibile: <b>1 / 1</b>':'Utilizzato: <b>0 / 1</b>'}</span><span>Recupero autorizzato dal CDA · non cumulabile</span></div>`:'';
+  const jolly=rdaJollyCard(d);
   return `<h3>Patente RDA</h3><div class="identity-stats"><span>Punti Patente RDA: <b>${points} / 10</b></span>${tile}</div>${jolly}`;
 }
 
