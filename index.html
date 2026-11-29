@@ -45,6 +45,8 @@
 #rdaRacePoints .race-points-score{display:inline-block;background:#0b384b;color:#98f1ff;padding:4px 9px;border-radius:20px;font-weight:800;font-variant-numeric:tabular-nums}
 #rdaRacePoints .race-points-leader .race-points-score{background:#584222;color:#ffe6a4}
 </style>
+<link rel="stylesheet" href="rda-calendar-jolly.css?v=1">
+<link rel="stylesheet" href="rda-podium.css?v=1">
 </head>
 <body>
 <section id="rdaAuthGate" class="rda-auth-gate" aria-labelledby="rdaAuthTitle">
@@ -154,17 +156,18 @@
       <div id="rdaRegulationsList"></div>
     </section>
     <section class="view" data-view="calendar">
-      <div class="section-head calendar-title"><div><div class="eyebrow">STORICO UFFICIALE RDA</div><h2>Calendario Gare</h2><p>Verde: gara disputata e ufficiale. Rosso: prossimo appuntamento già programmato nel Manager.</p></div><span class="live-pill" id="calendarYearPill">2026</span></div>
+      <div class="section-head calendar-title"><div><div class="eyebrow">STORICO UFFICIALE RDA</div><h2>Calendario Gare</h2><p>X verde: gara disputata e ufficiale. Pallino rosso: prossimo appuntamento già programmato nel Manager.</p></div><span class="live-pill" id="calendarYearPill">2026</span></div>
       <div class="calendar-layout">
         <article class="calendar-panel panel">
+          <div id="rdaCalendarArtwork" hidden><img id="rdaCalendarImage" alt="" decoding="async"></div>
           <div class="month-head"><button id="prevMonth" aria-label="Mese precedente">‹</button><strong id="monthTitle">—</strong><button id="nextMonth" aria-label="Mese successivo">›</button></div>
           <div class="week-head"><span>LUN</span><span>MAR</span><span>MER</span><span>GIO</span><span>VEN</span><span>SAB</span><span>DOM</span></div>
           <div class="month-grid" id="monthGrid"></div>
-          <div class="calendar-legend"><span><i class="dot done"></i> Gara disputata</span><span><i class="dot future"></i> Gara futura</span><span><i class="dot none"></i> Nessun evento</span></div>
+          <div class="calendar-legend"><span><span class="rda-done-legend" aria-hidden="true">×</span> Gara disputata</span><span><i class="dot future"></i> Gara futura</span><span><i class="dot none"></i> Nessun evento</span></div>
         </article>
 
         <article class="race-detail panel" id="raceDetail">
-          <div class="detail-empty">Seleziona una data verde o rossa del calendario.</div>
+          <div class="detail-empty">Seleziona una data con la X verde o il pallino rosso.</div>
         </article>
       </div>
       <div class="section-head"><div><div class="eyebrow">ARCHIVIO STAGIONE</div><h2>Gare disputate</h2></div></div>
@@ -413,7 +416,7 @@
 </dialog>
 <script src="data.js?v=449"></script>
 <script src="rda-push.js?v=6"></script>
-<script src="app.js?v=rda-jolly-2027-v1"></script>
+<script src="app.js?v=rda-podium-v1"></script>
 <script src="car-card.js?v=gt7-1"></script>
 <script>
 
