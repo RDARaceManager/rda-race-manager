@@ -571,3 +571,59 @@ button.rda-my-champs-row{width:100%;min-height:54px;text-align:left;background:t
 #rdaRankingPoints th:nth-child(2),#rdaRankingPoints td:nth-child(2){width:48%;white-space:normal;overflow-wrap:anywhere}
 #rdaRankingPoints th:last-child,#rdaRankingPoints td:last-child{width:40%;text-align:right}
 #rdaRankingPoints .race-points-score{max-width:100%;font-size:clamp(12px,3.8vw,16px);white-space:nowrap}
+
+
+#rdaRankingEvolution{font-family:Arial,sans-serif;color:#f1f5ff;padding:0 0 12px}
+#rdaRankingEvolution *{box-sizing:border-box}
+#rdaRankingEvolution [hidden]{display:none!important}
+#rdaRankingEvolution .rank-app{max-width:620px;margin:auto;background:#0b1830;border:1px solid #29587d;border-radius:16px;overflow:hidden}
+#rdaRankingEvolution header{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;background:#050e1e;padding:20px 16px;border-bottom:1px solid #234660}
+#rdaRankingEvolution header strong{font-size:17px;letter-spacing:.5px}
+#rdaRankingEvolution header>span{font-size:11px;color:#66d8ec}
+#rdaRankingEvolution .rank-tabs{display:flex;gap:8px;padding:10px;background:#081321}
+#rdaRankingEvolution button,#rdaRankingEvolution select{font:inherit;min-height:44px;border:1px solid #344e70;background:#13243e;color:#f1f5ff;border-radius:9px}
+#rdaRankingEvolution button{padding:10px}
+#rdaRankingEvolution .rank-tabs button{flex:1;font-size:14px}
+#rdaRankingEvolution .rank-tabs button[aria-pressed="true"]{background:linear-gradient(120deg,#234780,#642b9d);border-color:#a36be7}
+#rdaRankingEvolution .rank-intro{padding:20px 16px 16px}
+#rdaRankingEvolution .rank-intro>span,#rdaRankingEvolution .rank-value-line span{font-size:11px;letter-spacing:.6px;color:#6bdbeb}
+#rdaRankingEvolution h2{font-size:24px;margin:10px 0}
+#rdaRankingEvolution p{font-size:13px;color:#b8c7df;line-height:1.5;margin:8px 0}
+#rdaRankingEvolution .rank-table{border-collapse:collapse;width:100%;font-size:14px;table-layout:fixed}
+#rdaRankingEvolution th{font-size:11px;color:#63e1f5;text-align:left;background:#09152b;padding:13px 8px}
+#rdaRankingEvolution th:first-child{width:9%}#rdaRankingEvolution th:nth-child(2){width:43%}#rdaRankingEvolution th:nth-child(3){width:25%;text-align:right}#rdaRankingEvolution th:nth-child(4){width:23%;text-align:right}
+#rdaRankingEvolution td{padding:10px 8px;border-top:1px solid #20334e;background:#10213c}
+#rdaRankingEvolution td:nth-child(3),#rdaRankingEvolution td:last-child{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+#rdaRankingEvolution td:first-child{font-weight:bold;color:#d9e4f6}
+#rdaRankingEvolution td button{background:none;border:0;color:#fff;padding:3px 0;text-align:left;min-height:34px;overflow-wrap:anywhere;width:100%;border-radius:0;font-size:14px}
+#rdaRankingEvolution .rank-up{color:#66e4a3}#rdaRankingEvolution .rank-down{color:#ff868b}#rdaRankingEvolution .rank-flat{color:#bdcde3}
+#rdaRankingEvolution .rank-more{display:block;margin:14px auto;background:#182c49;font-size:13px}
+#rdaRankingEvolution .rank-footnote{padding:4px 16px 14px;font-size:12px}
+#rdaRankingEvolution label{display:block;font-size:12px;color:#bed0e8;margin-bottom:8px}
+#rdaRankingEvolution select{width:100%;padding:10px;font-size:16px}
+#rdaRankingEvolution .rank-value-line{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:22px}
+#rdaRankingEvolution .rank-value-line h2{font-size:36px;color:#64dbe8;margin:7px 0 0;font-variant-numeric:tabular-nums}
+#rdaRankingEvolution .rank-value-line>strong{font-size:19px;white-space:nowrap}
+#rdaRankingEvolution .rank-chart-area{background:#142743;margin:0 12px;border-radius:14px;padding:15px 12px}
+#rdaRankingEvolution .rank-chart-heading{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:14px;margin-bottom:8px}
+#rdaRankingEvolution .rank-chart-heading span{font-size:12px;color:#bbcee8}
+#rdaRankingEvolution .rank-chart{display:block;width:100%;height:290px;touch-action:pan-y}
+#rdaRankingEvolution .rank-chart text{font:12px Arial;fill:#b4c6df}
+#rdaRankingEvolution .rank-slider-label{margin-top:12px;margin-bottom:3px}
+#rdaRankingEvolution input[type="range"]{display:block;width:100%;min-height:40px;accent-color:#3b9fff;margin:0}
+#rdaRankingEvolution .rank-selected{padding:18px 16px;border-bottom:1px solid #263a57}
+#rdaRankingEvolution .rank-race-label{font-size:13px;line-height:1.5;color:#d4e2f5;overflow-wrap:anywhere}
+#rdaRankingEvolution .rank-selected-values{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:17px}
+#rdaRankingEvolution .rank-selected-values span{font-size:11px;color:#bdcce2;display:block;margin-bottom:7px}
+#rdaRankingEvolution .rank-selected-values strong{font-size:20px;font-variant-numeric:tabular-nums}
+#rdaRankingEvolution .rank-selected p{font-size:12px;color:#d6ca9b;margin:12px 0 0}
+#rdaRankingEvolution .rank-facts{display:flex;justify-content:space-between;gap:12px;padding:18px 16px;font-size:12px;color:#afc1db}
+#rdaRankingEvolution .rank-facts b{display:block;margin-top:6px;color:#f1f5ff;font-size:17px}
+#rdaRankingEvolution details{margin:0 16px 12px}#rdaRankingEvolution summary{font-size:13px;padding:10px 0;min-height:44px;color:#a5d7ff}
+#rdaRankingEvolution .rank-audit table{width:100%;font-size:12px;border-collapse:collapse;table-layout:fixed}#rdaRankingEvolution .rank-audit td{border-bottom:1px solid #253951;padding:9px 3px;overflow-wrap:anywhere}#rdaRankingEvolution .rank-audit td:last-child{text-align:right;white-space:nowrap}
+#rdaRankingEvolution footer{padding:14px 16px;background:#071120;color:#8fb5cd;font-size:11px;line-height:1.5}
+@media(max-width:360px){#rdaRankingEvolution .rank-table,#rdaRankingEvolution td button{font-size:12px}#rdaRankingEvolution .rank-selected-values strong{font-size:17px}#rdaRankingEvolution .rank-tabs button{font-size:12px;padding:8px}#rdaRankingEvolution .rank-chart-area{margin:0 7px;padding:12px 7px}}
+
+#rdaRankingModes button{flex:1;min-width:100px;font-size:14px}
+.rda-ranking-name{border:0;background:none;color:inherit;padding:5px 0;font:inherit;min-height:36px;text-align:left;overflow-wrap:anywhere}
+.rda-ranking-up{color:#66e4a3;white-space:nowrap}.rda-ranking-down{color:#ff868b;white-space:nowrap}.rda-ranking-flat{color:#bdcde3;white-space:nowrap}
