@@ -1,7 +1,9 @@
-const CACHE='rda-mobile-layout-20261201';
+const CACHE='rda-ranking-evolution-20261201';
 // Added only a versioned app asset; existing push handlers are retained.
 const REGULATION_CACHE='rda-regulation-documents-v1';
 const ASSETS=['./app.js?v=rda-jolly-2027-v1','./','./index.html','./styles.css','./app.js','./manifest.webmanifest','./assets/rda-mark.png?v=rda-logo-v38','./assets/rda-icon-192.png?v=rda-logo-v38','./assets/rda-icon-512.png?v=rda-logo-v38','./assets/rda-icon-maskable-512.png?v=rda-logo-v38','./assets/apple-touch-icon.png?v=rda-logo-v38','./assets/calendario-settembre-2026.jpg','./assets/rda-home-hero-v460.png'];
+ASSETS.push("./app.js?v=rda-ranking-evolution-20261201","./styles.css");
+
 ASSETS.push("./app.js?v=rda-mobile-layout-20261201","./styles.css");
 
 ASSETS.push(...["./app.js?v=rda-grafica-v2", "./rda-podium.css?v=2", "./rda-calendar-jolly.css?v=2"]);
