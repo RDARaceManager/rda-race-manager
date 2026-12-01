@@ -559,3 +559,15 @@ button.rda-my-champs-row{width:100%;min-height:54px;text-align:left;background:t
 .rda-my-presence { color: #cdb5ff; text-align: right; font-variant-numeric: tabular-nums; }
 .rda-my-presence strong { white-space: nowrap; }
 .rda-my-presence.rda-my-presence-full { color: #72eed5; }
+
+/* Bound the native race selector to the phone width; ranking figures are unchanged. */
+.content>.view{min-width:0}
+#rdaRankingRace{min-width:0;width:100%;max-width:100%}
+#rdaRankingRace>label{display:block;margin:12px 0 7px;font-size:14px}
+#rdaRankingRaceSelect{display:block;box-sizing:border-box;width:100%;max-width:100%;min-width:0;min-height:44px;padding:10px 32px 10px 12px;border:1px solid #3a83a4;border-radius:10px;background:#10253d;color:#eef6ff;font:inherit;font-size:16px;text-overflow:ellipsis;overflow:hidden}
+#rdaRankingPoints{box-sizing:border-box;min-width:0;max-width:100%;margin-top:12px}
+#rdaRankingPoints table{width:100%;table-layout:fixed}
+#rdaRankingPoints th:first-child,#rdaRankingPoints td:first-child{width:12%}
+#rdaRankingPoints th:nth-child(2),#rdaRankingPoints td:nth-child(2){width:48%;white-space:normal;overflow-wrap:anywhere}
+#rdaRankingPoints th:last-child,#rdaRankingPoints td:last-child{width:40%;text-align:right}
+#rdaRankingPoints .race-points-score{max-width:100%;font-size:clamp(12px,3.8vw,16px);white-space:nowrap}
