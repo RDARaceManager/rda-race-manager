@@ -254,7 +254,7 @@ function rdaCalendarArtwork(year,month){
 }
 function renderCalendar(){
   const races=arr('completedRaces'),future=arr('futureRaces');
-  if(!calendarCursor){const lr=latestRace(),nr=future[0],now=new Date();calendarCursor=now.getFullYear()===2026&&now.getMonth()===10?{y:2026,m:12}:nr?{y:nr.year,m:nr.month}:lr?{y:lr.year,m:lr.month}:{y:now.getFullYear(),m:now.getMonth()+1}}
+  if(!calendarCursor)calendarCursor=rdaCurrentCalendarMonth();
   rdaCalendarArtwork(calendarCursor.y,calendarCursor.m);
   $('#monthTitle').textContent=`${months[calendarCursor.m-1]} ${calendarCursor.y}`;$('#calendarYearPill').textContent=calendarCursor.y;
   const first=new Date(Date.UTC(calendarCursor.y,calendarCursor.m-1,1)),days=new Date(Date.UTC(calendarCursor.y,calendarCursor.m,0)).getUTCDate(),prevDays=new Date(Date.UTC(calendarCursor.y,calendarCursor.m-1,0)).getUTCDate(),start=(first.getUTCDay()+6)%7;let html='';
@@ -1233,3 +1233,21 @@ function setupRankingRaceModes(){
   select.addEventListener('change',render);
 }
 setupRankingRaceModes();
+
+// Calendar follows today's month at launch/resume; manual browsing stays intact while active.
+function rdaCurrentCalendarMonth(){
+  const parts=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Rome',year:'numeric',month:'numeric'}).formatToParts(new Date());
+  return {y:Number(parts.find(p=>p.type==='year').value),m:Number(parts.find(p=>p.type==='month').value)};
+}
+(function rdaCalendarResume(){
+  let observed=rdaCurrentCalendarMonth();
+  function reset(){
+    observed=rdaCurrentCalendarMonth();calendarCursor={...observed};selectedRace=null;renderCalendar();
+  }
+  document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')reset();});
+  window.addEventListener('pageshow',reset);
+  setInterval(()=>{
+    const now=rdaCurrentCalendarMonth();
+    if(document.visibilityState==='visible'&&(now.y!==observed.y||now.m!==observed.m))reset();
+  },60000);
+})();
