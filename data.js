@@ -44,6 +44,20 @@ window.RDA_DATA = {
     },
     {
       "pos": 2,
+      "name": "Knowhere_7",
+      "car": "MiTo '09",
+      "carId": 132,
+      "session": "21:00",
+      "time": "30:13.306",
+      "status": "FINITO",
+      "rdaSeconds": 0,
+      "rdaLastPlace": false,
+      "rdaZeroRanking": false,
+      "rdaLabel": "",
+      "originalTime": ""
+    },
+    {
+      "pos": 3,
       "name": "Spano19",
       "car": "MiTo '09",
       "carId": 132,
@@ -57,7 +71,7 @@ window.RDA_DATA = {
       "originalTime": ""
     },
     {
-      "pos": 3,
+      "pos": 4,
       "name": "Mauri8156",
       "car": "MiTo '09",
       "carId": 132,
@@ -71,7 +85,7 @@ window.RDA_DATA = {
       "originalTime": ""
     },
     {
-      "pos": 4,
+      "pos": 5,
       "name": "Izras1990",
       "car": "MiTo '09",
       "carId": 132,
@@ -85,7 +99,7 @@ window.RDA_DATA = {
       "originalTime": ""
     },
     {
-      "pos": 5,
+      "pos": 6,
       "name": "supercucca",
       "car": "MiTo '09",
       "carId": 132,
@@ -99,7 +113,21 @@ window.RDA_DATA = {
       "originalTime": ""
     },
     {
-      "pos": 6,
+      "pos": 7,
+      "name": "xxsiculo96xx",
+      "car": "MiTo '09",
+      "carId": 132,
+      "session": "21:00",
+      "time": "30:22.109",
+      "status": "FINITO",
+      "rdaSeconds": 0,
+      "rdaLastPlace": false,
+      "rdaZeroRanking": false,
+      "rdaLabel": "",
+      "originalTime": ""
+    },
+    {
+      "pos": 8,
       "name": "brown_dsc",
       "car": "MiTo '09",
       "carId": 132,
@@ -113,7 +141,49 @@ window.RDA_DATA = {
       "originalTime": ""
     },
     {
-      "pos": 7,
+      "pos": 9,
+      "name": "SpeedSparco",
+      "car": "MiTo '09",
+      "carId": 132,
+      "session": "21:00",
+      "time": "30:27.286",
+      "status": "FINITO",
+      "rdaSeconds": 0,
+      "rdaLastPlace": false,
+      "rdaZeroRanking": false,
+      "rdaLabel": "",
+      "originalTime": ""
+    },
+    {
+      "pos": 10,
+      "name": "forte984riso",
+      "car": "MiTo '09",
+      "carId": 132,
+      "session": "21:00",
+      "time": "30:27.318",
+      "status": "FINITO",
+      "rdaSeconds": 0,
+      "rdaLastPlace": false,
+      "rdaZeroRanking": false,
+      "rdaLabel": "",
+      "originalTime": ""
+    },
+    {
+      "pos": 11,
+      "name": "G-BERNA",
+      "car": "MiTo '09",
+      "carId": 132,
+      "session": "23:00 · Stanza 2",
+      "time": "30:28.363",
+      "status": "FINITO",
+      "rdaSeconds": 0,
+      "rdaLastPlace": false,
+      "rdaZeroRanking": false,
+      "rdaLabel": "",
+      "originalTime": ""
+    },
+    {
+      "pos": 12,
       "name": "NICOLACI1966",
       "car": "MiTo '09",
       "carId": 132,
@@ -127,7 +197,7 @@ window.RDA_DATA = {
       "originalTime": ""
     },
     {
-      "pos": 8,
+      "pos": 13,
       "name": "stoccametuttu",
       "car": "MiTo '09",
       "carId": 132,
@@ -141,7 +211,7 @@ window.RDA_DATA = {
       "originalTime": ""
     },
     {
-      "pos": 9,
+      "pos": 14,
       "name": "Cinciripini79",
       "car": "MiTo '09",
       "carId": 132,
@@ -155,7 +225,21 @@ window.RDA_DATA = {
       "originalTime": ""
     },
     {
-      "pos": 10,
+      "pos": 15,
+      "name": "PYX69",
+      "car": "MiTo '09",
+      "carId": 132,
+      "session": "23:00 · Stanza 2",
+      "time": "30:34.470",
+      "status": "FINITO",
+      "rdaSeconds": 0,
+      "rdaLastPlace": false,
+      "rdaZeroRanking": false,
+      "rdaLabel": "",
+      "originalTime": ""
+    },
+    {
+      "pos": 16,
       "name": "danwolk_68",
       "car": "MiTo '09",
       "carId": 132,
@@ -169,7 +253,7 @@ window.RDA_DATA = {
       "originalTime": ""
     },
     {
-      "pos": 11,
+      "pos": 17,
       "name": "Onmanuel-Btw_09",
       "car": "MiTo '09",
       "carId": 132,
@@ -183,7 +267,21 @@ window.RDA_DATA = {
       "originalTime": ""
     },
     {
-      "pos": 12,
+      "pos": 18,
+      "name": "Granata_93",
+      "car": "MiTo '09",
+      "carId": 132,
+      "session": "21:00",
+      "time": "30:37.988",
+      "status": "FINITO",
+      "rdaSeconds": 0,
+      "rdaLastPlace": false,
+      "rdaZeroRanking": false,
+      "rdaLabel": "",
+      "originalTime": ""
+    },
+    {
+      "pos": 19,
       "name": "gallo_opc_2",
       "car": "MiTo '09",
       "carId": 132,
@@ -197,7 +295,21 @@ window.RDA_DATA = {
       "originalTime": ""
     },
     {
-      "pos": 13,
+      "pos": 20,
+      "name": "ghostman_79",
+      "car": "MiTo '09",
+      "carId": 132,
+      "session": "21:00",
+      "time": "30:47.657",
+      "status": "FINITO",
+      "rdaSeconds": 0,
+      "rdaLastPlace": false,
+      "rdaZeroRanking": false,
+      "rdaLabel": "",
+      "originalTime": ""
+    },
+    {
+      "pos": 21,
       "name": "luglio88",
       "car": "MiTo '09",
       "carId": 132,
@@ -211,7 +323,35 @@ window.RDA_DATA = {
       "originalTime": ""
     },
     {
-      "pos": 14,
+      "pos": 22,
+      "name": "luigigar89",
+      "car": "MiTo '09",
+      "carId": 132,
+      "session": "23:00 · Stanza 2",
+      "time": "30:49.012",
+      "status": "FINITO",
+      "rdaSeconds": 0,
+      "rdaLastPlace": false,
+      "rdaZeroRanking": false,
+      "rdaLabel": "",
+      "originalTime": ""
+    },
+    {
+      "pos": 23,
+      "name": "blmta73",
+      "car": "MiTo '09",
+      "carId": 132,
+      "session": "23:00 · Stanza 2",
+      "time": "30:50.205",
+      "status": "FINITO",
+      "rdaSeconds": 0,
+      "rdaLastPlace": false,
+      "rdaZeroRanking": false,
+      "rdaLabel": "",
+      "originalTime": ""
+    },
+    {
+      "pos": 24,
       "name": "MMRT_CERQUI83",
       "car": "MiTo '09",
       "carId": 132,
@@ -225,7 +365,7 @@ window.RDA_DATA = {
       "originalTime": ""
     },
     {
-      "pos": 15,
+      "pos": 25,
       "name": "VanMike91",
       "car": "MiTo '09",
       "carId": 132,
@@ -239,7 +379,7 @@ window.RDA_DATA = {
       "originalTime": ""
     },
     {
-      "pos": 16,
+      "pos": 26,
       "name": "ninok_90",
       "car": "MiTo '09",
       "carId": 132,
@@ -253,7 +393,21 @@ window.RDA_DATA = {
       "originalTime": ""
     },
     {
-      "pos": 17,
+      "pos": 27,
+      "name": "Dom_78_furious",
+      "car": "MiTo '09",
+      "carId": 132,
+      "session": "21:00",
+      "time": "30:59.851",
+      "status": "FINITO",
+      "rdaSeconds": 0,
+      "rdaLastPlace": false,
+      "rdaZeroRanking": false,
+      "rdaLabel": "",
+      "originalTime": ""
+    },
+    {
+      "pos": 28,
       "name": "illibrosnavi",
       "car": "MiTo '09",
       "carId": 132,
@@ -267,7 +421,21 @@ window.RDA_DATA = {
       "originalTime": ""
     },
     {
-      "pos": 18,
+      "pos": 29,
+      "name": "cambridgino92",
+      "car": "MiTo '09",
+      "carId": 132,
+      "session": "23:00 · Stanza 2",
+      "time": "31:06.398",
+      "status": "FINITO",
+      "rdaSeconds": 0,
+      "rdaLastPlace": false,
+      "rdaZeroRanking": false,
+      "rdaLabel": "",
+      "originalTime": ""
+    },
+    {
+      "pos": 30,
       "name": "Playaz-136",
       "car": "MiTo '09",
       "carId": 132,
@@ -281,7 +449,49 @@ window.RDA_DATA = {
       "originalTime": ""
     },
     {
-      "pos": 19,
+      "pos": 31,
+      "name": "Squilybrio",
+      "car": "MiTo '09",
+      "carId": 132,
+      "session": "21:00",
+      "time": "31:10.228",
+      "status": "FINITO",
+      "rdaSeconds": 0,
+      "rdaLastPlace": false,
+      "rdaZeroRanking": false,
+      "rdaLabel": "",
+      "originalTime": ""
+    },
+    {
+      "pos": 32,
+      "name": "danilomarika89",
+      "car": "MiTo '09",
+      "carId": 132,
+      "session": "21:00",
+      "time": "31:15.811",
+      "status": "FINITO",
+      "rdaSeconds": 0,
+      "rdaLastPlace": false,
+      "rdaZeroRanking": false,
+      "rdaLabel": "",
+      "originalTime": ""
+    },
+    {
+      "pos": 33,
+      "name": "Orsetto63",
+      "car": "MiTo '09",
+      "carId": 132,
+      "session": "23:00 · Stanza 2",
+      "time": "31:18.212",
+      "status": "FINITO",
+      "rdaSeconds": 0,
+      "rdaLastPlace": false,
+      "rdaZeroRanking": false,
+      "rdaLabel": "",
+      "originalTime": ""
+    },
+    {
+      "pos": 34,
       "name": "Alessin",
       "car": "MiTo '09",
       "carId": 132,
@@ -295,7 +505,7 @@ window.RDA_DATA = {
       "originalTime": ""
     },
     {
-      "pos": 20,
+      "pos": 35,
       "name": "kakovts",
       "car": "MiTo '09",
       "carId": 132,
@@ -309,7 +519,7 @@ window.RDA_DATA = {
       "originalTime": ""
     },
     {
-      "pos": 21,
+      "pos": 36,
       "name": "MaxMossa",
       "car": "MiTo '09",
       "carId": 132,
@@ -323,7 +533,7 @@ window.RDA_DATA = {
       "originalTime": ""
     },
     {
-      "pos": 22,
+      "pos": 37,
       "name": "Luciosly",
       "car": "MiTo '09",
       "carId": 132,
@@ -337,7 +547,49 @@ window.RDA_DATA = {
       "originalTime": ""
     },
     {
-      "pos": 23,
+      "pos": 38,
+      "name": "Pasky_Alfa",
+      "car": "MiTo '09",
+      "carId": 132,
+      "session": "23:00 · Stanza 2",
+      "time": "—",
+      "status": "1giro",
+      "rdaSeconds": 0,
+      "rdaLastPlace": false,
+      "rdaZeroRanking": false,
+      "rdaLabel": "",
+      "originalTime": ""
+    },
+    {
+      "pos": 39,
+      "name": "Vimdav",
+      "car": "MiTo '09",
+      "carId": 132,
+      "session": "21:00",
+      "time": "—",
+      "status": "1 giro",
+      "rdaSeconds": 0,
+      "rdaLastPlace": false,
+      "rdaZeroRanking": false,
+      "rdaLabel": "",
+      "originalTime": ""
+    },
+    {
+      "pos": 40,
+      "name": "ICIOmnt",
+      "car": "MiTo '09",
+      "carId": 132,
+      "session": "21:00",
+      "time": "—",
+      "status": "1 giro",
+      "rdaSeconds": 0,
+      "rdaLastPlace": false,
+      "rdaZeroRanking": false,
+      "rdaLabel": "",
+      "originalTime": ""
+    },
+    {
+      "pos": 41,
       "name": "a88312alfa",
       "car": "MiTo '09",
       "carId": 132,
@@ -351,7 +603,7 @@ window.RDA_DATA = {
       "originalTime": ""
     },
     {
-      "pos": 24,
+      "pos": 42,
       "name": "streetracer2701",
       "car": "MiTo '09",
       "carId": 132,
@@ -365,7 +617,7 @@ window.RDA_DATA = {
       "originalTime": ""
     },
     {
-      "pos": 25,
+      "pos": 43,
       "name": "LordAki_88",
       "car": "MiTo '09",
       "carId": 132,
@@ -379,11 +631,39 @@ window.RDA_DATA = {
       "originalTime": ""
     },
     {
-      "pos": 26,
+      "pos": 44,
       "name": "tony123230",
       "car": "MiTo '09",
       "carId": 132,
       "session": "18:00 · Stanza 2",
+      "time": "—",
+      "status": "DSQ",
+      "rdaSeconds": 0,
+      "rdaLastPlace": false,
+      "rdaZeroRanking": false,
+      "rdaLabel": "",
+      "originalTime": ""
+    },
+    {
+      "pos": 45,
+      "name": "Ivlaisdead",
+      "car": "MiTo '09",
+      "carId": 132,
+      "session": "23:00 · Stanza 2",
+      "time": "—",
+      "status": "DSQ",
+      "rdaSeconds": 0,
+      "rdaLastPlace": false,
+      "rdaZeroRanking": false,
+      "rdaLabel": "",
+      "originalTime": ""
+    },
+    {
+      "pos": 46,
+      "name": "lucap1969",
+      "car": "MiTo '09",
+      "carId": 132,
+      "session": "23:00 · Stanza 2",
       "time": "—",
       "status": "DSQ",
       "rdaSeconds": 0,
@@ -401,126 +681,226 @@ window.RDA_DATA = {
     },
     {
       "pos": 2,
-      "name": "Spano19",
+      "name": "Knowhere_7",
       "pts": 45
     },
     {
       "pos": 3,
-      "name": "Mauri8156",
+      "name": "Spano19",
       "pts": 43
     },
     {
       "pos": 4,
-      "name": "Izras1990",
+      "name": "Mauri8156",
       "pts": 40
     },
     {
       "pos": 5,
-      "name": "supercucca",
+      "name": "Izras1990",
       "pts": 38
     },
     {
       "pos": 6,
-      "name": "brown_dsc",
+      "name": "supercucca",
       "pts": 36
     },
     {
       "pos": 7,
-      "name": "NICOLACI1966",
+      "name": "xxsiculo96xx",
       "pts": 34
     },
     {
       "pos": 8,
-      "name": "stoccametuttu",
+      "name": "brown_dsc",
       "pts": 32
     },
     {
       "pos": 9,
-      "name": "Cinciripini79",
+      "name": "SpeedSparco",
       "pts": 30
     },
     {
       "pos": 10,
-      "name": "danwolk_68",
+      "name": "forte984riso",
       "pts": 27
     },
     {
       "pos": 11,
-      "name": "Onmanuel-Btw_09",
+      "name": "G-BERNA",
       "pts": 25
     },
     {
       "pos": 12,
-      "name": "gallo_opc_2",
+      "name": "NICOLACI1966",
       "pts": 22
     },
     {
       "pos": 13,
-      "name": "luglio88",
+      "name": "stoccametuttu",
       "pts": 20
     },
     {
       "pos": 14,
-      "name": "MMRT_CERQUI83",
+      "name": "Cinciripini79",
       "pts": 18
     },
     {
       "pos": 15,
-      "name": "VanMike91",
+      "name": "PYX69",
       "pts": 16
     },
     {
       "pos": 16,
-      "name": "ninok_90",
+      "name": "danwolk_68",
       "pts": 15
     },
     {
       "pos": 17,
-      "name": "illibrosnavi",
+      "name": "Onmanuel-Btw_09",
       "pts": 14
     },
     {
       "pos": 18,
-      "name": "Playaz-136",
+      "name": "Granata_93",
       "pts": 13
     },
     {
       "pos": 19,
-      "name": "Alessin",
-      "pts": 11
+      "name": "gallo_opc_2",
+      "pts": 12
     },
     {
       "pos": 20,
-      "name": "kakovts",
+      "name": "ghostman_79",
       "pts": 11
     },
     {
       "pos": 21,
-      "name": "Luciosly",
-      "pts": 11
+      "name": "luglio88",
+      "pts": 10
     },
     {
       "pos": 22,
-      "name": "MaxMossa",
-      "pts": 11
+      "name": "luigigar89",
+      "pts": 9
     },
     {
       "pos": 23,
+      "name": "blmta73",
+      "pts": 8
+    },
+    {
+      "pos": 24,
+      "name": "MMRT_CERQUI83",
+      "pts": 7
+    },
+    {
+      "pos": 25,
+      "name": "VanMike91",
+      "pts": 6
+    },
+    {
+      "pos": 26,
+      "name": "ninok_90",
+      "pts": 5
+    },
+    {
+      "pos": 27,
+      "name": "Dom_78_furious",
+      "pts": 4
+    },
+    {
+      "pos": 28,
+      "name": "illibrosnavi",
+      "pts": 3
+    },
+    {
+      "pos": 29,
+      "name": "cambridgino92",
+      "pts": 2
+    },
+    {
+      "pos": 30,
+      "name": "Alessin",
+      "pts": 1
+    },
+    {
+      "pos": 31,
+      "name": "danilomarika89",
+      "pts": 1
+    },
+    {
+      "pos": 32,
+      "name": "ICIOmnt",
+      "pts": 1
+    },
+    {
+      "pos": 33,
+      "name": "kakovts",
+      "pts": 1
+    },
+    {
+      "pos": 34,
+      "name": "Luciosly",
+      "pts": 1
+    },
+    {
+      "pos": 35,
+      "name": "MaxMossa",
+      "pts": 1
+    },
+    {
+      "pos": 36,
+      "name": "Orsetto63",
+      "pts": 1
+    },
+    {
+      "pos": 37,
+      "name": "Pasky_Alfa",
+      "pts": 1
+    },
+    {
+      "pos": 38,
+      "name": "Playaz-136",
+      "pts": 1
+    },
+    {
+      "pos": 39,
+      "name": "Squilybrio",
+      "pts": 1
+    },
+    {
+      "pos": 40,
+      "name": "Vimdav",
+      "pts": 1
+    },
+    {
+      "pos": 41,
       "name": "a88312alfa",
       "pts": 0
     },
     {
-      "pos": 24,
+      "pos": 42,
+      "name": "Ivlaisdead",
+      "pts": 0
+    },
+    {
+      "pos": 43,
       "name": "LordAki_88",
       "pts": 0
     },
     {
-      "pos": 25,
+      "pos": 44,
+      "name": "lucap1969",
+      "pts": 0
+    },
+    {
+      "pos": 45,
       "name": "streetracer2701",
       "pts": 0
     },
     {
-      "pos": 26,
+      "pos": 46,
       "name": "tony123230",
       "pts": 0
     }
@@ -1330,7 +1710,7 @@ window.RDA_DATA = {
     },
     {
       "name": "SpeedSparco",
-      "races": 58,
+      "races": 59,
       "wins": 10,
       "podiums": 27,
       "elo": 638.33,
@@ -1557,7 +1937,7 @@ window.RDA_DATA = {
     },
     {
       "name": "PYX69",
-      "races": 84,
+      "races": 85,
       "wins": 0,
       "podiums": 7,
       "elo": 487.02,
@@ -1616,7 +1996,7 @@ window.RDA_DATA = {
     },
     {
       "name": "forte984riso",
-      "races": 47,
+      "races": 48,
       "wins": 18,
       "podiums": 33,
       "elo": 403.33,
@@ -1702,7 +2082,7 @@ window.RDA_DATA = {
     },
     {
       "name": "luigigar89",
-      "races": 35,
+      "races": 36,
       "wins": 0,
       "podiums": 1,
       "elo": 372.32,
@@ -1746,7 +2126,7 @@ window.RDA_DATA = {
     },
     {
       "name": "Vimdav",
-      "races": 75,
+      "races": 76,
       "wins": 0,
       "podiums": 2,
       "elo": 298.07,
@@ -1790,7 +2170,7 @@ window.RDA_DATA = {
     },
     {
       "name": "xxsiculo96xx",
-      "races": 42,
+      "races": 43,
       "wins": 0,
       "podiums": 2,
       "elo": 264.25,
@@ -1812,9 +2192,9 @@ window.RDA_DATA = {
     },
     {
       "name": "Knowhere_7",
-      "races": 30,
+      "races": 31,
       "wins": 1,
-      "podiums": 4,
+      "podiums": 5,
       "elo": 263.33,
       "ranking": 263.33,
       "driver_id": 4,
@@ -1879,7 +2259,7 @@ window.RDA_DATA = {
     },
     {
       "name": "blmta73",
-      "races": 46,
+      "races": 47,
       "wins": 0,
       "podiums": 0,
       "elo": 239.64,
@@ -1946,7 +2326,7 @@ window.RDA_DATA = {
     },
     {
       "name": "Squilybrio",
-      "races": 43,
+      "races": 44,
       "wins": 0,
       "podiums": 0,
       "elo": 226.58,
@@ -1968,7 +2348,7 @@ window.RDA_DATA = {
     },
     {
       "name": "G-BERNA",
-      "races": 63,
+      "races": 64,
       "wins": 0,
       "podiums": 1,
       "elo": 222.92,
@@ -2051,7 +2431,7 @@ window.RDA_DATA = {
     },
     {
       "name": "cambridgino92",
-      "races": 31,
+      "races": 32,
       "wins": 0,
       "podiums": 0,
       "elo": 212.62,
@@ -2185,7 +2565,7 @@ window.RDA_DATA = {
     },
     {
       "name": "Ivlaisdead",
-      "races": 48,
+      "races": 49,
       "wins": 0,
       "podiums": 0,
       "elo": 167.92,
@@ -2318,7 +2698,7 @@ window.RDA_DATA = {
     },
     {
       "name": "ghostman_79",
-      "races": 16,
+      "races": 17,
       "wins": 0,
       "podiums": 0,
       "elo": 142.5,
@@ -2340,7 +2720,7 @@ window.RDA_DATA = {
     },
     {
       "name": "Pasky_Alfa",
-      "races": 77,
+      "races": 78,
       "wins": 0,
       "podiums": 0,
       "elo": 136.77,
@@ -2384,7 +2764,7 @@ window.RDA_DATA = {
     },
     {
       "name": "Dom_78_furious",
-      "races": 35,
+      "races": 36,
       "wins": 0,
       "podiums": 0,
       "elo": 124.33,
@@ -2472,7 +2852,7 @@ window.RDA_DATA = {
     },
     {
       "name": "ICIOmnt",
-      "races": 44,
+      "races": 45,
       "wins": 0,
       "podiums": 0,
       "elo": 71.0,
@@ -2494,7 +2874,7 @@ window.RDA_DATA = {
     },
     {
       "name": "danilomarika89",
-      "races": 60,
+      "races": 61,
       "wins": 0,
       "podiums": 0,
       "elo": 65.21,
@@ -2538,7 +2918,7 @@ window.RDA_DATA = {
     },
     {
       "name": "lucap1969",
-      "races": 30,
+      "races": 31,
       "wins": 0,
       "podiums": 0,
       "elo": 46.0,
@@ -2604,7 +2984,7 @@ window.RDA_DATA = {
     },
     {
       "name": "Orsetto63",
-      "races": 26,
+      "races": 27,
       "wins": 0,
       "podiums": 0,
       "elo": 28.0,
@@ -4052,7 +4432,7 @@ window.RDA_DATA = {
     },
     {
       "name": "Granata_93",
-      "races": 28,
+      "races": 29,
       "wins": 0,
       "podiums": 5,
       "elo": 0,
@@ -4623,7 +5003,7 @@ window.RDA_DATA = {
       "name": "Mauri8156",
       "races": 15,
       "wins": 0,
-      "podiums": 2,
+      "podiums": 1,
       "elo": 0,
       "ranking": 0,
       "driver_id": 13,
@@ -6823,19 +7203,19 @@ window.RDA_DATA = {
     },
     {
       "pos": 2,
+      "name": "Knowhere_7",
+      "car": "MiTo '09",
+      "carId": 132,
+      "session": "21:00",
+      "time": "30:13.306"
+    },
+    {
+      "pos": 3,
       "name": "Spano19",
       "car": "MiTo '09",
       "carId": 132,
       "session": "23:00",
       "time": "30:14.223"
-    },
-    {
-      "pos": 3,
-      "name": "Mauri8156",
-      "car": "MiTo '09",
-      "carId": 132,
-      "session": "23:00",
-      "time": "30:16.019"
     }
   ],
   "podiumChampionship": [],
@@ -8331,7 +8711,7 @@ window.RDA_DATA = {
         },
         {
           "pos": 2,
-          "name": "Spano19",
+          "name": "Knowhere_7",
           "pts": 45,
           "races": 1,
           "wins": 0,
@@ -8339,7 +8719,7 @@ window.RDA_DATA = {
         },
         {
           "pos": 3,
-          "name": "Mauri8156",
+          "name": "Spano19",
           "pts": 43,
           "races": 1,
           "wins": 0,
@@ -8347,7 +8727,7 @@ window.RDA_DATA = {
         },
         {
           "pos": 4,
-          "name": "Izras1990",
+          "name": "Mauri8156",
           "pts": 40,
           "races": 1,
           "wins": 0,
@@ -8355,7 +8735,7 @@ window.RDA_DATA = {
         },
         {
           "pos": 5,
-          "name": "supercucca",
+          "name": "Izras1990",
           "pts": 38,
           "races": 1,
           "wins": 0,
@@ -8363,7 +8743,7 @@ window.RDA_DATA = {
         },
         {
           "pos": 6,
-          "name": "brown_dsc",
+          "name": "supercucca",
           "pts": 36,
           "races": 1,
           "wins": 0,
@@ -8371,7 +8751,7 @@ window.RDA_DATA = {
         },
         {
           "pos": 7,
-          "name": "NICOLACI1966",
+          "name": "xxsiculo96xx",
           "pts": 34,
           "races": 1,
           "wins": 0,
@@ -8379,7 +8759,7 @@ window.RDA_DATA = {
         },
         {
           "pos": 8,
-          "name": "stoccametuttu",
+          "name": "brown_dsc",
           "pts": 32,
           "races": 1,
           "wins": 0,
@@ -8387,7 +8767,7 @@ window.RDA_DATA = {
         },
         {
           "pos": 9,
-          "name": "Cinciripini79",
+          "name": "SpeedSparco",
           "pts": 30,
           "races": 1,
           "wins": 0,
@@ -8395,7 +8775,7 @@ window.RDA_DATA = {
         },
         {
           "pos": 10,
-          "name": "danwolk_68",
+          "name": "forte984riso",
           "pts": 27,
           "races": 1,
           "wins": 0,
@@ -8403,7 +8783,7 @@ window.RDA_DATA = {
         },
         {
           "pos": 11,
-          "name": "Onmanuel-Btw_09",
+          "name": "G-BERNA",
           "pts": 25,
           "races": 1,
           "wins": 0,
@@ -8411,7 +8791,7 @@ window.RDA_DATA = {
         },
         {
           "pos": 12,
-          "name": "gallo_opc_2",
+          "name": "NICOLACI1966",
           "pts": 22,
           "races": 1,
           "wins": 0,
@@ -8419,7 +8799,7 @@ window.RDA_DATA = {
         },
         {
           "pos": 13,
-          "name": "luglio88",
+          "name": "stoccametuttu",
           "pts": 20,
           "races": 1,
           "wins": 0,
@@ -8427,7 +8807,7 @@ window.RDA_DATA = {
         },
         {
           "pos": 14,
-          "name": "MMRT_CERQUI83",
+          "name": "Cinciripini79",
           "pts": 18,
           "races": 1,
           "wins": 0,
@@ -8435,7 +8815,7 @@ window.RDA_DATA = {
         },
         {
           "pos": 15,
-          "name": "VanMike91",
+          "name": "PYX69",
           "pts": 16,
           "races": 1,
           "wins": 0,
@@ -8443,7 +8823,7 @@ window.RDA_DATA = {
         },
         {
           "pos": 16,
-          "name": "ninok_90",
+          "name": "danwolk_68",
           "pts": 15,
           "races": 1,
           "wins": 0,
@@ -8451,7 +8831,7 @@ window.RDA_DATA = {
         },
         {
           "pos": 17,
-          "name": "illibrosnavi",
+          "name": "Onmanuel-Btw_09",
           "pts": 14,
           "races": 1,
           "wins": 0,
@@ -8459,7 +8839,7 @@ window.RDA_DATA = {
         },
         {
           "pos": 18,
-          "name": "Playaz-136",
+          "name": "Granata_93",
           "pts": 13,
           "races": 1,
           "wins": 0,
@@ -8467,15 +8847,15 @@ window.RDA_DATA = {
         },
         {
           "pos": 19,
-          "name": "Alessin",
-          "pts": 11,
+          "name": "gallo_opc_2",
+          "pts": 12,
           "races": 1,
           "wins": 0,
           "podiums": 0
         },
         {
           "pos": 20,
-          "name": "kakovts",
+          "name": "ghostman_79",
           "pts": 11,
           "races": 1,
           "wins": 0,
@@ -8483,22 +8863,166 @@ window.RDA_DATA = {
         },
         {
           "pos": 21,
-          "name": "Luciosly",
-          "pts": 11,
+          "name": "luglio88",
+          "pts": 10,
           "races": 1,
           "wins": 0,
           "podiums": 0
         },
         {
           "pos": 22,
-          "name": "MaxMossa",
-          "pts": 11,
+          "name": "luigigar89",
+          "pts": 9,
           "races": 1,
           "wins": 0,
           "podiums": 0
         },
         {
           "pos": 23,
+          "name": "blmta73",
+          "pts": 8,
+          "races": 1,
+          "wins": 0,
+          "podiums": 0
+        },
+        {
+          "pos": 24,
+          "name": "MMRT_CERQUI83",
+          "pts": 7,
+          "races": 1,
+          "wins": 0,
+          "podiums": 0
+        },
+        {
+          "pos": 25,
+          "name": "VanMike91",
+          "pts": 6,
+          "races": 1,
+          "wins": 0,
+          "podiums": 0
+        },
+        {
+          "pos": 26,
+          "name": "ninok_90",
+          "pts": 5,
+          "races": 1,
+          "wins": 0,
+          "podiums": 0
+        },
+        {
+          "pos": 27,
+          "name": "Dom_78_furious",
+          "pts": 4,
+          "races": 1,
+          "wins": 0,
+          "podiums": 0
+        },
+        {
+          "pos": 28,
+          "name": "illibrosnavi",
+          "pts": 3,
+          "races": 1,
+          "wins": 0,
+          "podiums": 0
+        },
+        {
+          "pos": 29,
+          "name": "cambridgino92",
+          "pts": 2,
+          "races": 1,
+          "wins": 0,
+          "podiums": 0
+        },
+        {
+          "pos": 30,
+          "name": "Alessin",
+          "pts": 1,
+          "races": 1,
+          "wins": 0,
+          "podiums": 0
+        },
+        {
+          "pos": 31,
+          "name": "danilomarika89",
+          "pts": 1,
+          "races": 1,
+          "wins": 0,
+          "podiums": 0
+        },
+        {
+          "pos": 32,
+          "name": "ICIOmnt",
+          "pts": 1,
+          "races": 1,
+          "wins": 0,
+          "podiums": 0
+        },
+        {
+          "pos": 33,
+          "name": "kakovts",
+          "pts": 1,
+          "races": 1,
+          "wins": 0,
+          "podiums": 0
+        },
+        {
+          "pos": 34,
+          "name": "Luciosly",
+          "pts": 1,
+          "races": 1,
+          "wins": 0,
+          "podiums": 0
+        },
+        {
+          "pos": 35,
+          "name": "MaxMossa",
+          "pts": 1,
+          "races": 1,
+          "wins": 0,
+          "podiums": 0
+        },
+        {
+          "pos": 36,
+          "name": "Orsetto63",
+          "pts": 1,
+          "races": 1,
+          "wins": 0,
+          "podiums": 0
+        },
+        {
+          "pos": 37,
+          "name": "Pasky_Alfa",
+          "pts": 1,
+          "races": 1,
+          "wins": 0,
+          "podiums": 0
+        },
+        {
+          "pos": 38,
+          "name": "Playaz-136",
+          "pts": 1,
+          "races": 1,
+          "wins": 0,
+          "podiums": 0
+        },
+        {
+          "pos": 39,
+          "name": "Squilybrio",
+          "pts": 1,
+          "races": 1,
+          "wins": 0,
+          "podiums": 0
+        },
+        {
+          "pos": 40,
+          "name": "Vimdav",
+          "pts": 1,
+          "races": 1,
+          "wins": 0,
+          "podiums": 0
+        },
+        {
+          "pos": 41,
           "name": "a88312alfa",
           "pts": 0,
           "races": 1,
@@ -8506,7 +9030,15 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 24,
+          "pos": 42,
+          "name": "Ivlaisdead",
+          "pts": 0,
+          "races": 1,
+          "wins": 0,
+          "podiums": 0
+        },
+        {
+          "pos": 43,
           "name": "LordAki_88",
           "pts": 0,
           "races": 1,
@@ -8514,7 +9046,15 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 25,
+          "pos": 44,
+          "name": "lucap1969",
+          "pts": 0,
+          "races": 1,
+          "wins": 0,
+          "podiums": 0
+        },
+        {
+          "pos": 45,
           "name": "streetracer2701",
           "pts": 0,
           "races": 1,
@@ -8522,7 +9062,7 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 26,
+          "pos": 46,
           "name": "tony123230",
           "pts": 0,
           "races": 1,
@@ -8567,11 +9107,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 2,
-          "name": "Spano19",
+          "name": "Knowhere_7",
           "car": "MiTo '09",
           "carId": 132,
-          "session": "23:00",
-          "time": "30:14.223",
+          "session": "21:00",
+          "time": "30:13.306",
           "status": "FINITO",
           "points": 45.0,
           "rdaSeconds": 0,
@@ -8582,11 +9122,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 3,
-          "name": "Mauri8156",
+          "name": "Spano19",
           "car": "MiTo '09",
           "carId": 132,
           "session": "23:00",
-          "time": "30:16.019",
+          "time": "30:14.223",
           "status": "FINITO",
           "points": 43.0,
           "rdaSeconds": 0,
@@ -8597,11 +9137,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 4,
-          "name": "Izras1990",
+          "name": "Mauri8156",
           "car": "MiTo '09",
           "carId": 132,
-          "session": "18:00",
-          "time": "30:19.075",
+          "session": "23:00",
+          "time": "30:16.019",
           "status": "FINITO",
           "points": 40.0,
           "rdaSeconds": 0,
@@ -8612,11 +9152,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 5,
-          "name": "supercucca",
+          "name": "Izras1990",
           "car": "MiTo '09",
           "carId": 132,
           "session": "18:00",
-          "time": "30:19.652",
+          "time": "30:19.075",
           "status": "FINITO",
           "points": 38.0,
           "rdaSeconds": 0,
@@ -8627,11 +9167,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 6,
-          "name": "brown_dsc",
+          "name": "supercucca",
           "car": "MiTo '09",
           "carId": 132,
-          "session": "23:00",
-          "time": "30:27.106",
+          "session": "18:00",
+          "time": "30:19.652",
           "status": "FINITO",
           "points": 36.0,
           "rdaSeconds": 0,
@@ -8642,11 +9182,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 7,
-          "name": "NICOLACI1966",
+          "name": "xxsiculo96xx",
           "car": "MiTo '09",
           "carId": 132,
-          "session": "18:00 · Stanza 2",
-          "time": "30:28.651",
+          "session": "21:00",
+          "time": "30:22.109",
           "status": "FINITO",
           "points": 34.0,
           "rdaSeconds": 0,
@@ -8657,11 +9197,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 8,
-          "name": "stoccametuttu",
+          "name": "brown_dsc",
           "car": "MiTo '09",
           "carId": 132,
-          "session": "18:00 · Stanza 2",
-          "time": "30:31.176",
+          "session": "23:00",
+          "time": "30:27.106",
           "status": "FINITO",
           "points": 32.0,
           "rdaSeconds": 0,
@@ -8672,11 +9212,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 9,
-          "name": "Cinciripini79",
+          "name": "SpeedSparco",
           "car": "MiTo '09",
           "carId": 132,
-          "session": "23:00",
-          "time": "30:33.522",
+          "session": "21:00",
+          "time": "30:27.286",
           "status": "FINITO",
           "points": 30.0,
           "rdaSeconds": 0,
@@ -8687,11 +9227,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 10,
-          "name": "danwolk_68",
+          "name": "forte984riso",
           "car": "MiTo '09",
           "carId": 132,
-          "session": "18:00 · Stanza 2",
-          "time": "30:34.906",
+          "session": "21:00",
+          "time": "30:27.318",
           "status": "FINITO",
           "points": 27.0,
           "rdaSeconds": 0,
@@ -8702,11 +9242,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 11,
-          "name": "Onmanuel-Btw_09",
+          "name": "G-BERNA",
           "car": "MiTo '09",
           "carId": 132,
-          "session": "18:00 · Stanza 2",
-          "time": "30:35.666",
+          "session": "23:00 · Stanza 2",
+          "time": "30:28.363",
           "status": "FINITO",
           "points": 25.0,
           "rdaSeconds": 0,
@@ -8717,11 +9257,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 12,
-          "name": "gallo_opc_2",
+          "name": "NICOLACI1966",
           "car": "MiTo '09",
           "carId": 132,
-          "session": "18:00",
-          "time": "30:40.292",
+          "session": "18:00 · Stanza 2",
+          "time": "30:28.651",
           "status": "FINITO",
           "points": 22.0,
           "rdaSeconds": 0,
@@ -8732,11 +9272,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 13,
-          "name": "luglio88",
+          "name": "stoccametuttu",
           "car": "MiTo '09",
           "carId": 132,
-          "session": "18:00",
-          "time": "30:48.870",
+          "session": "18:00 · Stanza 2",
+          "time": "30:31.176",
           "status": "FINITO",
           "points": 20.0,
           "rdaSeconds": 0,
@@ -8747,11 +9287,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 14,
-          "name": "MMRT_CERQUI83",
+          "name": "Cinciripini79",
           "car": "MiTo '09",
           "carId": 132,
-          "session": "18:00",
-          "time": "30:51.650",
+          "session": "23:00",
+          "time": "30:33.522",
           "status": "FINITO",
           "points": 18.0,
           "rdaSeconds": 0,
@@ -8762,11 +9302,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 15,
-          "name": "VanMike91",
+          "name": "PYX69",
           "car": "MiTo '09",
           "carId": 132,
-          "session": "18:00 · Stanza 2",
-          "time": "30:57.584",
+          "session": "23:00 · Stanza 2",
+          "time": "30:34.470",
           "status": "FINITO",
           "points": 16.0,
           "rdaSeconds": 0,
@@ -8777,11 +9317,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 16,
-          "name": "ninok_90",
+          "name": "danwolk_68",
           "car": "MiTo '09",
           "carId": 132,
           "session": "18:00 · Stanza 2",
-          "time": "30:59.526",
+          "time": "30:34.906",
           "status": "FINITO",
           "points": 15.0,
           "rdaSeconds": 0,
@@ -8792,11 +9332,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 17,
-          "name": "illibrosnavi",
+          "name": "Onmanuel-Btw_09",
           "car": "MiTo '09",
           "carId": 132,
           "session": "18:00 · Stanza 2",
-          "time": "31:00.305",
+          "time": "30:35.666",
           "status": "FINITO",
           "points": 14.0,
           "rdaSeconds": 0,
@@ -8807,11 +9347,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 18,
-          "name": "Playaz-136",
+          "name": "Granata_93",
           "car": "MiTo '09",
           "carId": 132,
-          "session": "18:00",
-          "time": "31:07.461",
+          "session": "21:00",
+          "time": "30:37.988",
           "status": "FINITO",
           "points": 13.0,
           "rdaSeconds": 0,
@@ -8822,13 +9362,13 @@ window.RDA_DATA = {
         },
         {
           "pos": 19,
-          "name": "Alessin",
+          "name": "gallo_opc_2",
           "car": "MiTo '09",
           "carId": 132,
-          "session": "23:00",
-          "time": "—",
-          "status": "1 giro",
-          "points": 11.0,
+          "session": "18:00",
+          "time": "30:40.292",
+          "status": "FINITO",
+          "points": 12.0,
           "rdaSeconds": 0,
           "rdaLastPlace": false,
           "rdaZeroRanking": false,
@@ -8837,12 +9377,12 @@ window.RDA_DATA = {
         },
         {
           "pos": 20,
-          "name": "kakovts",
+          "name": "ghostman_79",
           "car": "MiTo '09",
           "carId": 132,
-          "session": "23:00",
-          "time": "—",
-          "status": "1 giro",
+          "session": "21:00",
+          "time": "30:47.657",
+          "status": "FINITO",
           "points": 11.0,
           "rdaSeconds": 0,
           "rdaLastPlace": false,
@@ -8852,13 +9392,13 @@ window.RDA_DATA = {
         },
         {
           "pos": 21,
-          "name": "MaxMossa",
+          "name": "luglio88",
           "car": "MiTo '09",
           "carId": 132,
           "session": "18:00",
-          "time": "—",
-          "status": "1 giro",
-          "points": 11.0,
+          "time": "30:48.870",
+          "status": "FINITO",
+          "points": 10.0,
           "rdaSeconds": 0,
           "rdaLastPlace": false,
           "rdaZeroRanking": false,
@@ -8867,13 +9407,13 @@ window.RDA_DATA = {
         },
         {
           "pos": 22,
-          "name": "Luciosly",
+          "name": "luigigar89",
           "car": "MiTo '09",
           "carId": 132,
-          "session": "18:00",
-          "time": "—",
-          "status": "1 giro",
-          "points": 11.0,
+          "session": "23:00 · Stanza 2",
+          "time": "30:49.012",
+          "status": "FINITO",
+          "points": 9.0,
           "rdaSeconds": 0,
           "rdaLastPlace": false,
           "rdaZeroRanking": false,
@@ -8882,6 +9422,276 @@ window.RDA_DATA = {
         },
         {
           "pos": 23,
+          "name": "blmta73",
+          "car": "MiTo '09",
+          "carId": 132,
+          "session": "23:00 · Stanza 2",
+          "time": "30:50.205",
+          "status": "FINITO",
+          "points": 8.0,
+          "rdaSeconds": 0,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "",
+          "originalTime": ""
+        },
+        {
+          "pos": 24,
+          "name": "MMRT_CERQUI83",
+          "car": "MiTo '09",
+          "carId": 132,
+          "session": "18:00",
+          "time": "30:51.650",
+          "status": "FINITO",
+          "points": 7.0,
+          "rdaSeconds": 0,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "",
+          "originalTime": ""
+        },
+        {
+          "pos": 25,
+          "name": "VanMike91",
+          "car": "MiTo '09",
+          "carId": 132,
+          "session": "18:00 · Stanza 2",
+          "time": "30:57.584",
+          "status": "FINITO",
+          "points": 6.0,
+          "rdaSeconds": 0,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "",
+          "originalTime": ""
+        },
+        {
+          "pos": 26,
+          "name": "ninok_90",
+          "car": "MiTo '09",
+          "carId": 132,
+          "session": "18:00 · Stanza 2",
+          "time": "30:59.526",
+          "status": "FINITO",
+          "points": 5.0,
+          "rdaSeconds": 0,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "",
+          "originalTime": ""
+        },
+        {
+          "pos": 27,
+          "name": "Dom_78_furious",
+          "car": "MiTo '09",
+          "carId": 132,
+          "session": "21:00",
+          "time": "30:59.851",
+          "status": "FINITO",
+          "points": 4.0,
+          "rdaSeconds": 0,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "",
+          "originalTime": ""
+        },
+        {
+          "pos": 28,
+          "name": "illibrosnavi",
+          "car": "MiTo '09",
+          "carId": 132,
+          "session": "18:00 · Stanza 2",
+          "time": "31:00.305",
+          "status": "FINITO",
+          "points": 3.0,
+          "rdaSeconds": 0,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "",
+          "originalTime": ""
+        },
+        {
+          "pos": 29,
+          "name": "cambridgino92",
+          "car": "MiTo '09",
+          "carId": 132,
+          "session": "23:00 · Stanza 2",
+          "time": "31:06.398",
+          "status": "FINITO",
+          "points": 2.0,
+          "rdaSeconds": 0,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "",
+          "originalTime": ""
+        },
+        {
+          "pos": 30,
+          "name": "Playaz-136",
+          "car": "MiTo '09",
+          "carId": 132,
+          "session": "18:00",
+          "time": "31:07.461",
+          "status": "FINITO",
+          "points": 1.0,
+          "rdaSeconds": 0,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "",
+          "originalTime": ""
+        },
+        {
+          "pos": 31,
+          "name": "Squilybrio",
+          "car": "MiTo '09",
+          "carId": 132,
+          "session": "21:00",
+          "time": "31:10.228",
+          "status": "FINITO",
+          "points": 1,
+          "rdaSeconds": 0,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "",
+          "originalTime": ""
+        },
+        {
+          "pos": 32,
+          "name": "danilomarika89",
+          "car": "MiTo '09",
+          "carId": 132,
+          "session": "21:00",
+          "time": "31:15.811",
+          "status": "FINITO",
+          "points": 1,
+          "rdaSeconds": 0,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "",
+          "originalTime": ""
+        },
+        {
+          "pos": 33,
+          "name": "Orsetto63",
+          "car": "MiTo '09",
+          "carId": 132,
+          "session": "23:00 · Stanza 2",
+          "time": "31:18.212",
+          "status": "FINITO",
+          "points": 1,
+          "rdaSeconds": 0,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "",
+          "originalTime": ""
+        },
+        {
+          "pos": 34,
+          "name": "Alessin",
+          "car": "MiTo '09",
+          "carId": 132,
+          "session": "23:00",
+          "time": "—",
+          "status": "1 giro",
+          "points": 1,
+          "rdaSeconds": 0,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "",
+          "originalTime": ""
+        },
+        {
+          "pos": 35,
+          "name": "kakovts",
+          "car": "MiTo '09",
+          "carId": 132,
+          "session": "23:00",
+          "time": "—",
+          "status": "1 giro",
+          "points": 1,
+          "rdaSeconds": 0,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "",
+          "originalTime": ""
+        },
+        {
+          "pos": 36,
+          "name": "MaxMossa",
+          "car": "MiTo '09",
+          "carId": 132,
+          "session": "18:00",
+          "time": "—",
+          "status": "1 giro",
+          "points": 1,
+          "rdaSeconds": 0,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "",
+          "originalTime": ""
+        },
+        {
+          "pos": 37,
+          "name": "Luciosly",
+          "car": "MiTo '09",
+          "carId": 132,
+          "session": "18:00",
+          "time": "—",
+          "status": "1 giro",
+          "points": 1,
+          "rdaSeconds": 0,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "",
+          "originalTime": ""
+        },
+        {
+          "pos": 38,
+          "name": "Pasky_Alfa",
+          "car": "MiTo '09",
+          "carId": 132,
+          "session": "23:00 · Stanza 2",
+          "time": "—",
+          "status": "1giro",
+          "points": 1,
+          "rdaSeconds": 0,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "",
+          "originalTime": ""
+        },
+        {
+          "pos": 39,
+          "name": "Vimdav",
+          "car": "MiTo '09",
+          "carId": 132,
+          "session": "21:00",
+          "time": "—",
+          "status": "1 giro",
+          "points": 1,
+          "rdaSeconds": 0,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "",
+          "originalTime": ""
+        },
+        {
+          "pos": 40,
+          "name": "ICIOmnt",
+          "car": "MiTo '09",
+          "carId": 132,
+          "session": "21:00",
+          "time": "—",
+          "status": "1 giro",
+          "points": 1,
+          "rdaSeconds": 0,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "",
+          "originalTime": ""
+        },
+        {
+          "pos": 41,
           "name": "a88312alfa",
           "car": "MiTo '09",
           "carId": 132,
@@ -8896,7 +9706,7 @@ window.RDA_DATA = {
           "originalTime": ""
         },
         {
-          "pos": 24,
+          "pos": 42,
           "name": "streetracer2701",
           "car": "MiTo '09",
           "carId": 132,
@@ -8911,7 +9721,7 @@ window.RDA_DATA = {
           "originalTime": ""
         },
         {
-          "pos": 25,
+          "pos": 43,
           "name": "LordAki_88",
           "car": "MiTo '09",
           "carId": 132,
@@ -8926,11 +9736,41 @@ window.RDA_DATA = {
           "originalTime": ""
         },
         {
-          "pos": 26,
+          "pos": 44,
           "name": "tony123230",
           "car": "MiTo '09",
           "carId": 132,
           "session": "18:00 · Stanza 2",
+          "time": "—",
+          "status": "DSQ",
+          "points": 0,
+          "rdaSeconds": 0,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "",
+          "originalTime": ""
+        },
+        {
+          "pos": 45,
+          "name": "Ivlaisdead",
+          "car": "MiTo '09",
+          "carId": 132,
+          "session": "23:00 · Stanza 2",
+          "time": "—",
+          "status": "DSQ",
+          "points": 0,
+          "rdaSeconds": 0,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "",
+          "originalTime": ""
+        },
+        {
+          "pos": 46,
+          "name": "lucap1969",
+          "car": "MiTo '09",
+          "carId": 132,
+          "session": "23:00 · Stanza 2",
           "time": "—",
           "status": "DSQ",
           "points": 0,
@@ -55551,18 +56391,18 @@ window.RDA_DATA = {
         },
         {
           "pos": 2,
-          "name": "Spano19",
+          "name": "Knowhere_7",
           "car": "MiTo '09",
           "carId": 132,
-          "time": "30:14.223",
+          "time": "30:13.306",
           "car_image": "car_images/car_132.webp"
         },
         {
           "pos": 3,
-          "name": "Mauri8156",
+          "name": "Spano19",
           "car": "MiTo '09",
           "carId": 132,
-          "time": "30:16.019",
+          "time": "30:14.223",
           "car_image": "car_images/car_132.webp"
         }
       ],
@@ -56337,13 +57177,13 @@ window.RDA_DATA = {
       "championship": "RDA FINALS 2026",
       "gara": 1,
       "round": 1,
-      "lap_ms": 63094,
-      "time": "1:03.094",
+      "lap_ms": 62897,
+      "time": "1:02.897",
       "drivers": [
         {
-          "resultId": 4290,
-          "driverId": 1,
-          "name": "Spano19",
+          "resultId": 4341,
+          "driverId": 50,
+          "name": "xxsiculo96xx",
           "carId": 132,
           "car": "MiTo '09",
           "car_image": "car_images/car_132.webp"
