@@ -478,7 +478,7 @@ function render(){
   $('#homeResults').innerHTML=table(day.slice(0,5),resultCols,'Nessuna classifica pubblicata');
   $('#resultsTable').innerHTML=table(day,resultCols,'Nessun risultato ufficiale pubblicato');
   $('#podium').innerHTML=day.slice(0,3).map((r,i)=>`<div class="pod-card ${['first','second','third'][i]}"><div class="pod-rank">P${r.pos}</div><div class="pod-name">${r.name}</div><div class="pod-time">${r.time}</div></div>`).join('');
-  $('#eloTable').innerHTML=table(elo,[{label:'#',render:r=>`<span class="pos ${rankClass(r.pos)}">${r.pos}</span>`},{label:'Pilota',key:'name'},{label:'Ranking',key:'elo'},{label:'Δ',key:'delta'}]);
+  $('#eloTable').innerHTML=table(elo,[{label:'#',render:r=>`<span class="pos ${rankClass(r.pos)}">${r.pos}</span>`},{label:'Pilota',render:r=>rdaEvolutionDriver(r)},{label:'Ranking',key:'elo'},{label:'Δ',render:r=>rdaEvolutionDelta(r)}]);
   $('#teamTable').innerHTML=table(teams,[{label:'#',key:'pos'},{label:'Team',key:'name'},{label:'Punti',key:'pts'}]);
   $('#constructorTable').innerHTML=table(cons,[{label:'#',key:'pos'},{label:'Costruttore',key:'name'},{label:'Punti',key:'pts'}]);
   $('#publishedDriverCount').textContent=meta.publishedDrivers||0; $('#homeOfficialRounds').textContent=meta.officialRounds||0;
@@ -1251,3 +1251,49 @@ function rdaCurrentCalendarMonth(){
     if(document.visibilityState==='visible'&&(now.y!==observed.y||now.m!==observed.m))reset();
   },60000);
 })();
+
+
+function rdaEvolutionEscape(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function rdaEvolutionDriver(row){const name=rdaEvolutionEscape(row.name);return arr('rankingEvolution').some(d=>d.name===row.name)?`<button type="button" class="rda-ranking-name" data-rda-evolution-driver="${name}">${name}</button>`:name;}
+function rdaEvolutionDelta(row){if(typeof row.delta!=='number'||!Number.isFinite(row.delta))return '—';const n=row.delta;return `<span class="${n>0?'rda-ranking-up':n<0?'rda-ranking-down':'rda-ranking-flat'}">${n>0?'+':n<0?'−':''}${Math.abs(n).toLocaleString('it-IT',{minimumFractionDigits:2,maximumFractionDigits:2})}</span>`;}
+function setupRdaRankingEvolution(){
+ const data={drivers:arr('rankingEvolution')};if(!data.drivers.length)return;
+ const modes=document.getElementById('rdaRankingModes');if(!modes)return;
+ modes.insertAdjacentHTML('afterend',"<div id=\"rdaRankingEvolution\" hidden style=\"display:none\"><div class=\"rank-app\">\n   <div class=\"rank-intro\"><label for=\"rda-rank-driver\">Pilota</label><select id=\"rda-rank-driver\"></select><div class=\"rank-value-line\"><div><span>RANKING ATTUALE</span><h2 data-current></h2></div><strong data-last-delta></strong></div></div>\n   <div class=\"rank-chart-area\"><div class=\"rank-chart-heading\"><strong>Evoluzione pilota</strong><span data-progress></span></div><div data-chart></div><label class=\"rank-slider-label\" for=\"rda-rank-point\">Esplora le gare</label><input id=\"rda-rank-point\" type=\"range\" min=\"0\" step=\"1\" value=\"0\"></div>\n   <div class=\"rank-selected\" aria-live=\"polite\"><div class=\"rank-race-label\" data-race></div><div class=\"rank-selected-values\"><div><span>Valore precedente</span><strong data-before></strong></div><div><span>Ranking selezionato</span><strong data-after></strong></div><div><span>Variazione</span><strong data-change></strong></div></div><p data-reason></p></div>\n   <div class=\"rank-facts\"><span>Miglior Ranking <b data-best></b></span><span>Gare nel grafico <b data-count></b></span></div>\n   <details><summary>Dettaglio delle gare</summary><div class=\"rank-audit\"></div></details>\n   <p class=\"rank-footnote\">Ricostruzione dai risultati ufficiali attuali. Ogni campionato contribuisce dalla terza gara disputata in quel campionato. Gli eventuali bonus trimestrali sono indicati separatamente.</p>\n  </div></div>");
+ const root=document.getElementById('rdaRankingEvolution');
+ const button=document.createElement('button');button.type='button';button.className='back-btn';button.textContent='Evoluzione pilota';button.setAttribute('aria-pressed','false');modes.append(button);
+ const q=s=>root.querySelector(s),fmt=n=>Number(n).toLocaleString('it-IT',{minimumFractionDigits:2,maximumFractionDigits:2}),signed=n=>(n>0?'+':n<0?'−':'')+fmt(Math.abs(n)),cls=n=>n>0?'rank-up':n<0?'rank-down':'rank-flat',esc=rdaEvolutionEscape;
+ let state={driver:data.drivers[0].name,index:null};
+ const select=q('#rda-rank-driver'),range=q('#rda-rank-point');
+ for(const d of data.drivers){const option=document.createElement('option');option.value=d.name;option.textContent=d.pos+' · '+d.name;select.append(option);}
+ function save(){}
+ function driver(){return data.drivers.find(d=>d.name===state.driver)||data.drivers[0];}
+ function open(name){if(name)state.driver=name;state.index=null;document.querySelectorAll('#eloTable,.elo-hero,#rdaRankingRace').forEach(x=>{x.hidden=true;x.style.display='none';});root.hidden=false;root.style.display='';modes.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===button)));paint();}
+ function paint(){
+  const d=driver(),points=d.points;state.index=Number.isInteger(state.index)?Math.max(0,Math.min(points.length-1,state.index)):points.length-1;const p=points[state.index];
+  select.value=d.name;range.max=points.length-1;range.value=state.index;range.setAttribute('aria-valuetext','Gara '+p.g+' · '+p.date+' · Ranking '+fmt(p.rating));
+  q('[data-current]').textContent=fmt(d.rating);q('[data-last-delta]').textContent=signed(d.delta);q('[data-last-delta]').className=cls(d.delta);q('[data-last-delta]').setAttribute('aria-label','Variazione ultima gara '+signed(d.delta));
+  q('[data-progress]').textContent=p.kind==='bonus'?'Bonus trimestrale':'G'+p.g+' / G'+d.races;
+  q('[data-race]').textContent=(p.kind==='bonus'?'Bonus trimestrale':'Gara personale '+p.g)+' · '+p.date.split('-').reverse().join('.')+' · '+p.championship+(p.round?' · Round '+p.round:'');
+  q('[data-before]').textContent=fmt(p.previous);q('[data-after]').textContent=fmt(p.rating);q('[data-change]').textContent=signed(p.delta);q('[data-change]').className=cls(p.delta);
+  const prev=points[state.index-1];q('[data-reason]').textContent=!p.qualified?'Ranking in maturazione: minimo tre gare nello stesso campionato.':p.contributions>(prev?.contributions||0)?'Si attiva un contributo al Ranking: raggiunte tre gare ufficiali nello stesso campionato.':'';
+  q('[data-best]').textContent=fmt(Math.max(...points.map(x=>x.rating)));q('[data-count]').textContent=d.races;
+  const width=Math.max(260,q('[data-chart]').clientWidth||340),height=290,left=45,right=12,top=20,bottom=38,plotW=width-left-right,plotH=height-top-bottom,max=Math.max(1,...points.map(x=>x.rating)),ceiling=Math.ceil(max/100)*100;
+  const x=i=>left+(points.length===1?plotW/2:i/(points.length-1)*plotW),y=v=>top+plotH*(1-v/ceiling);
+  const ticks=[0,ceiling/2,ceiling];let svg=`<svg class="rank-chart" viewBox="0 0 ${width} ${height}" role="img" aria-label="Evoluzione del Ranking di ${esc(d.name)}, ${points.length} gare. Seleziona una gara sul grafico o con il cursore."><title>Ranking gara per gara · ${esc(d.name)}</title>`;
+  svg+=ticks.map(v=>`<line x1="${left}" x2="${width-right}" y1="${y(v)}" y2="${y(v)}" stroke="#35506f" stroke-width="1" stroke-dasharray="3 5"/><text x="${left-7}" y="${y(v)+4}" text-anchor="end">${Math.round(v)}</text>`).join('');
+  svg+=`<polyline points="${points.map((p,i)=>x(i)+','+y(p.rating)).join(' ')}" fill="none" stroke="#3e9fff" stroke-width="3" stroke-linejoin="round"/>`;
+  svg+=points.map((p,i)=>`<circle cx="${x(i)}" cy="${y(p.rating)}" r="${i===state.index?6:2.5}" fill="${i===state.index?'#72d9ff':'#479fff'}"/>`).join('');
+  svg+=`<line x1="${x(state.index)}" x2="${x(state.index)}" y1="${top}" y2="${height-bottom}" stroke="#95badb" stroke-width="1" stroke-dasharray="3 4"/><text x="${left}" y="${height-15}">G1</text><text x="${width-right}" y="${height-15}" text-anchor="end">G${points.length}</text><text x="${left+plotW/2}" y="${height-1}" text-anchor="middle">Gare personali · ordine cronologico</text></svg>`;
+  q('[data-chart]').innerHTML=svg;const chart=q('.rank-chart');
+  function pointAt(e){const rect=chart.getBoundingClientRect(),px=(e.clientX-rect.left)/rect.width*width;const next=Math.max(0,Math.min(points.length-1,Math.round((px-left)/plotW*(points.length-1))));if(next!==state.index){state.index=next;paint();save();}}
+  chart.onpointerdown=pointAt;chart.onpointermove=e=>{if(e.pointerType==='mouse'||e.buttons)pointAt(e);};
+  q('.rank-audit').innerHTML='<table><thead><tr><th>Gara / data</th><th>Ranking</th><th>Δ</th></tr></thead><tbody>'+points.map(p=>`<tr><td>${p.kind==='bonus'?'Bonus':'G'+p.g} · ${p.date.split('-').reverse().join('.')}</td><td>${fmt(p.rating)}</td><td class="${cls(p.delta)}">${signed(p.delta)}</td></tr>`).join('')+'</tbody></table>';
+ }
+
+ button.onclick=()=>open();modes.querySelectorAll('button').forEach(x=>{if(x!==button)x.addEventListener('click',()=>{root.hidden=true;root.style.display='none';button.setAttribute('aria-pressed','false');});});
+ document.getElementById('eloTable').addEventListener('click',event=>{const target=event.target.closest('[data-rda-evolution-driver]');if(target)open(target.dataset.rdaEvolutionDriver);});
+ select.onchange=()=>open(select.value);range.oninput=()=>{state.index=Number(range.value);paint();};
+ let resize;window.addEventListener('resize',()=>{clearTimeout(resize);resize=setTimeout(()=>{if(!root.hidden)paint();},100);});
+}
+setupRdaRankingEvolution();
