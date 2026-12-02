@@ -129012,18 +129012,6 @@ window.RDA_DATA = {
       "url": "regolamenti_rda/fa1d50e72f864b0381dda5141c852364.pdf"
     },
     {
-      "id": "a29aa17eee274bdb80ab007aa75c2e46",
-      "file": "a29aa17eee274bdb80ab007aa75c2e46.pdf",
-      "category": "Generali RDA",
-      "title": "Linea_Guida_Sanzioni_RDA_Originale",
-      "version": "1",
-      "date": "2026-11-29",
-      "championshipId": null,
-      "championship": "",
-      "online": true,
-      "url": "regolamenti_rda/a29aa17eee274bdb80ab007aa75c2e46.pdf"
-    },
-    {
       "id": "6d5e34151cc441e9ab4a92d25078bc04",
       "file": "6d5e34151cc441e9ab4a92d25078bc04.pdf",
       "category": "Generali RDA",
@@ -129034,6 +129022,18 @@ window.RDA_DATA = {
       "championship": "",
       "online": true,
       "url": "regolamenti_rda/6d5e34151cc441e9ab4a92d25078bc04.pdf"
+    },
+    {
+      "id": "923a9e9e68434a4b829993c394f56a29",
+      "file": "923a9e9e68434a4b829993c394f56a29.pdf",
+      "category": "Generali RDA",
+      "title": "Linea_GUida_Sanzioni_RDA_Originale",
+      "version": "1",
+      "date": "2026-12-02",
+      "championshipId": null,
+      "championship": "",
+      "online": true,
+      "url": "regolamenti_rda/923a9e9e68434a4b829993c394f56a29.pdf"
     }
   ],
   "raceBriefings": [
