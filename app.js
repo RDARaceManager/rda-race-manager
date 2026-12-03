@@ -516,6 +516,11 @@ function renderChampionshipRaces(c){
 }
 function openDriverCard(name){const d=arr('drivers').find(x=>x.name===name);if(!d)return;renderDriverCard(d)}
 function openDriverCardById(driverId){
+  const seen=new Set();
+  while(Object.prototype.hasOwnProperty.call(D.canonicalDriverIds||{},String(driverId))){
+    if(seen.has(driverId))return false;seen.add(driverId);
+    driverId=Number(D.canonicalDriverIds[String(driverId)]);
+  }
   if(!Number.isSafeInteger(driverId)||driverId<=0)return false;
   const matches=arr('drivers').filter(d=>d.driver_id===driverId);
   if(matches.length!==1)return false;
