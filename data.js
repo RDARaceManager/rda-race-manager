@@ -2979,13 +2979,12 @@ window.RDA_DATA = {
       "nicknameRacing": "",
       "titles": [],
       "championshipPodiums": [],
-      "rdaLicencePoints": 8,
-      "rdaPenaltyCount": 1,
+      "rdaLicencePoints": 10,
+      "rdaPenaltyCount": 0,
       "rdaJollyYear": 2027,
       "rdaJollyActive": false,
       "rdaJollyAvailable": false,
-      "rdaJollyUsedAt": null,
-      "rdaLatestPenaltyAt": "2026-12-03T11:38:36+00:00"
+      "rdaJollyUsedAt": null
     },
     {
       "name": "aleporto1986",
@@ -3840,12 +3839,13 @@ window.RDA_DATA = {
       "nicknameRacing": "",
       "titles": [],
       "championshipPodiums": [],
-      "rdaLicencePoints": 10,
-      "rdaPenaltyCount": 0,
+      "rdaLicencePoints": 8,
+      "rdaPenaltyCount": 1,
       "rdaJollyYear": 2027,
       "rdaJollyActive": false,
       "rdaJollyAvailable": false,
-      "rdaJollyUsedAt": null
+      "rdaJollyUsedAt": null,
+      "rdaLatestPenaltyAt": "2026-12-03T16:29:41+00:00"
     },
     {
       "name": "Dema2024@.",
@@ -8743,7 +8743,7 @@ window.RDA_DATA = {
         {
           "pos": 10,
           "name": "Twitc_Simomazz86",
-          "pts": 64,
+          "pts": 65,
           "races": 3,
           "wins": 1,
           "podiums": 1
@@ -8775,7 +8775,7 @@ window.RDA_DATA = {
         {
           "pos": 14,
           "name": "NICOLACI1966",
-          "pts": 56,
+          "pts": 57,
           "races": 3,
           "wins": 0,
           "podiums": 0
@@ -8814,17 +8814,17 @@ window.RDA_DATA = {
         },
         {
           "pos": 19,
-          "name": "danwolk_68",
-          "pts": 40,
-          "races": 3,
+          "name": "gancio-criptico",
+          "pts": 35,
+          "races": 2,
           "wins": 0,
           "podiums": 0
         },
         {
           "pos": 20,
-          "name": "gancio-criptico",
-          "pts": 35,
-          "races": 2,
+          "name": "danwolk_68",
+          "pts": 32,
+          "races": 3,
           "wins": 0,
           "podiums": 0
         },
@@ -8838,17 +8838,17 @@ window.RDA_DATA = {
         },
         {
           "pos": 22,
-          "name": "Cinciripini79",
-          "pts": 29,
-          "races": 2,
+          "name": "G-BERNA",
+          "pts": 30,
+          "races": 3,
           "wins": 0,
           "podiums": 0
         },
         {
           "pos": 23,
-          "name": "G-BERNA",
+          "name": "Cinciripini79",
           "pts": 29,
-          "races": 3,
+          "races": 2,
           "wins": 0,
           "podiums": 0
         },
@@ -8870,7 +8870,7 @@ window.RDA_DATA = {
         },
         {
           "pos": 26,
-          "name": "streetracer2701",
+          "name": "luigigar89",
           "pts": 23,
           "races": 3,
           "wins": 0,
@@ -8878,8 +8878,8 @@ window.RDA_DATA = {
         },
         {
           "pos": 27,
-          "name": "luigigar89",
-          "pts": 22,
+          "name": "streetracer2701",
+          "pts": 23,
           "races": 3,
           "wins": 0,
           "podiums": 0
@@ -8895,7 +8895,7 @@ window.RDA_DATA = {
         {
           "pos": 29,
           "name": "blmta73",
-          "pts": 17,
+          "pts": 18,
           "races": 3,
           "wins": 0,
           "podiums": 0
@@ -8910,17 +8910,17 @@ window.RDA_DATA = {
         },
         {
           "pos": 31,
-          "name": "NicolaCirotto",
-          "pts": 15,
-          "races": 1,
+          "name": "tony123230",
+          "pts": 16,
+          "races": 3,
           "wins": 0,
           "podiums": 0
         },
         {
           "pos": 32,
-          "name": "tony123230",
+          "name": "NicolaCirotto",
           "pts": 15,
-          "races": 3,
+          "races": 1,
           "wins": 0,
           "podiums": 0
         },
@@ -8958,7 +8958,7 @@ window.RDA_DATA = {
         },
         {
           "pos": 37,
-          "name": "MaxMossa",
+          "name": "cambridgino92",
           "pts": 7,
           "races": 3,
           "wins": 0,
@@ -8966,7 +8966,7 @@ window.RDA_DATA = {
         },
         {
           "pos": 38,
-          "name": "VanMike91",
+          "name": "MaxMossa",
           "pts": 7,
           "races": 3,
           "wins": 0,
@@ -8974,14 +8974,22 @@ window.RDA_DATA = {
         },
         {
           "pos": 39,
-          "name": "cambridgino92",
-          "pts": 6,
+          "name": "VanMike91",
+          "pts": 7,
           "races": 3,
           "wins": 0,
           "podiums": 0
         },
         {
           "pos": 40,
+          "name": "MikaelDubbio",
+          "pts": 6,
+          "races": 1,
+          "wins": 0,
+          "podiums": 0
+        },
+        {
+          "pos": 41,
           "name": "Orsetto63",
           "pts": 6,
           "races": 3,
@@ -8989,7 +8997,7 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 41,
+          "pos": 42,
           "name": "Dom_78_furious",
           "pts": 5,
           "races": 2,
@@ -8997,18 +9005,10 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 42,
+          "pos": 43,
           "name": "illibrosnavi",
           "pts": 5,
           "races": 3,
-          "wins": 0,
-          "podiums": 0
-        },
-        {
-          "pos": 43,
-          "name": "MikaelDubbio",
-          "pts": 5,
-          "races": 1,
           "wins": 0,
           "podiums": 0
         },
@@ -9478,11 +9478,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 22,
-          "name": "danwolk_68",
+          "name": "blmta73",
           "car": "SLS AMG Gr.4",
           "carId": 238,
-          "session": "18:00 · Stanza 2",
-          "time": "34:12.500",
+          "session": "23:00",
+          "time": "34:12.825",
           "status": "FINITO",
           "points": 9.0,
           "rdaSeconds": 0,
@@ -9493,11 +9493,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 23,
-          "name": "blmta73",
+          "name": "luigigar89",
           "car": "SLS AMG Gr.4",
           "carId": 238,
-          "session": "23:00",
-          "time": "34:12.825",
+          "session": "23:00 · Stanza 2",
+          "time": "34:13.381",
           "status": "FINITO",
           "points": 8.0,
           "rdaSeconds": 0,
@@ -9508,11 +9508,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 24,
-          "name": "luigigar89",
+          "name": "Twitc_Simomazz86",
           "car": "SLS AMG Gr.4",
           "carId": 238,
-          "session": "23:00 · Stanza 2",
-          "time": "34:13.381",
+          "session": "18:00 · Stanza 2",
+          "time": "34:15.119",
           "status": "FINITO",
           "points": 7.0,
           "rdaSeconds": 0,
@@ -9523,11 +9523,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 25,
-          "name": "Twitc_Simomazz86",
+          "name": "MikaelDubbio",
           "car": "SLS AMG Gr.4",
           "carId": 238,
-          "session": "18:00 · Stanza 2",
-          "time": "34:15.119",
+          "session": "23:00",
+          "time": "34:15.531",
           "status": "FINITO",
           "points": 6.0,
           "rdaSeconds": 0,
@@ -9538,11 +9538,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 26,
-          "name": "MikaelDubbio",
+          "name": "NICOLACI1966",
           "car": "SLS AMG Gr.4",
           "carId": 238,
-          "session": "23:00",
-          "time": "34:15.531",
+          "session": "18:00",
+          "time": "34:17.655",
           "status": "FINITO",
           "points": 5.0,
           "rdaSeconds": 0,
@@ -9553,11 +9553,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 27,
-          "name": "NICOLACI1966",
+          "name": "cambridgino92",
           "car": "SLS AMG Gr.4",
           "carId": 238,
-          "session": "18:00",
-          "time": "34:17.655",
+          "session": "23:00",
+          "time": "34:19.617",
           "status": "FINITO",
           "points": 4.0,
           "rdaSeconds": 0,
@@ -9568,11 +9568,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 28,
-          "name": "cambridgino92",
+          "name": "G-BERNA",
           "car": "SLS AMG Gr.4",
           "carId": 238,
           "session": "23:00",
-          "time": "34:19.617",
+          "time": "34:19.921",
           "status": "FINITO",
           "points": 3.0,
           "rdaSeconds": 0,
@@ -9583,11 +9583,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 29,
-          "name": "G-BERNA",
+          "name": "tony123230",
           "car": "SLS AMG Gr.4",
           "carId": 238,
-          "session": "23:00",
-          "time": "34:19.921",
+          "session": "18:00",
+          "time": "34:20.980",
           "status": "FINITO",
           "points": 2.0,
           "rdaSeconds": 0,
@@ -9598,11 +9598,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 30,
-          "name": "tony123230",
+          "name": "Ivlaisdead",
           "car": "SLS AMG Gr.4",
           "carId": 238,
-          "session": "18:00",
-          "time": "34:20.980",
+          "session": "23:00",
+          "time": "34:22.050",
           "status": "FINITO",
           "points": 1.0,
           "rdaSeconds": 0,
@@ -9613,21 +9613,6 @@ window.RDA_DATA = {
         },
         {
           "pos": 31,
-          "name": "Ivlaisdead",
-          "car": "SLS AMG Gr.4",
-          "carId": 238,
-          "session": "23:00",
-          "time": "34:22.050",
-          "status": "FINITO",
-          "points": 1,
-          "rdaSeconds": 0,
-          "rdaLastPlace": false,
-          "rdaZeroRanking": false,
-          "rdaLabel": "",
-          "originalTime": ""
-        },
-        {
-          "pos": 32,
           "name": "stoccametuttu",
           "car": "SLS AMG Gr.4",
           "carId": 238,
@@ -9642,7 +9627,7 @@ window.RDA_DATA = {
           "originalTime": ""
         },
         {
-          "pos": 33,
+          "pos": 32,
           "name": "Squilybrio",
           "car": "SLS AMG Gr.4",
           "carId": 238,
@@ -9657,7 +9642,7 @@ window.RDA_DATA = {
           "originalTime": ""
         },
         {
-          "pos": 34,
+          "pos": 33,
           "name": "illibrosnavi",
           "car": "SLS AMG Gr.4",
           "carId": 238,
@@ -9670,6 +9655,21 @@ window.RDA_DATA = {
           "rdaZeroRanking": false,
           "rdaLabel": "",
           "originalTime": ""
+        },
+        {
+          "pos": 34,
+          "name": "danwolk_68",
+          "car": "SLS AMG Gr.4",
+          "carId": 238,
+          "session": "18:00 · Stanza 2",
+          "time": "34:37.500",
+          "status": "FINITO",
+          "points": 1,
+          "rdaSeconds": 25,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "Penalità RDA +25 sec · −2 punti patente",
+          "originalTime": "34:12.500"
         },
         {
           "pos": 35,
@@ -9887,14 +9887,14 @@ window.RDA_DATA = {
           "car": "SLS AMG Gr.4",
           "carId": 238,
           "session": "18:00 · Stanza 2",
-          "time": "35:44.710",
+          "time": "35:19.710",
           "status": "FINITO",
           "points": 1,
-          "rdaSeconds": 25,
+          "rdaSeconds": 0,
           "rdaLastPlace": false,
           "rdaZeroRanking": false,
-          "rdaLabel": "Penalità RDA +25 sec · −2 punti patente",
-          "originalTime": "35:19.710"
+          "rdaLabel": "",
+          "originalTime": ""
         },
         {
           "pos": 50,
@@ -129264,19 +129264,19 @@ window.RDA_DATA = {
       "title": "Provvedimento disciplinare — Contatto tra piloti",
       "date": "2026-12-03",
       "kind": "Penalità",
-      "driver": "AL1EN__999 · AL1EN999 [ID 127]",
+      "driver": "danwolk_68 [ID 8]",
       "championship": "RDA FINALS 2026",
       "track": "Autodromo de Interlagos",
       "penalty": "25",
       "license_points": "2",
-      "body": "La Direzione Gara comunica che al pilota Al1en_999 viene inflitta una penalità di 25 secondi, a seguito di un contatto ai danni del pilota Twic_simomazz86.\n\nDopo aver valutato l’episodio, la Direzione Gara ha ritenuto il contatto meritevole di sanzione, in quanto contrario ai principi di correttezza e rispetto sportivo in pista.\n\nPenalità assegnate:\n\n- 25 secondi di penalità.\n- 2 punti patente decurtati.\n\nSi invitano tutti i piloti a mantenere una condotta di gara corretta e rispettosa degli avversari.\n\nCordiali saluti,\nLa Direzione Gara RDA",
+      "body": "La Direzione Gara comunica che al pilota danwolk_68 viene inflitta una penalità di 25 secondi, a seguito di un contatto ai danni del pilota Twic_simomazz86.\n\nDopo aver valutato l’episodio, la Direzione Gara ha ritenuto il contatto meritevole di sanzione, in quanto contrario ai principi di correttezza e rispetto sportivo in pista.\n\nPenalità assegnate:\n\n- 25 secondi di penalità.\n- 2 punti patente decurtati.\n\nSi invitano tutti i piloti a mantenere una condotta di gara corretta e rispettosa degli avversari.\n\nCordiali saluti,\nLa Direzione Gara RDA",
       "image": "",
       "race_round": "3",
       "incident_lap": "1",
       "published": true,
       "signature_choice": "Firma e timbro RDA",
       "id": "392b43085dc14a2dbb40c0c70436a751",
-      "updated_at": "2026-12-03T11:43:47.011408+00:00"
+      "updated_at": "2026-12-03T16:32:12.327411+00:00"
     },
     {
       "title": "Esito autosegnalazione — Penalità in secondi",
