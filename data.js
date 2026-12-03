@@ -2979,12 +2979,13 @@ window.RDA_DATA = {
       "nicknameRacing": "",
       "titles": [],
       "championshipPodiums": [],
-      "rdaLicencePoints": 10,
-      "rdaPenaltyCount": 0,
+      "rdaLicencePoints": 8,
+      "rdaPenaltyCount": 1,
       "rdaJollyYear": 2027,
       "rdaJollyActive": false,
       "rdaJollyAvailable": false,
-      "rdaJollyUsedAt": null
+      "rdaJollyUsedAt": null,
+      "rdaLatestPenaltyAt": "2026-12-03T11:38:36+00:00"
     },
     {
       "name": "aleporto1986",
@@ -9886,14 +9887,14 @@ window.RDA_DATA = {
           "car": "SLS AMG Gr.4",
           "carId": 238,
           "session": "18:00 · Stanza 2",
-          "time": "35:19.710",
+          "time": "35:44.710",
           "status": "FINITO",
           "points": 1,
-          "rdaSeconds": 0,
+          "rdaSeconds": 25,
           "rdaLastPlace": false,
           "rdaZeroRanking": false,
-          "rdaLabel": "",
-          "originalTime": ""
+          "rdaLabel": "Penalità RDA +25 sec · −2 punti patente",
+          "originalTime": "35:19.710"
         },
         {
           "pos": 50,
@@ -129259,6 +129260,24 @@ window.RDA_DATA = {
     }
   ],
   "rdaNews": [
+    {
+      "title": "Provvedimento disciplinare — Contatto tra piloti",
+      "date": "2026-12-03",
+      "kind": "Penalità",
+      "driver": "AL1EN__999 · AL1EN999 [ID 127]",
+      "championship": "RDA FINALS 2026",
+      "track": "Autodromo de Interlagos",
+      "penalty": "25",
+      "license_points": "2",
+      "body": "La Direzione Gara comunica che al pilota Al1en_999 viene inflitta una penalità di 25 secondi, a seguito di un contatto ai danni del pilota Twic_simomazz86.\n\nDopo aver valutato l’episodio, la Direzione Gara ha ritenuto il contatto meritevole di sanzione, in quanto contrario ai principi di correttezza e rispetto sportivo in pista.\n\nPenalità assegnate:\n\n- 25 secondi di penalità.\n- 2 punti patente decurtati.\n\nSi invitano tutti i piloti a mantenere una condotta di gara corretta e rispettosa degli avversari.\n\nCordiali saluti,\nLa Direzione Gara RDA",
+      "image": "",
+      "race_round": "3",
+      "incident_lap": "1",
+      "published": true,
+      "signature_choice": "Firma e timbro RDA",
+      "id": "392b43085dc14a2dbb40c0c70436a751",
+      "updated_at": "2026-12-03T11:43:47.011408+00:00"
+    },
     {
       "title": "Esito autosegnalazione — Penalità in secondi",
       "date": "2026-12-03",
