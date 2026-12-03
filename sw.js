@@ -1,4 +1,4 @@
-const CACHE='rda-ranking-evolution-20261201';
+const CACHE='rda-driver-merge-20261203';
 // Added only a versioned app asset; existing push handlers are retained.
 const REGULATION_CACHE='rda-regulation-documents-v1';
 const ASSETS=['./app.js?v=rda-jolly-2027-v1','./','./index.html','./styles.css','./app.js','./manifest.webmanifest','./assets/rda-mark.png?v=rda-logo-v38','./assets/rda-icon-192.png?v=rda-logo-v38','./assets/rda-icon-512.png?v=rda-logo-v38','./assets/rda-icon-maskable-512.png?v=rda-logo-v38','./assets/apple-touch-icon.png?v=rda-logo-v38','./assets/calendario-settembre-2026.jpg','./assets/rda-home-hero-v460.png'];
@@ -270,3 +270,5 @@ const fresh=/\/(data\.js|index\.html|app\.js|styles\.css|sw\.js|car-card\.css|ca
 
 // RDA optional push v1: existing caches and fetch handlers remain above.
 importScripts('./rda-push-worker.js?v=1');
+
+ASSETS.push("./app.js?v=rda-driver-merge-20261203");
