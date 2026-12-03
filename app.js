@@ -69,6 +69,7 @@ function setupRegulationViewer(){
   const close=document.getElementById('rdaRegulationClose');
   const vendor=new URL('./vendor/pdfjs-5.6.205/',document.baseURI);
   let opener=null,previousOverflow='',previousScroll={left:0,top:0},session=null,pdfLibrary=null;
+  let documentTitle='Regolamento Ufficiale',isNewsDocument=false;
 
   function stopRendering(){
     const old=session;
@@ -90,7 +91,7 @@ function setupRegulationViewer(){
     const status=document.createElement('p');
     status.className='rda-pdf-status';
     status.setAttribute('role','status');
-    status.textContent='Caricamento del regolamento…';
+    status.textContent=isNewsDocument?'Caricamento del giornale…':'Caricamento del regolamento…';
     content.append(status);
     content.dataset.state='loading';
     try{
@@ -148,7 +149,7 @@ function setupRegulationViewer(){
           const image=document.createElement('img');
           const blobUrl=URL.createObjectURL(blob);
           current.urls.push(blobUrl);
-          image.alt=`Regolamento Ufficiale — pagina ${number} di ${pdf.numPages}`;
+          image.alt=`${documentTitle} — pagina ${number} di ${pdf.numPages}`;
           image.width=canvas.width;image.height=canvas.height;
           image.style.aspectRatio=`${original.width} / ${original.height}`;
           image.loading='lazy';image.decoding='async';image.src=blobUrl;
@@ -174,7 +175,7 @@ function setupRegulationViewer(){
       current.loading=null;
     }catch(error){
       if(!active())return;
-      status.textContent=current.problem||'Impossibile caricare il regolamento. Se sei offline, aprilo prima con una connessione disponibile, poi riprova.';
+      status.textContent=current.problem||(isNewsDocument?'Impossibile caricare il giornale. Controlla la connessione e riprova.':'Impossibile caricare il regolamento. Se sei offline, aprilo prima con una connessione disponibile, poi riprova.');
       content.dataset.state='error';
       if(current.loading){void current.loading.destroy().catch(()=>{});current.loading=null;}
     }
@@ -185,6 +186,11 @@ function setupRegulationViewer(){
     if(!link||event.defaultPrevented||event.button!==0)return;
     event.preventDefault();
     if(viewer.open)return;
+    isNewsDocument=link.classList.contains('rda-archive-open');
+    documentTitle=isNewsDocument?(link.dataset.documentTitle||'RDA Race News'):'Regolamento Ufficiale';
+    document.getElementById('rdaRegulationTitle').textContent=documentTitle;
+    content.setAttribute('aria-label',isNewsDocument?'Pagine del giornale':'Pagine del Regolamento Ufficiale');
+    close.setAttribute('aria-label',isNewsDocument?'Chiudi il giornale e torna all’archivio':'Chiudi il regolamento e torna alla schermata precedente');
     opener=link;
     previousScroll={left:window.scrollX,top:window.scrollY};
     previousOverflow=document.body.style.overflow;
@@ -1302,3 +1308,33 @@ function setupRdaRankingEvolution(){
  let resize;window.addEventListener('resize',()=>{clearTimeout(resize);resize=setTimeout(()=>{if(!root.hidden)paint();},100);});
 }
 setupRdaRankingEvolution();
+
+// Finished editions are loaded only when selected; no PDF download at app startup.
+(() => {
+ const host=document.getElementById('rdaNewsArchive');if(!host)return;
+ const list=host.querySelector('[data-archive-list]');const input=host.querySelector('input');
+ const rows=(Array.isArray(D.newsArchive)?D.newsArchive:[]).filter(r=>
+  /^\d{4}-\d{2}-\d{2}$/.test(r.editionDate||'')&&/^assets\/news-archive\/[\w.-]+\.pdf$/.test(r.pdf||'')&&
+  /^assets\/news-archive\/[\w.-]+\.webp$/.test(r.cover||''));
+ rows.sort((a,b)=>b.editionDate.localeCompare(a.editionDate)||Number(b.eventId)-Number(a.eventId));
+ host.querySelector('[data-archive-count]').textContent=String(rows.length);
+ const normalized=x=>String(x||'').normalize('NFKC').toLowerCase();
+ function render(){
+  const search=normalized(input.value).trim();list.replaceChildren();
+  const filtered=rows.filter(r=>normalized([r.editionDate,r.editionDate.split('-').reverse().join('.'),r.title,'Gara '+r.round].join(' ')).includes(search));
+  host.querySelector('[data-archive-status]').textContent=filtered.length?`${filtered.length} edizioni disponibili`:'Nessuna edizione trovata.';
+  for(const row of filtered){
+   const card=document.createElement('article');card.className='rda-archive-edition';
+   const link=document.createElement('a');link.href=row.pdf;link.className='regulation-btn rda-archive-open';link.dataset.documentTitle='RDA Race News · '+row.editionDate.split('-').reverse().join('.');
+   const image=document.createElement('img');image.src=row.cover;image.alt='Copertina del giornale del '+row.editionDate;image.loading='lazy';image.decoding='async';image.width=210;image.height=280;
+   const copy=document.createElement('div');const time=document.createElement('time');time.dateTime=row.editionDate;time.textContent=row.editionDate.split('-').reverse().join('.');
+   const title=document.createElement('h3');title.textContent=row.title;
+   const info=document.createElement('p');info.textContent=(row.round?'Gara '+row.round+' · ':'')+row.pages+' pagine';
+   const action=document.createElement('strong');action.textContent='Leggi edizione →';copy.append(time,title,info);
+   if(row.reconstructed){const note=document.createElement('small');note.textContent='Ricostruita dalla bozza';copy.append(note);}
+   copy.append(action);link.append(image,copy);card.append(link);list.append(card);
+  }
+ }
+ let ready=false;host.addEventListener('toggle',()=>{if(host.open&&!ready){ready=true;render();}});
+ input.addEventListener('input',render);
+})();
