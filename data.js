@@ -5036,6 +5036,26 @@ window.RDA_DATA = {
       "rdaJollyUsedAt": null
     },
     {
+      "name": "nando_cf",
+      "races": 0,
+      "wins": 0,
+      "podiums": 0,
+      "elo": 0,
+      "ranking": 0,
+      "driver_id": 235,
+      "psn": "",
+      "nicknameSecondary": "",
+      "nicknameRacing": "",
+      "titles": [],
+      "championshipPodiums": [],
+      "rdaLicencePoints": 10,
+      "rdaPenaltyCount": 0,
+      "rdaJollyYear": 2027,
+      "rdaJollyActive": false,
+      "rdaJollyAvailable": false,
+      "rdaJollyUsedAt": null
+    },
+    {
       "name": "NAPALM-NPL",
       "races": 0,
       "wins": 0,
@@ -5257,13 +5277,13 @@ window.RDA_DATA = {
     },
     {
       "name": "Pirata_Nando",
-      "races": 1,
+      "races": 0,
       "wins": 0,
       "podiums": 0,
       "elo": 0,
       "ranking": 0,
       "driver_id": 52,
-      "psn": "nando_cf",
+      "psn": "",
       "nicknameSecondary": "",
       "nicknameRacing": "",
       "titles": [],
@@ -8722,7 +8742,7 @@ window.RDA_DATA = {
         {
           "pos": 10,
           "name": "Twitc_Simomazz86",
-          "pts": 63,
+          "pts": 64,
           "races": 3,
           "wins": 1,
           "podiums": 1
@@ -8754,7 +8774,7 @@ window.RDA_DATA = {
         {
           "pos": 14,
           "name": "NICOLACI1966",
-          "pts": 55,
+          "pts": 56,
           "races": 3,
           "wins": 0,
           "podiums": 0
@@ -8794,7 +8814,7 @@ window.RDA_DATA = {
         {
           "pos": 19,
           "name": "danwolk_68",
-          "pts": 39,
+          "pts": 40,
           "races": 3,
           "wins": 0,
           "podiums": 0
@@ -8826,7 +8846,7 @@ window.RDA_DATA = {
         {
           "pos": 23,
           "name": "G-BERNA",
-          "pts": 28,
+          "pts": 29,
           "races": 3,
           "wins": 0,
           "podiums": 0
@@ -8857,7 +8877,7 @@ window.RDA_DATA = {
         },
         {
           "pos": 27,
-          "name": "stoccametuttu",
+          "name": "luigigar89",
           "pts": 22,
           "races": 3,
           "wins": 0,
@@ -8865,25 +8885,25 @@ window.RDA_DATA = {
         },
         {
           "pos": 28,
-          "name": "luigigar89",
-          "pts": 21,
+          "name": "stoccametuttu",
+          "pts": 22,
           "races": 3,
           "wins": 0,
           "podiums": 0
         },
         {
           "pos": 29,
-          "name": "Vimdav",
+          "name": "blmta73",
           "pts": 17,
-          "races": 2,
+          "races": 3,
           "wins": 0,
           "podiums": 0
         },
         {
           "pos": 30,
-          "name": "blmta73",
-          "pts": 16,
-          "races": 3,
+          "name": "Vimdav",
+          "pts": 17,
+          "races": 2,
           "wins": 0,
           "podiums": 0
         },
@@ -8929,14 +8949,6 @@ window.RDA_DATA = {
         },
         {
           "pos": 36,
-          "name": "Pirata_Nando",
-          "pts": 9,
-          "races": 1,
-          "wins": 0,
-          "podiums": 0
-        },
-        {
-          "pos": 37,
           "name": "Playaz-136",
           "pts": 9,
           "races": 3,
@@ -8944,7 +8956,7 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 38,
+          "pos": 37,
           "name": "MaxMossa",
           "pts": 7,
           "races": 3,
@@ -8952,9 +8964,17 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 39,
+          "pos": 38,
           "name": "VanMike91",
           "pts": 7,
+          "races": 3,
+          "wins": 0,
+          "podiums": 0
+        },
+        {
+          "pos": 39,
+          "name": "cambridgino92",
+          "pts": 6,
           "races": 3,
           "wins": 0,
           "podiums": 0
@@ -8969,14 +8989,6 @@ window.RDA_DATA = {
         },
         {
           "pos": 41,
-          "name": "cambridgino92",
-          "pts": 5,
-          "races": 3,
-          "wins": 0,
-          "podiums": 0
-        },
-        {
-          "pos": 42,
           "name": "Dom_78_furious",
           "pts": 5,
           "races": 2,
@@ -8984,7 +8996,7 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 43,
+          "pos": 42,
           "name": "illibrosnavi",
           "pts": 5,
           "races": 3,
@@ -8992,15 +9004,15 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 44,
+          "pos": 43,
           "name": "MikaelDubbio",
-          "pts": 4,
+          "pts": 5,
           "races": 1,
           "wins": 0,
           "podiums": 0
         },
         {
-          "pos": 45,
+          "pos": 44,
           "name": "Alessin",
           "pts": 3,
           "races": 3,
@@ -9008,7 +9020,7 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 46,
+          "pos": 45,
           "name": "danilomarika89",
           "pts": 3,
           "races": 3,
@@ -9016,7 +9028,7 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 47,
+          "pos": 46,
           "name": "ICIOmnt",
           "pts": 3,
           "races": 3,
@@ -9024,7 +9036,7 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 48,
+          "pos": 47,
           "name": "kakovts",
           "pts": 3,
           "races": 3,
@@ -9032,7 +9044,7 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 49,
+          "pos": 48,
           "name": "Luciosly",
           "pts": 3,
           "races": 3,
@@ -9040,7 +9052,7 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 50,
+          "pos": 49,
           "name": "Squilybrio",
           "pts": 3,
           "races": 3,
@@ -9048,7 +9060,7 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 51,
+          "pos": 50,
           "name": "Aktarus1970",
           "pts": 2,
           "races": 2,
@@ -9056,7 +9068,7 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 52,
+          "pos": 51,
           "name": "jnior_billokillo",
           "pts": 2,
           "races": 2,
@@ -9064,7 +9076,7 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 53,
+          "pos": 52,
           "name": "lucap1969",
           "pts": 2,
           "races": 3,
@@ -9072,7 +9084,7 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 54,
+          "pos": 53,
           "name": "Pasky_Alfa",
           "pts": 2,
           "races": 3,
@@ -9080,7 +9092,7 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 55,
+          "pos": 54,
           "name": "AL1EN__999",
           "pts": 1,
           "races": 2,
@@ -9088,7 +9100,7 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 56,
+          "pos": 55,
           "name": "Ivlaisdead",
           "pts": 1,
           "races": 2,
@@ -9096,7 +9108,7 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 57,
+          "pos": 56,
           "name": "marcoalparco",
           "pts": 1,
           "races": 1,
@@ -9104,7 +9116,7 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 58,
+          "pos": 57,
           "name": "premanugito",
           "pts": 1,
           "races": 1,
@@ -9112,7 +9124,7 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 59,
+          "pos": 58,
           "name": "AT29Andrea",
           "pts": 0,
           "races": 1,
@@ -9120,7 +9132,7 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 60,
+          "pos": 59,
           "name": "ony89traccia",
           "pts": 0,
           "races": 2,
@@ -9465,11 +9477,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 22,
-          "name": "Pirata_Nando",
+          "name": "danwolk_68",
           "car": "SLS AMG Gr.4",
           "carId": 238,
           "session": "18:00 · Stanza 2",
-          "time": "34:10.069",
+          "time": "34:12.500",
           "status": "FINITO",
           "points": 9.0,
           "rdaSeconds": 0,
@@ -9480,11 +9492,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 23,
-          "name": "danwolk_68",
+          "name": "blmta73",
           "car": "SLS AMG Gr.4",
           "carId": 238,
-          "session": "18:00 · Stanza 2",
-          "time": "34:12.500",
+          "session": "23:00",
+          "time": "34:12.825",
           "status": "FINITO",
           "points": 8.0,
           "rdaSeconds": 0,
@@ -9495,11 +9507,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 24,
-          "name": "blmta73",
+          "name": "luigigar89",
           "car": "SLS AMG Gr.4",
           "carId": 238,
-          "session": "23:00",
-          "time": "34:12.825",
+          "session": "23:00 · Stanza 2",
+          "time": "34:13.381",
           "status": "FINITO",
           "points": 7.0,
           "rdaSeconds": 0,
@@ -9510,11 +9522,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 25,
-          "name": "luigigar89",
+          "name": "Twitc_Simomazz86",
           "car": "SLS AMG Gr.4",
           "carId": 238,
-          "session": "23:00 · Stanza 2",
-          "time": "34:13.381",
+          "session": "18:00 · Stanza 2",
+          "time": "34:15.119",
           "status": "FINITO",
           "points": 6.0,
           "rdaSeconds": 0,
@@ -9525,11 +9537,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 26,
-          "name": "Twitc_Simomazz86",
+          "name": "MikaelDubbio",
           "car": "SLS AMG Gr.4",
           "carId": 238,
-          "session": "18:00 · Stanza 2",
-          "time": "34:15.119",
+          "session": "23:00",
+          "time": "34:15.531",
           "status": "FINITO",
           "points": 5.0,
           "rdaSeconds": 0,
@@ -9540,11 +9552,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 27,
-          "name": "MikaelDubbio",
+          "name": "NICOLACI1966",
           "car": "SLS AMG Gr.4",
           "carId": 238,
-          "session": "23:00",
-          "time": "34:15.531",
+          "session": "18:00",
+          "time": "34:17.655",
           "status": "FINITO",
           "points": 4.0,
           "rdaSeconds": 0,
@@ -9555,11 +9567,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 28,
-          "name": "NICOLACI1966",
+          "name": "cambridgino92",
           "car": "SLS AMG Gr.4",
           "carId": 238,
-          "session": "18:00",
-          "time": "34:17.655",
+          "session": "23:00",
+          "time": "34:19.617",
           "status": "FINITO",
           "points": 3.0,
           "rdaSeconds": 0,
@@ -9570,11 +9582,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 29,
-          "name": "cambridgino92",
+          "name": "G-BERNA",
           "car": "SLS AMG Gr.4",
           "carId": 238,
           "session": "23:00",
-          "time": "34:19.617",
+          "time": "34:19.921",
           "status": "FINITO",
           "points": 2.0,
           "rdaSeconds": 0,
@@ -9585,11 +9597,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 30,
-          "name": "G-BERNA",
+          "name": "tony123230",
           "car": "SLS AMG Gr.4",
           "carId": 238,
-          "session": "23:00",
-          "time": "34:19.921",
+          "session": "18:00",
+          "time": "34:20.980",
           "status": "FINITO",
           "points": 1.0,
           "rdaSeconds": 0,
@@ -9600,21 +9612,6 @@ window.RDA_DATA = {
         },
         {
           "pos": 31,
-          "name": "tony123230",
-          "car": "SLS AMG Gr.4",
-          "carId": 238,
-          "session": "18:00",
-          "time": "34:20.980",
-          "status": "FINITO",
-          "points": 1,
-          "rdaSeconds": 0,
-          "rdaLastPlace": false,
-          "rdaZeroRanking": false,
-          "rdaLabel": "",
-          "originalTime": ""
-        },
-        {
-          "pos": 32,
           "name": "Ivlaisdead",
           "car": "SLS AMG Gr.4",
           "carId": 238,
@@ -9629,7 +9626,7 @@ window.RDA_DATA = {
           "originalTime": ""
         },
         {
-          "pos": 33,
+          "pos": 32,
           "name": "stoccametuttu",
           "car": "SLS AMG Gr.4",
           "carId": 238,
@@ -9644,7 +9641,7 @@ window.RDA_DATA = {
           "originalTime": ""
         },
         {
-          "pos": 34,
+          "pos": 33,
           "name": "Squilybrio",
           "car": "SLS AMG Gr.4",
           "carId": 238,
@@ -9659,7 +9656,7 @@ window.RDA_DATA = {
           "originalTime": ""
         },
         {
-          "pos": 35,
+          "pos": 34,
           "name": "illibrosnavi",
           "car": "SLS AMG Gr.4",
           "carId": 238,
@@ -9674,7 +9671,7 @@ window.RDA_DATA = {
           "originalTime": ""
         },
         {
-          "pos": 36,
+          "pos": 35,
           "name": "jnior_billokillo",
           "car": "SLS AMG Gr.4",
           "carId": 238,
@@ -9689,7 +9686,7 @@ window.RDA_DATA = {
           "originalTime": ""
         },
         {
-          "pos": 37,
+          "pos": 36,
           "name": "Alessin",
           "car": "SLS AMG Gr.4",
           "carId": 238,
@@ -9704,7 +9701,7 @@ window.RDA_DATA = {
           "originalTime": ""
         },
         {
-          "pos": 38,
+          "pos": 37,
           "name": "Luciosly",
           "car": "SLS AMG Gr.4",
           "carId": 238,
@@ -9719,7 +9716,7 @@ window.RDA_DATA = {
           "originalTime": ""
         },
         {
-          "pos": 39,
+          "pos": 38,
           "name": "luglio88",
           "car": "SLS AMG Gr.4",
           "carId": 238,
@@ -9734,7 +9731,7 @@ window.RDA_DATA = {
           "originalTime": ""
         },
         {
-          "pos": 40,
+          "pos": 39,
           "name": "Orsetto63",
           "car": "SLS AMG Gr.4",
           "carId": 238,
@@ -9749,7 +9746,7 @@ window.RDA_DATA = {
           "originalTime": ""
         },
         {
-          "pos": 41,
+          "pos": 40,
           "name": "Aktarus1970",
           "car": "SLS AMG Gr.4",
           "carId": 238,
@@ -9764,7 +9761,7 @@ window.RDA_DATA = {
           "originalTime": ""
         },
         {
-          "pos": 42,
+          "pos": 41,
           "name": "danilomarika89",
           "car": "SLS AMG Gr.4",
           "carId": 238,
@@ -9779,7 +9776,7 @@ window.RDA_DATA = {
           "originalTime": ""
         },
         {
-          "pos": 43,
+          "pos": 42,
           "name": "Playaz-136",
           "car": "SLS AMG Gr.4",
           "carId": 238,
@@ -9794,7 +9791,7 @@ window.RDA_DATA = {
           "originalTime": ""
         },
         {
-          "pos": 44,
+          "pos": 43,
           "name": "VanMike91",
           "car": "SLS AMG Gr.4",
           "carId": 238,
@@ -9809,7 +9806,7 @@ window.RDA_DATA = {
           "originalTime": ""
         },
         {
-          "pos": 45,
+          "pos": 44,
           "name": "ICIOmnt",
           "car": "SLS AMG Gr.4",
           "carId": 238,
@@ -9824,7 +9821,7 @@ window.RDA_DATA = {
           "originalTime": ""
         },
         {
-          "pos": 46,
+          "pos": 45,
           "name": "premanugito",
           "car": "SLS AMG Gr.4",
           "carId": 238,
@@ -9839,7 +9836,7 @@ window.RDA_DATA = {
           "originalTime": ""
         },
         {
-          "pos": 47,
+          "pos": 46,
           "name": "lucap1969",
           "car": "SLS AMG Gr.4",
           "carId": 238,
@@ -9854,7 +9851,7 @@ window.RDA_DATA = {
           "originalTime": ""
         },
         {
-          "pos": 48,
+          "pos": 47,
           "name": "kakovts",
           "car": "SLS AMG Gr.4",
           "carId": 238,
@@ -9869,7 +9866,7 @@ window.RDA_DATA = {
           "originalTime": ""
         },
         {
-          "pos": 49,
+          "pos": 48,
           "name": "MaxMossa",
           "car": "SLS AMG Gr.4",
           "carId": 238,
@@ -9884,7 +9881,7 @@ window.RDA_DATA = {
           "originalTime": ""
         },
         {
-          "pos": 50,
+          "pos": 49,
           "name": "AL1EN__999",
           "car": "SLS AMG Gr.4",
           "carId": 238,
@@ -9899,7 +9896,7 @@ window.RDA_DATA = {
           "originalTime": ""
         },
         {
-          "pos": 51,
+          "pos": 50,
           "name": "Izras1990",
           "car": "SLS AMG Gr.4",
           "carId": 238,
@@ -9914,7 +9911,7 @@ window.RDA_DATA = {
           "originalTime": ""
         },
         {
-          "pos": 52,
+          "pos": 51,
           "name": "ony89traccia",
           "car": "SLS AMG Gr.4",
           "carId": 238,
@@ -9929,7 +9926,7 @@ window.RDA_DATA = {
           "originalTime": ""
         },
         {
-          "pos": 53,
+          "pos": 52,
           "name": "Pasky_Alfa",
           "car": "SLS AMG Gr.4",
           "carId": 238,
@@ -144424,12 +144421,7 @@ window.RDA_DATA = {
       "best": 19.38
     }
   ],
-  "canonicalDriverIds": {
-    "235": 52
-  },
-  "driverMergeAliases": {
-    "nando_cf": 52
-  },
+  "canonicalDriverIds": {},
   "raceNewsEdition": {
     "eventId": "112",
     "pages": [
