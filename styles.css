@@ -627,3 +627,21 @@ button.rda-my-champs-row{width:100%;min-height:54px;text-align:left;background:t
 #rdaRankingModes button{flex:1;min-width:100px;font-size:14px}
 .rda-ranking-name{border:0;background:none;color:inherit;padding:5px 0;font:inherit;min-height:36px;text-align:left;overflow-wrap:anywhere}
 .rda-ranking-up{color:#66e4a3;white-space:nowrap}.rda-ranking-down{color:#ff868b;white-space:nowrap}.rda-ranking-flat{color:#bdcde3;white-space:nowrap}
+
+#rdaNewsArchive{margin:18px 0;color:#e8f2ff;background:#0d1d34;border:1px solid #347ba0;border-radius:14px;overflow:hidden}
+#rdaNewsArchive summary{padding:16px;cursor:pointer;font-size:18px;font-weight:700;color:#7fe6f5}
+#rdaNewsArchive .rda-archive-body{padding:0 16px 18px}
+#rdaNewsArchive .rda-archive-body>p{color:#bed0e5;line-height:1.45}
+#rdaNewsArchive label{display:block;margin:14px 0 6px}
+#rdaNewsArchive input{display:block;box-sizing:border-box;width:100%;min-width:0;font:inherit;font-size:16px;padding:12px;border:1px solid #5194b4;border-radius:8px;color:#eff8ff;background:#081428}
+#rdaNewsArchive [data-archive-list]{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:14px}
+#rdaNewsArchive .rda-archive-edition{min-width:0;border:1px solid #31485f;border-radius:10px;background:#10243e;overflow:hidden}
+#rdaNewsArchive .rda-archive-open{display:grid;grid-template-columns:90px minmax(0,1fr);gap:14px;padding:14px;color:inherit;text-decoration:none;min-height:130px;box-sizing:border-box}
+#rdaNewsArchive a.rda-archive-open{background:transparent;border:0;border-radius:0;text-align:left;font:inherit;box-shadow:none}
+#rdaNewsArchive .rda-archive-open:focus-visible{outline:3px solid #c681ff;outline-offset:-3px}
+#rdaNewsArchive .rda-archive-open img{width:90px;height:124px;object-fit:contain;align-self:start;background:#f8dce5}
+#rdaNewsArchive time{color:#7fe6f5;font-weight:700}
+#rdaNewsArchive h3{margin:6px 0;font-size:16px;line-height:1.3;overflow-wrap:anywhere}
+#rdaNewsArchive .rda-archive-open p{margin:6px 0;color:#c1d3e6}
+#rdaNewsArchive .rda-archive-open small{display:block;margin-bottom:8px;color:#bacbdf}
+#rdaNewsArchive .rda-archive-open strong{display:block;margin-top:8px;color:#dcb4ff}
