@@ -294,7 +294,12 @@
 <label for="rdaHallSearch">Cerca campionato, anno o pilota</label><input id="rdaHallSearch" class="rda-hall-search" type="search" placeholder="Cerca campionato o pilota…">
 <div id="rdaHallList" class="rda-hall-list"></div><article id="rdaHallDetail" class="panel rda-hall-detail" hidden></article>
 </section>
-<section class="view" data-view="race-news"><button type="button" class="back-btn" data-go="home">← Home</button> <button id="rdaNewsMyPilot" type="button" class="back-btn" hidden>Vai alla mia scheda pilota →</button><div id="rda-race-news">
+<section class="view" data-view="race-news"><button type="button" class="back-btn" data-go="home">← Home</button> <button id="rdaNewsMyPilot" type="button" class="back-btn" hidden>Vai alla mia scheda pilota →</button><details id="rdaNewsArchive">
+<summary>Archivio giornali · <span data-archive-count>0</span> edizioni</summary>
+<div class="rda-archive-body"><p>Le edizioni precedenti di RDA Race News, da rileggere quando vuoi.</p>
+<p>Le copie indicate come ricostruite provengono dalle bozze recuperate: classifiche e impaginazione possono differire dalle versioni pubblicate allora.</p>
+<label for="rdaNewsArchiveSearch">Cerca per data o campionato</label><input id="rdaNewsArchiveSearch" type="search" placeholder="Es. 27.11.2026 oppure ESET">
+<p data-archive-status role="status" aria-live="polite"></p><div data-archive-list></div></div></details><div id="rda-race-news">
 <style>
 #rda-race-news {color:#26141a;background:#f8dce5;font:16px/1.45 Georgia,serif;padding:clamp(14px,4vw,36px);overflow-wrap:anywhere}
 #rda-race-news [hidden]{display:none}
@@ -416,7 +421,7 @@
 </dialog>
 <script src="data.js?v=449"></script>
 <script src="rda-push.js?v=6"></script>
-<script src="app.js?v=rda-driver-merge-20261203"></script>
+<script src="app.js?v=rda-news-archive-20261203"></script>
 <script src="car-card.js?v=gt7-1"></script>
 <script>
 
