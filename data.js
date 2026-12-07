@@ -366,20 +366,6 @@ window.RDA_DATA = {
     },
     {
       "pos": 25,
-      "name": "Ivlaisdead",
-      "car": "R18 '16",
-      "carId": 309,
-      "session": "18:00",
-      "time": "31:06.791",
-      "status": "FINITO",
-      "rdaSeconds": 0,
-      "rdaLastPlace": false,
-      "rdaZeroRanking": false,
-      "rdaLabel": "",
-      "originalTime": ""
-    },
-    {
-      "pos": 26,
       "name": "luglio88",
       "car": "R18 '16",
       "carId": 309,
@@ -393,7 +379,7 @@ window.RDA_DATA = {
       "originalTime": ""
     },
     {
-      "pos": 27,
+      "pos": 26,
       "name": "cambridgino92",
       "car": "R18 '16",
       "carId": 309,
@@ -407,7 +393,7 @@ window.RDA_DATA = {
       "originalTime": ""
     },
     {
-      "pos": 28,
+      "pos": 27,
       "name": "luigigar89",
       "car": "R18 '16",
       "carId": 309,
@@ -421,21 +407,7 @@ window.RDA_DATA = {
       "originalTime": ""
     },
     {
-      "pos": 29,
-      "name": "VanMike91",
-      "car": "R18 '16",
-      "carId": 309,
-      "session": "15:00",
-      "time": "31:13.058",
-      "status": "FINITO",
-      "rdaSeconds": 0,
-      "rdaLastPlace": false,
-      "rdaZeroRanking": false,
-      "rdaLabel": "",
-      "originalTime": ""
-    },
-    {
-      "pos": 30,
+      "pos": 28,
       "name": "G-BERNA",
       "car": "R18 '16",
       "carId": 309,
@@ -449,7 +421,7 @@ window.RDA_DATA = {
       "originalTime": ""
     },
     {
-      "pos": 31,
+      "pos": 29,
       "name": "JONNYK7",
       "car": "R18 '16",
       "carId": 309,
@@ -463,7 +435,7 @@ window.RDA_DATA = {
       "originalTime": ""
     },
     {
-      "pos": 32,
+      "pos": 30,
       "name": "Vimdav",
       "car": "R18 '16",
       "carId": 309,
@@ -477,7 +449,7 @@ window.RDA_DATA = {
       "originalTime": ""
     },
     {
-      "pos": 33,
+      "pos": 31,
       "name": "PYX69",
       "car": "R18 '16",
       "carId": 309,
@@ -491,7 +463,7 @@ window.RDA_DATA = {
       "originalTime": ""
     },
     {
-      "pos": 34,
+      "pos": 32,
       "name": "Orsetto63",
       "car": "R18 '16",
       "carId": 309,
@@ -505,7 +477,7 @@ window.RDA_DATA = {
       "originalTime": ""
     },
     {
-      "pos": 35,
+      "pos": 33,
       "name": "jnior_billokillo",
       "car": "R18 '16",
       "carId": 309,
@@ -519,7 +491,7 @@ window.RDA_DATA = {
       "originalTime": ""
     },
     {
-      "pos": 36,
+      "pos": 34,
       "name": "Onmanuel-Btw_09",
       "car": "R18 '16",
       "carId": 309,
@@ -533,7 +505,7 @@ window.RDA_DATA = {
       "originalTime": ""
     },
     {
-      "pos": 37,
+      "pos": 35,
       "name": "streetracer2701",
       "car": "R18 '16",
       "carId": 309,
@@ -547,7 +519,7 @@ window.RDA_DATA = {
       "originalTime": ""
     },
     {
-      "pos": 38,
+      "pos": 36,
       "name": "ICIOmnt",
       "car": "R18 '16",
       "carId": 309,
@@ -561,7 +533,21 @@ window.RDA_DATA = {
       "originalTime": ""
     },
     {
-      "pos": 39,
+      "pos": 37,
+      "name": "VanMike91",
+      "car": "R18 '16",
+      "carId": 309,
+      "session": "15:00",
+      "time": "31:38.058",
+      "status": "FINITO",
+      "rdaSeconds": 25,
+      "rdaLastPlace": false,
+      "rdaZeroRanking": false,
+      "rdaLabel": "Penalità RDA +25 sec · −2 punti patente",
+      "originalTime": "31:13.058"
+    },
+    {
+      "pos": 38,
       "name": "Luciosly",
       "car": "R18 '16",
       "carId": 309,
@@ -575,7 +561,7 @@ window.RDA_DATA = {
       "originalTime": ""
     },
     {
-      "pos": 40,
+      "pos": 39,
       "name": "Dom_78_furious",
       "car": "R18 '16",
       "carId": 309,
@@ -589,7 +575,7 @@ window.RDA_DATA = {
       "originalTime": ""
     },
     {
-      "pos": 41,
+      "pos": 40,
       "name": "danilomarika89",
       "car": "R18 '16",
       "carId": 309,
@@ -603,7 +589,7 @@ window.RDA_DATA = {
       "originalTime": ""
     },
     {
-      "pos": 42,
+      "pos": 41,
       "name": "Squilybrio",
       "car": "R18 '16",
       "carId": 309,
@@ -617,7 +603,7 @@ window.RDA_DATA = {
       "originalTime": ""
     },
     {
-      "pos": 43,
+      "pos": 42,
       "name": "Pasky_Alfa",
       "car": "R18 '16",
       "carId": 309,
@@ -631,7 +617,7 @@ window.RDA_DATA = {
       "originalTime": ""
     },
     {
-      "pos": 44,
+      "pos": 43,
       "name": "Alessin",
       "car": "R18 '16",
       "carId": 309,
@@ -645,7 +631,7 @@ window.RDA_DATA = {
       "originalTime": ""
     },
     {
-      "pos": 45,
+      "pos": 44,
       "name": "ony89traccia",
       "car": "R18 '16",
       "carId": 309,
@@ -656,6 +642,20 @@ window.RDA_DATA = {
       "rdaLastPlace": false,
       "rdaZeroRanking": false,
       "rdaLabel": "",
+      "originalTime": ""
+    },
+    {
+      "pos": 45,
+      "name": "Ivlaisdead",
+      "car": "R18 '16",
+      "carId": 309,
+      "session": "18:00",
+      "time": "31:06.791",
+      "status": "FINITO",
+      "rdaSeconds": 0,
+      "rdaLastPlace": true,
+      "rdaZeroRanking": false,
+      "rdaLabel": "Penalità RDA Ultimo posto · −4 punti patente",
       "originalTime": ""
     },
     {
@@ -840,13 +840,13 @@ window.RDA_DATA = {
     },
     {
       "pos": 31,
-      "name": "streetracer2701",
+      "name": "G-BERNA",
       "pts": 33
     },
     {
       "pos": 32,
-      "name": "G-BERNA",
-      "pts": 31
+      "name": "streetracer2701",
+      "pts": 33
     },
     {
       "pos": 33,
@@ -855,12 +855,12 @@ window.RDA_DATA = {
     },
     {
       "pos": 34,
-      "name": "blmta73",
-      "pts": 27
+      "name": "luigigar89",
+      "pts": 28
     },
     {
       "pos": 35,
-      "name": "luigigar89",
+      "name": "blmta73",
       "pts": 27
     },
     {
@@ -870,18 +870,18 @@ window.RDA_DATA = {
     },
     {
       "pos": 37,
-      "name": "MikaelDubbio",
+      "name": "luglio88",
       "pts": 24
     },
     {
       "pos": 38,
-      "name": "luglio88",
-      "pts": 23
+      "name": "MikaelDubbio",
+      "pts": 24
     },
     {
       "pos": 39,
       "name": "Vimdav",
-      "pts": 18
+      "pts": 19
     },
     {
       "pos": 40,
@@ -900,72 +900,72 @@ window.RDA_DATA = {
     },
     {
       "pos": 43,
-      "name": "VanMike91",
-      "pts": 14
+      "name": "cambridgino92",
+      "pts": 12
     },
     {
       "pos": 44,
-      "name": "cambridgino92",
-      "pts": 11
+      "name": "VanMike91",
+      "pts": 12
     },
     {
       "pos": 45,
-      "name": "Ivlaisdead",
-      "pts": 7
-    },
-    {
-      "pos": 46,
       "name": "illibrosnavi",
       "pts": 6
     },
     {
-      "pos": 47,
+      "pos": 46,
       "name": "Dom_78_furious",
       "pts": 4
     },
     {
-      "pos": 48,
+      "pos": 47,
       "name": "Orsetto63",
       "pts": 4
     },
     {
+      "pos": 48,
+      "name": "JONNYK7",
+      "pts": 2
+    },
+    {
       "pos": 49,
+      "name": "Ivlaisdead",
+      "pts": 1
+    },
+    {
+      "pos": 50,
       "name": "Aktarus1970",
       "pts": 0
     },
     {
-      "pos": 50,
+      "pos": 51,
       "name": "AL1EN__999",
       "pts": 0
     },
     {
-      "pos": 51,
+      "pos": 52,
       "name": "Alessin",
       "pts": 0
     },
     {
-      "pos": 52,
+      "pos": 53,
       "name": "danilomarika89",
       "pts": 0
     },
     {
-      "pos": 53,
+      "pos": 54,
       "name": "Donato-il-biondo",
       "pts": 0
     },
     {
-      "pos": 54,
+      "pos": 55,
       "name": "ICIOmnt",
       "pts": 0
     },
     {
-      "pos": 55,
-      "name": "jnior_billokillo",
-      "pts": 0
-    },
-    {
       "pos": 56,
-      "name": "JONNYK7",
+      "name": "jnior_billokillo",
       "pts": 0
     },
     {
@@ -2391,13 +2391,13 @@ window.RDA_DATA = {
       "nicknameRacing": "",
       "titles": [],
       "championshipPodiums": [],
-      "rdaLicencePoints": 10,
-      "rdaPenaltyCount": 1,
+      "rdaLicencePoints": 8,
+      "rdaPenaltyCount": 2,
       "rdaJollyYear": 2027,
       "rdaJollyActive": false,
       "rdaJollyAvailable": false,
       "rdaJollyUsedAt": null,
-      "rdaLatestPenaltyAt": "2026-10-09T20:44:20+00:00",
+      "rdaLatestPenaltyAt": "2026-12-07T13:32:41+00:00",
       "quarterBonus": 0,
       "rankingBase": 239.4
     },
@@ -2676,13 +2676,13 @@ window.RDA_DATA = {
       "nicknameRacing": "",
       "titles": [],
       "championshipPodiums": [],
-      "rdaLicencePoints": 8,
-      "rdaPenaltyCount": 1,
+      "rdaLicencePoints": 4,
+      "rdaPenaltyCount": 2,
       "rdaJollyYear": 2027,
       "rdaJollyActive": false,
       "rdaJollyAvailable": false,
       "rdaJollyUsedAt": null,
-      "rdaLatestPenaltyAt": "2026-11-15T12:44:01+00:00",
+      "rdaLatestPenaltyAt": "2026-12-07T13:59:01+00:00",
       "quarterBonus": 0,
       "rankingBase": 167.92
     },
@@ -3221,6 +3221,26 @@ window.RDA_DATA = {
       "driver_id": 127,
       "psn": "AL1EN999",
       "nicknameSecondary": "A.Piva",
+      "nicknameRacing": "",
+      "titles": [],
+      "championshipPodiums": [],
+      "rdaLicencePoints": 10,
+      "rdaPenaltyCount": 0,
+      "rdaJollyYear": 2027,
+      "rdaJollyActive": false,
+      "rdaJollyAvailable": false,
+      "rdaJollyUsedAt": null
+    },
+    {
+      "name": "Ale-m3-v8",
+      "races": 0,
+      "wins": 0,
+      "podiums": 0,
+      "elo": 0,
+      "ranking": 0,
+      "driver_id": 236,
+      "psn": "Ale-m3-v8",
+      "nicknameSecondary": "Ale",
       "nicknameRacing": "",
       "titles": [],
       "championshipPodiums": [],
@@ -9160,7 +9180,7 @@ window.RDA_DATA = {
         },
         {
           "pos": 31,
-          "name": "streetracer2701",
+          "name": "G-BERNA",
           "pts": 33,
           "races": 6,
           "wins": 0,
@@ -9168,8 +9188,8 @@ window.RDA_DATA = {
         },
         {
           "pos": 32,
-          "name": "G-BERNA",
-          "pts": 31,
+          "name": "streetracer2701",
+          "pts": 33,
           "races": 6,
           "wins": 0,
           "podiums": 0
@@ -9184,15 +9204,15 @@ window.RDA_DATA = {
         },
         {
           "pos": 34,
-          "name": "blmta73",
-          "pts": 27,
+          "name": "luigigar89",
+          "pts": 28,
           "races": 6,
           "wins": 0,
           "podiums": 0
         },
         {
           "pos": 35,
-          "name": "luigigar89",
+          "name": "blmta73",
           "pts": 27,
           "races": 6,
           "wins": 0,
@@ -9208,6 +9228,14 @@ window.RDA_DATA = {
         },
         {
           "pos": 37,
+          "name": "luglio88",
+          "pts": 24,
+          "races": 6,
+          "wins": 0,
+          "podiums": 0
+        },
+        {
+          "pos": 38,
           "name": "MikaelDubbio",
           "pts": 24,
           "races": 3,
@@ -9215,17 +9243,9 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 38,
-          "name": "luglio88",
-          "pts": 23,
-          "races": 6,
-          "wins": 0,
-          "podiums": 0
-        },
-        {
           "pos": 39,
           "name": "Vimdav",
-          "pts": 18,
+          "pts": 19,
           "races": 5,
           "wins": 0,
           "podiums": 0
@@ -9256,30 +9276,22 @@ window.RDA_DATA = {
         },
         {
           "pos": 43,
-          "name": "VanMike91",
-          "pts": 14,
-          "races": 6,
-          "wins": 0,
-          "podiums": 0
-        },
-        {
-          "pos": 44,
           "name": "cambridgino92",
-          "pts": 11,
+          "pts": 12,
           "races": 5,
           "wins": 0,
           "podiums": 0
         },
         {
-          "pos": 45,
-          "name": "Ivlaisdead",
-          "pts": 7,
-          "races": 4,
+          "pos": 44,
+          "name": "VanMike91",
+          "pts": 12,
+          "races": 6,
           "wins": 0,
           "podiums": 0
         },
         {
-          "pos": 46,
+          "pos": 45,
           "name": "illibrosnavi",
           "pts": 6,
           "races": 6,
@@ -9287,7 +9299,7 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 47,
+          "pos": 46,
           "name": "Dom_78_furious",
           "pts": 4,
           "races": 5,
@@ -9295,7 +9307,7 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 48,
+          "pos": 47,
           "name": "Orsetto63",
           "pts": 4,
           "races": 6,
@@ -9303,7 +9315,23 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
+          "pos": 48,
+          "name": "JONNYK7",
+          "pts": 2,
+          "races": 1,
+          "wins": 0,
+          "podiums": 0
+        },
+        {
           "pos": 49,
+          "name": "Ivlaisdead",
+          "pts": 1,
+          "races": 4,
+          "wins": 0,
+          "podiums": 0
+        },
+        {
+          "pos": 50,
           "name": "Aktarus1970",
           "pts": 0,
           "races": 4,
@@ -9311,7 +9339,7 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 50,
+          "pos": 51,
           "name": "AL1EN__999",
           "pts": 0,
           "races": 2,
@@ -9319,7 +9347,7 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 51,
+          "pos": 52,
           "name": "Alessin",
           "pts": 0,
           "races": 6,
@@ -9327,7 +9355,7 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 52,
+          "pos": 53,
           "name": "danilomarika89",
           "pts": 0,
           "races": 6,
@@ -9335,7 +9363,7 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 53,
+          "pos": 54,
           "name": "Donato-il-biondo",
           "pts": 0,
           "races": 1,
@@ -9343,7 +9371,7 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 54,
+          "pos": 55,
           "name": "ICIOmnt",
           "pts": 0,
           "races": 6,
@@ -9351,18 +9379,10 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 55,
+          "pos": 56,
           "name": "jnior_billokillo",
           "pts": 0,
           "races": 4,
-          "wins": 0,
-          "podiums": 0
-        },
-        {
-          "pos": 56,
-          "name": "JONNYK7",
-          "pts": 0,
-          "races": 1,
           "wins": 0,
           "podiums": 0
         },
@@ -9805,11 +9825,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 25,
-          "name": "Ivlaisdead",
+          "name": "luglio88",
           "car": "R18 '16",
           "carId": 309,
-          "session": "18:00",
-          "time": "31:06.791",
+          "session": "15:00",
+          "time": "31:07.476",
           "status": "FINITO",
           "points": 6.0,
           "rdaSeconds": 0,
@@ -9820,11 +9840,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 26,
-          "name": "luglio88",
+          "name": "cambridgino92",
           "car": "R18 '16",
           "carId": 309,
-          "session": "15:00",
-          "time": "31:07.476",
+          "session": "23:00",
+          "time": "31:07.727",
           "status": "FINITO",
           "points": 5.0,
           "rdaSeconds": 0,
@@ -9835,11 +9855,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 27,
-          "name": "cambridgino92",
+          "name": "luigigar89",
           "car": "R18 '16",
           "carId": 309,
           "session": "23:00",
-          "time": "31:07.727",
+          "time": "31:09.388",
           "status": "FINITO",
           "points": 4.0,
           "rdaSeconds": 0,
@@ -9850,11 +9870,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 28,
-          "name": "luigigar89",
+          "name": "G-BERNA",
           "car": "R18 '16",
           "carId": 309,
           "session": "23:00",
-          "time": "31:09.388",
+          "time": "31:16.316",
           "status": "FINITO",
           "points": 3.0,
           "rdaSeconds": 0,
@@ -9865,11 +9885,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 29,
-          "name": "VanMike91",
+          "name": "JONNYK7",
           "car": "R18 '16",
           "carId": 309,
-          "session": "15:00",
-          "time": "31:13.058",
+          "session": "23:00",
+          "time": "31:19.215",
           "status": "FINITO",
           "points": 2.0,
           "rdaSeconds": 0,
@@ -9880,11 +9900,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 30,
-          "name": "G-BERNA",
+          "name": "Vimdav",
           "car": "R18 '16",
           "carId": 309,
-          "session": "23:00",
-          "time": "31:16.316",
+          "session": "18:00",
+          "time": "31:20.198",
           "status": "FINITO",
           "points": 1.0,
           "rdaSeconds": 0,
@@ -9895,36 +9915,6 @@ window.RDA_DATA = {
         },
         {
           "pos": 31,
-          "name": "JONNYK7",
-          "car": "R18 '16",
-          "carId": 309,
-          "session": "23:00",
-          "time": "31:19.215",
-          "status": "FINITO",
-          "points": 0,
-          "rdaSeconds": 0,
-          "rdaLastPlace": false,
-          "rdaZeroRanking": false,
-          "rdaLabel": "",
-          "originalTime": ""
-        },
-        {
-          "pos": 32,
-          "name": "Vimdav",
-          "car": "R18 '16",
-          "carId": 309,
-          "session": "18:00",
-          "time": "31:20.198",
-          "status": "FINITO",
-          "points": 0,
-          "rdaSeconds": 0,
-          "rdaLastPlace": false,
-          "rdaZeroRanking": false,
-          "rdaLabel": "",
-          "originalTime": ""
-        },
-        {
-          "pos": 33,
           "name": "PYX69",
           "car": "R18 '16",
           "carId": 309,
@@ -9939,7 +9929,7 @@ window.RDA_DATA = {
           "originalTime": ""
         },
         {
-          "pos": 34,
+          "pos": 32,
           "name": "Orsetto63",
           "car": "R18 '16",
           "carId": 309,
@@ -9954,7 +9944,7 @@ window.RDA_DATA = {
           "originalTime": ""
         },
         {
-          "pos": 35,
+          "pos": 33,
           "name": "jnior_billokillo",
           "car": "R18 '16",
           "carId": 309,
@@ -9969,7 +9959,7 @@ window.RDA_DATA = {
           "originalTime": ""
         },
         {
-          "pos": 36,
+          "pos": 34,
           "name": "Onmanuel-Btw_09",
           "car": "R18 '16",
           "carId": 309,
@@ -9984,7 +9974,7 @@ window.RDA_DATA = {
           "originalTime": ""
         },
         {
-          "pos": 37,
+          "pos": 35,
           "name": "streetracer2701",
           "car": "R18 '16",
           "carId": 309,
@@ -9999,7 +9989,7 @@ window.RDA_DATA = {
           "originalTime": ""
         },
         {
-          "pos": 38,
+          "pos": 36,
           "name": "ICIOmnt",
           "car": "R18 '16",
           "carId": 309,
@@ -10014,7 +10004,22 @@ window.RDA_DATA = {
           "originalTime": ""
         },
         {
-          "pos": 39,
+          "pos": 37,
+          "name": "VanMike91",
+          "car": "R18 '16",
+          "carId": 309,
+          "session": "15:00",
+          "time": "31:38.058",
+          "status": "FINITO",
+          "points": 0,
+          "rdaSeconds": 25,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "Penalità RDA +25 sec · −2 punti patente",
+          "originalTime": "31:13.058"
+        },
+        {
+          "pos": 38,
           "name": "Luciosly",
           "car": "R18 '16",
           "carId": 309,
@@ -10029,7 +10034,7 @@ window.RDA_DATA = {
           "originalTime": ""
         },
         {
-          "pos": 40,
+          "pos": 39,
           "name": "Dom_78_furious",
           "car": "R18 '16",
           "carId": 309,
@@ -10044,7 +10049,7 @@ window.RDA_DATA = {
           "originalTime": ""
         },
         {
-          "pos": 41,
+          "pos": 40,
           "name": "danilomarika89",
           "car": "R18 '16",
           "carId": 309,
@@ -10059,7 +10064,7 @@ window.RDA_DATA = {
           "originalTime": ""
         },
         {
-          "pos": 42,
+          "pos": 41,
           "name": "Squilybrio",
           "car": "R18 '16",
           "carId": 309,
@@ -10074,7 +10079,7 @@ window.RDA_DATA = {
           "originalTime": ""
         },
         {
-          "pos": 43,
+          "pos": 42,
           "name": "Pasky_Alfa",
           "car": "R18 '16",
           "carId": 309,
@@ -10089,7 +10094,7 @@ window.RDA_DATA = {
           "originalTime": ""
         },
         {
-          "pos": 44,
+          "pos": 43,
           "name": "Alessin",
           "car": "R18 '16",
           "carId": 309,
@@ -10104,7 +10109,7 @@ window.RDA_DATA = {
           "originalTime": ""
         },
         {
-          "pos": 45,
+          "pos": 44,
           "name": "ony89traccia",
           "car": "R18 '16",
           "carId": 309,
@@ -10116,6 +10121,21 @@ window.RDA_DATA = {
           "rdaLastPlace": false,
           "rdaZeroRanking": false,
           "rdaLabel": "",
+          "originalTime": ""
+        },
+        {
+          "pos": 45,
+          "name": "Ivlaisdead",
+          "car": "R18 '16",
+          "carId": 309,
+          "session": "18:00",
+          "time": "31:06.791",
+          "status": "FINITO",
+          "points": 0,
+          "rdaSeconds": 0,
+          "rdaLastPlace": true,
+          "rdaZeroRanking": false,
+          "rdaLabel": "Penalità RDA Ultimo posto · −4 punti patente",
           "originalTime": ""
         },
         {
@@ -132119,6 +132139,42 @@ window.RDA_DATA = {
     }
   ],
   "rdaNews": [
+    {
+      "title": "Provvedimento disciplinare — Contatto tra piloti",
+      "date": "2026-12-07",
+      "kind": "Penalità",
+      "driver": "Ivlaisdead · Ivlai [ID 179]",
+      "championship": "RDA FINALS 2026",
+      "track": "Red Bull Ring",
+      "penalty": "-",
+      "license_points": "4",
+      "body": "La Direzione Gara comunica che il pilota ivlaisdead viene retrocesso all’ultima posizione della classifica giornaliera di gara a seguito di un contatto ai danni del pilota illibrosnavi.\n\nDopo aver valutato l’episodio, la Direzione Gara ha ritenuto il contatto meritevole di sanzione, in quanto contrario ai principi di correttezza e rispetto sportivo in pista.\n\nPenalità assegnate\n\n- Retrocessione all’ultima posizione della classifica giornaliera di gara.\n- Assegnazione di 0 punti Ranking per la gara in oggetto.\n- Decurtazione di 4 punti dalla patente RDA.\n\nSi invitano tutti i piloti a mantenere una condotta di gara corretta e rispettosa degli avversari.\n\nCordiali saluti,\nLa Direzione Gara RDA",
+      "image": "",
+      "race_round": "6",
+      "incident_lap": "1",
+      "published": true,
+      "signature_choice": "Firma e timbro RDA",
+      "id": "dc79bab5c6ba4332b707b1a4f7da2403",
+      "updated_at": "2026-12-07T14:05:23.061693+00:00"
+    },
+    {
+      "title": "Provvedimento disciplinare — Contatto tra piloti",
+      "date": "2026-12-07",
+      "kind": "Penalità",
+      "driver": "VanMike91 [ID 136]",
+      "championship": "RDA FINALS 2026",
+      "track": "Red Bull Ring",
+      "penalty": "25",
+      "license_points": "2",
+      "body": "La Direzione Gara comunica che al pilota VanMike91 viene inflitta una penalità di 25 secondi, a seguito di un contatto ai danni del pilota stoccametuttu.\n\nDopo aver valutato l’episodio, la Direzione Gara ha ritenuto il contatto meritevole di sanzione, in quanto contrario ai principi di correttezza e rispetto sportivo in pista.\n\nPenalità assegnate:\n\n- 25 secondi di penalità.\n- 2 punti patente decurtati.\n\nSi invitano tutti i piloti a mantenere una condotta di gara corretta e rispettosa degli avversari.\n\nCordiali saluti,\nLa Direzione Gara RDA",
+      "image": "",
+      "race_round": "6",
+      "incident_lap": "-",
+      "published": true,
+      "signature_choice": "Firma e timbro RDA",
+      "id": "155fe7f5d6974d7aa7ff08b8850880c1",
+      "updated_at": "2026-12-07T13:34:42.115427+00:00"
+    },
     {
       "title": "Provvedimento disciplinare — Contatto tra piloti",
       "date": "2026-12-05",
