@@ -2024,7 +2024,7 @@ window.RDA_DATA = {
       "nicknameRacing": "",
       "titles": [],
       "championshipPodiums": [],
-      "rdaLicencePoints": 8,
+      "rdaLicencePoints": 9,
       "rdaPenaltyCount": 1,
       "rdaJollyYear": 2027,
       "rdaJollyActive": false,
@@ -8899,6 +8899,11 @@ window.RDA_DATA = {
     }
   ],
   "flyers": [
+    {
+      "id": "26ed3947-d767-4084-b51c-b28b9db49a39",
+      "label": "26Ed3947 D767 4084 B51C B28B9Db49A39",
+      "image": "assets/volantino-26ed3947-d767-4084-b51c-b28b9db49a39.png"
+    },
     {
       "id": "volantino-finals-2026",
       "label": "Volantino Finals 2026",
@@ -60541,6 +60546,246 @@ window.RDA_DATA = {
         "label": "Regolamento ufficiale",
         "file": "regolamenti/regolamento-rda-finals-2026.pdf"
       }
+    },
+    {
+      "eventId": "future-17-2026-12-21-77",
+      "isoDate": "2026-12-21",
+      "day": 21,
+      "month": 12,
+      "year": 2026,
+      "date": "21.12.2026",
+      "title": "RDA Torneo di Natale",
+      "championship": "RDA Torneo di Natale",
+      "championshipId": 17,
+      "master": 500,
+      "round": 0,
+      "gara": 0,
+      "track": "Kyoto Driving Park - Miyabi",
+      "regulation": null
+    },
+    {
+      "eventId": "future-17-2026-12-22-78",
+      "isoDate": "2026-12-22",
+      "day": 22,
+      "month": 12,
+      "year": 2026,
+      "date": "22.12.2026",
+      "title": "RDA Torneo di Natale",
+      "championship": "RDA Torneo di Natale",
+      "championshipId": 17,
+      "master": 500,
+      "round": 0,
+      "gara": 0,
+      "track": "Blue Moon Bay Speedway - Infield A",
+      "regulation": null
+    },
+    {
+      "eventId": "future-17-2026-12-23-79",
+      "isoDate": "2026-12-23",
+      "day": 23,
+      "month": 12,
+      "year": 2026,
+      "date": "23.12.2026",
+      "title": "RDA Torneo di Natale",
+      "championship": "RDA Torneo di Natale",
+      "championshipId": 17,
+      "master": 500,
+      "round": 0,
+      "gara": 0,
+      "track": "Suzuka Circuit East Course",
+      "regulation": null
+    },
+    {
+      "eventId": "future-17-2026-12-26-80",
+      "isoDate": "2026-12-26",
+      "day": 26,
+      "month": 12,
+      "year": 2026,
+      "date": "26.12.2026",
+      "title": "RDA Torneo di Natale",
+      "championship": "RDA Torneo di Natale",
+      "championshipId": 17,
+      "master": 500,
+      "round": 0,
+      "gara": 0,
+      "track": "Tokyo Expressway - East Clockwise",
+      "regulation": null
+    },
+    {
+      "eventId": "future-17-2026-12-27-81",
+      "isoDate": "2026-12-27",
+      "day": 27,
+      "month": 12,
+      "year": 2026,
+      "date": "27.12.2026",
+      "title": "RDA Torneo di Natale",
+      "championship": "RDA Torneo di Natale",
+      "championshipId": 17,
+      "master": 500,
+      "round": 0,
+      "gara": 0,
+      "track": "Brands Hatch Indy Circuit",
+      "regulation": null
+    },
+    {
+      "eventId": "future-17-2026-12-28-82",
+      "isoDate": "2026-12-28",
+      "day": 28,
+      "month": 12,
+      "year": 2026,
+      "date": "28.12.2026",
+      "title": "RDA Torneo di Natale",
+      "championship": "RDA Torneo di Natale",
+      "championshipId": 17,
+      "master": 500,
+      "round": 0,
+      "gara": 0,
+      "track": "Willow Springs International Raceway: Horse Thief Mile",
+      "regulation": null
+    },
+    {
+      "eventId": "future-17-2026-12-29-83",
+      "isoDate": "2026-12-29",
+      "day": 29,
+      "month": 12,
+      "year": 2026,
+      "date": "29.12.2026",
+      "title": "RDA Torneo di Natale",
+      "championship": "RDA Torneo di Natale",
+      "championshipId": 17,
+      "master": 500,
+      "round": 0,
+      "gara": 0,
+      "track": "Daytona Road Course",
+      "regulation": null
+    },
+    {
+      "eventId": "future-17-2026-12-30-84",
+      "isoDate": "2026-12-30",
+      "day": 30,
+      "month": 12,
+      "year": 2026,
+      "date": "30.12.2026",
+      "title": "RDA Torneo di Natale",
+      "championship": "RDA Torneo di Natale",
+      "championshipId": 17,
+      "master": 500,
+      "round": 0,
+      "gara": 0,
+      "track": "Eiger Nordwand",
+      "regulation": null
+    },
+    {
+      "eventId": "future-17-2027-01-02-85",
+      "isoDate": "2027-01-02",
+      "day": 2,
+      "month": 1,
+      "year": 2027,
+      "date": "02.01.2027",
+      "title": "RDA Torneo di Natale",
+      "championship": "RDA Torneo di Natale",
+      "championshipId": 17,
+      "master": 500,
+      "round": 0,
+      "gara": 0,
+      "track": "Mount Panorama Motor Racing Circuit",
+      "regulation": null
+    },
+    {
+      "eventId": "future-17-2027-01-03-86",
+      "isoDate": "2027-01-03",
+      "day": 3,
+      "month": 1,
+      "year": 2027,
+      "date": "03.01.2027",
+      "title": "RDA Torneo di Natale",
+      "championship": "RDA Torneo di Natale",
+      "championshipId": 17,
+      "master": 500,
+      "round": 0,
+      "gara": 0,
+      "track": "Tsukuba Circuit",
+      "regulation": null
+    },
+    {
+      "eventId": "future-17-2027-01-04-87",
+      "isoDate": "2027-01-04",
+      "day": 4,
+      "month": 1,
+      "year": 2027,
+      "date": "04.01.2027",
+      "title": "RDA Torneo di Natale",
+      "championship": "RDA Torneo di Natale",
+      "championshipId": 17,
+      "master": 500,
+      "round": 0,
+      "gara": 0,
+      "track": "Northern Isle Speedway",
+      "regulation": null
+    },
+    {
+      "eventId": "future-17-2027-01-05-88",
+      "isoDate": "2027-01-05",
+      "day": 5,
+      "month": 1,
+      "year": 2027,
+      "date": "05.01.2027",
+      "title": "RDA Torneo di Natale",
+      "championship": "RDA Torneo di Natale",
+      "championshipId": 17,
+      "master": 500,
+      "round": 0,
+      "gara": 0,
+      "track": "Monza",
+      "regulation": null
+    },
+    {
+      "eventId": "future-17-2027-01-06-89",
+      "isoDate": "2027-01-06",
+      "day": 6,
+      "month": 1,
+      "year": 2027,
+      "date": "06.01.2027",
+      "title": "RDA Torneo di Natale",
+      "championship": "RDA Torneo di Natale",
+      "championshipId": 17,
+      "master": 500,
+      "round": 0,
+      "gara": 0,
+      "track": "Circuit Gilles-Villeneuve",
+      "regulation": null
+    },
+    {
+      "eventId": "future-17-2027-01-07-90",
+      "isoDate": "2027-01-07",
+      "day": 7,
+      "month": 1,
+      "year": 2027,
+      "date": "07.01.2027",
+      "title": "RDA Torneo di Natale",
+      "championship": "RDA Torneo di Natale",
+      "championshipId": 17,
+      "master": 500,
+      "round": 0,
+      "gara": 0,
+      "track": "Yas Marina Circuit",
+      "regulation": null
+    },
+    {
+      "eventId": "future-17-2027-01-08-91",
+      "isoDate": "2027-01-08",
+      "day": 8,
+      "month": 1,
+      "year": 2027,
+      "date": "08.01.2027",
+      "title": "RDA Torneo di Natale",
+      "championship": "RDA Torneo di Natale",
+      "championshipId": 17,
+      "master": 500,
+      "round": 0,
+      "gara": 0,
+      "track": "Autodromo de Interlagos",
+      "regulation": null
     }
   ],
   "podiumsByChampionship": [
@@ -61373,7 +61618,7 @@ window.RDA_DATA = {
     ]
   },
   "trackRecords": [],
-  "rdaChristmasTheme": false,
+  "rdaChristmasTheme": true,
   "raceBestLaps": [
     {
       "eventId": 115,
@@ -132301,6 +132546,18 @@ window.RDA_DATA = {
       "championship": "",
       "online": true,
       "url": "regolamenti_rda/923a9e9e68434a4b829993c394f56a29.pdf"
+    },
+    {
+      "id": "ce3af36bd28c4e8596fa7b928365b5c6",
+      "file": "ce3af36bd28c4e8596fa7b928365b5c6.pdf",
+      "category": "Gara",
+      "title": "Torneo di Natale 2026",
+      "version": "1",
+      "date": "2026-12-07",
+      "championshipId": 17,
+      "championship": "RDA Torneo di Natale",
+      "online": true,
+      "url": "regolamenti_rda/ce3af36bd28c4e8596fa7b928365b5c6.pdf"
     }
   ],
   "raceBriefings": [
@@ -132886,6 +133143,666 @@ window.RDA_DATA = {
         "model": "908 HDi FAP '10",
         "brand": "Peugeot"
       }
+    },
+    {
+      "eventId": "future-17-2026-12-21-77",
+      "isoDate": "2026-12-21",
+      "date": "21.12.2026",
+      "title": "RDA Torneo di Natale",
+      "championship": "RDA Torneo di Natale",
+      "championshipId": 17,
+      "track": "Kyoto Driving Park - Miyabi",
+      "master": 500,
+      "settings": {
+        "requiredTyres": null,
+        "allowedTyres": "Tutto",
+        "tyreType": "Da corsa",
+        "pitStops": "2",
+        "tyreChange": "Si",
+        "fuel": "1X",
+        "wear": "4X",
+        "start": "Dalla griglia con falsa partenza",
+        "bop": "Si",
+        "damage": "Ridotti",
+        "initialFuel": "35 Litri",
+        "car": null,
+        "laps": null,
+        "sessions": [
+          "15:00",
+          "18:00",
+          "21:00",
+          "23:00"
+        ],
+        "warnings": [
+          "Cambio gomme richiesto, ma mescole obbligatorie non specificate nel PDF."
+        ],
+        "effectivePitStops": 2,
+        "tyrePitStops": null,
+        "effectiveTyreChange": "Si"
+      },
+      "source": {
+        "url": "regolamenti_rda/ce3af36bd28c4e8596fa7b928365b5c6.pdf",
+        "title": "Torneo di Natale 2026",
+        "version": "1",
+        "sha256": "0aed3773137aa1319fb3a3ae8df6c9e74e6b0a8bfcb8af6321ee6b0d07892bd1"
+      },
+      "issue": null
+    },
+    {
+      "eventId": "future-17-2026-12-22-78",
+      "isoDate": "2026-12-22",
+      "date": "22.12.2026",
+      "title": "RDA Torneo di Natale",
+      "championship": "RDA Torneo di Natale",
+      "championshipId": 17,
+      "track": "Blue Moon Bay Speedway - Infield A",
+      "master": 500,
+      "settings": {
+        "requiredTyres": null,
+        "allowedTyres": "Tutto",
+        "tyreType": "Da corsa",
+        "pitStops": "2",
+        "tyreChange": "Si",
+        "fuel": "1X",
+        "wear": "4X",
+        "start": "Dalla griglia con falsa partenza",
+        "bop": "Si",
+        "damage": "Ridotti",
+        "initialFuel": "35 Litri",
+        "car": null,
+        "laps": null,
+        "sessions": [
+          "15:00",
+          "18:00",
+          "21:00",
+          "23:00"
+        ],
+        "warnings": [
+          "Cambio gomme richiesto, ma mescole obbligatorie non specificate nel PDF."
+        ],
+        "effectivePitStops": 2,
+        "tyrePitStops": null,
+        "effectiveTyreChange": "Si"
+      },
+      "source": {
+        "url": "regolamenti_rda/ce3af36bd28c4e8596fa7b928365b5c6.pdf",
+        "title": "Torneo di Natale 2026",
+        "version": "1",
+        "sha256": "0aed3773137aa1319fb3a3ae8df6c9e74e6b0a8bfcb8af6321ee6b0d07892bd1"
+      },
+      "issue": null
+    },
+    {
+      "eventId": "future-17-2026-12-23-79",
+      "isoDate": "2026-12-23",
+      "date": "23.12.2026",
+      "title": "RDA Torneo di Natale",
+      "championship": "RDA Torneo di Natale",
+      "championshipId": 17,
+      "track": "Suzuka Circuit East Course",
+      "master": 500,
+      "settings": {
+        "requiredTyres": null,
+        "allowedTyres": "Tutto",
+        "tyreType": "Da corsa",
+        "pitStops": "2",
+        "tyreChange": "Si",
+        "fuel": "1X",
+        "wear": "4X",
+        "start": "Dalla griglia con falsa partenza",
+        "bop": "Si",
+        "damage": "Ridotti",
+        "initialFuel": "35 Litri",
+        "car": null,
+        "laps": null,
+        "sessions": [
+          "15:00",
+          "18:00",
+          "21:00",
+          "23:00"
+        ],
+        "warnings": [
+          "Cambio gomme richiesto, ma mescole obbligatorie non specificate nel PDF."
+        ],
+        "effectivePitStops": 2,
+        "tyrePitStops": null,
+        "effectiveTyreChange": "Si"
+      },
+      "source": {
+        "url": "regolamenti_rda/ce3af36bd28c4e8596fa7b928365b5c6.pdf",
+        "title": "Torneo di Natale 2026",
+        "version": "1",
+        "sha256": "0aed3773137aa1319fb3a3ae8df6c9e74e6b0a8bfcb8af6321ee6b0d07892bd1"
+      },
+      "issue": null
+    },
+    {
+      "eventId": "future-17-2026-12-26-80",
+      "isoDate": "2026-12-26",
+      "date": "26.12.2026",
+      "title": "RDA Torneo di Natale",
+      "championship": "RDA Torneo di Natale",
+      "championshipId": 17,
+      "track": "Tokyo Expressway - East Clockwise",
+      "master": 500,
+      "settings": {
+        "requiredTyres": null,
+        "allowedTyres": "Tutto",
+        "tyreType": "Da corsa",
+        "pitStops": "2",
+        "tyreChange": "Si",
+        "fuel": "1X",
+        "wear": "4X",
+        "start": "Dalla griglia con falsa partenza",
+        "bop": "Si",
+        "damage": "Ridotti",
+        "initialFuel": "35 Litri",
+        "car": null,
+        "laps": null,
+        "sessions": [
+          "15:00",
+          "18:00",
+          "21:00",
+          "23:00"
+        ],
+        "warnings": [
+          "Cambio gomme richiesto, ma mescole obbligatorie non specificate nel PDF."
+        ],
+        "effectivePitStops": 2,
+        "tyrePitStops": null,
+        "effectiveTyreChange": "Si"
+      },
+      "source": {
+        "url": "regolamenti_rda/ce3af36bd28c4e8596fa7b928365b5c6.pdf",
+        "title": "Torneo di Natale 2026",
+        "version": "1",
+        "sha256": "0aed3773137aa1319fb3a3ae8df6c9e74e6b0a8bfcb8af6321ee6b0d07892bd1"
+      },
+      "issue": null
+    },
+    {
+      "eventId": "future-17-2026-12-27-81",
+      "isoDate": "2026-12-27",
+      "date": "27.12.2026",
+      "title": "RDA Torneo di Natale",
+      "championship": "RDA Torneo di Natale",
+      "championshipId": 17,
+      "track": "Brands Hatch Indy Circuit",
+      "master": 500,
+      "settings": {
+        "requiredTyres": null,
+        "allowedTyres": "Tutto",
+        "tyreType": "Da corsa",
+        "pitStops": "2",
+        "tyreChange": "Si",
+        "fuel": "1X",
+        "wear": "4X",
+        "start": "Dalla griglia con falsa partenza",
+        "bop": "Si",
+        "damage": "Ridotti",
+        "initialFuel": "35 Litri",
+        "car": null,
+        "laps": null,
+        "sessions": [
+          "15:00",
+          "18:00",
+          "21:00",
+          "23:00"
+        ],
+        "warnings": [
+          "Cambio gomme richiesto, ma mescole obbligatorie non specificate nel PDF."
+        ],
+        "effectivePitStops": 2,
+        "tyrePitStops": null,
+        "effectiveTyreChange": "Si"
+      },
+      "source": {
+        "url": "regolamenti_rda/ce3af36bd28c4e8596fa7b928365b5c6.pdf",
+        "title": "Torneo di Natale 2026",
+        "version": "1",
+        "sha256": "0aed3773137aa1319fb3a3ae8df6c9e74e6b0a8bfcb8af6321ee6b0d07892bd1"
+      },
+      "issue": null
+    },
+    {
+      "eventId": "future-17-2026-12-28-82",
+      "isoDate": "2026-12-28",
+      "date": "28.12.2026",
+      "title": "RDA Torneo di Natale",
+      "championship": "RDA Torneo di Natale",
+      "championshipId": 17,
+      "track": "Willow Springs International Raceway: Horse Thief Mile",
+      "master": 500,
+      "settings": {
+        "requiredTyres": null,
+        "allowedTyres": "Tutto",
+        "tyreType": "Da corsa",
+        "pitStops": "2",
+        "tyreChange": "Si",
+        "fuel": "1X",
+        "wear": "4X",
+        "start": "Dalla griglia con falsa partenza",
+        "bop": "Si",
+        "damage": "Ridotti",
+        "initialFuel": "35 Litri",
+        "car": null,
+        "laps": null,
+        "sessions": [
+          "15:00",
+          "18:00",
+          "21:00",
+          "23:00"
+        ],
+        "warnings": [
+          "Cambio gomme richiesto, ma mescole obbligatorie non specificate nel PDF."
+        ],
+        "effectivePitStops": 2,
+        "tyrePitStops": null,
+        "effectiveTyreChange": "Si"
+      },
+      "source": {
+        "url": "regolamenti_rda/ce3af36bd28c4e8596fa7b928365b5c6.pdf",
+        "title": "Torneo di Natale 2026",
+        "version": "1",
+        "sha256": "0aed3773137aa1319fb3a3ae8df6c9e74e6b0a8bfcb8af6321ee6b0d07892bd1"
+      },
+      "issue": null
+    },
+    {
+      "eventId": "future-17-2026-12-29-83",
+      "isoDate": "2026-12-29",
+      "date": "29.12.2026",
+      "title": "RDA Torneo di Natale",
+      "championship": "RDA Torneo di Natale",
+      "championshipId": 17,
+      "track": "Daytona Road Course",
+      "master": 500,
+      "settings": {
+        "requiredTyres": null,
+        "allowedTyres": "Tutto",
+        "tyreType": "Da corsa",
+        "pitStops": "2",
+        "tyreChange": "Si",
+        "fuel": "1X",
+        "wear": "4X",
+        "start": "Dalla griglia con falsa partenza",
+        "bop": "Si",
+        "damage": "Ridotti",
+        "initialFuel": "35 Litri",
+        "car": null,
+        "laps": null,
+        "sessions": [
+          "15:00",
+          "18:00",
+          "21:00",
+          "23:00"
+        ],
+        "warnings": [
+          "Cambio gomme richiesto, ma mescole obbligatorie non specificate nel PDF."
+        ],
+        "effectivePitStops": 2,
+        "tyrePitStops": null,
+        "effectiveTyreChange": "Si"
+      },
+      "source": {
+        "url": "regolamenti_rda/ce3af36bd28c4e8596fa7b928365b5c6.pdf",
+        "title": "Torneo di Natale 2026",
+        "version": "1",
+        "sha256": "0aed3773137aa1319fb3a3ae8df6c9e74e6b0a8bfcb8af6321ee6b0d07892bd1"
+      },
+      "issue": null
+    },
+    {
+      "eventId": "future-17-2026-12-30-84",
+      "isoDate": "2026-12-30",
+      "date": "30.12.2026",
+      "title": "RDA Torneo di Natale",
+      "championship": "RDA Torneo di Natale",
+      "championshipId": 17,
+      "track": "Eiger Nordwand",
+      "master": 500,
+      "settings": {
+        "requiredTyres": null,
+        "allowedTyres": "Tutto",
+        "tyreType": "Da corsa",
+        "pitStops": "2",
+        "tyreChange": "Si",
+        "fuel": "1X",
+        "wear": "4X",
+        "start": "Dalla griglia con falsa partenza",
+        "bop": "Si",
+        "damage": "Ridotti",
+        "initialFuel": "35 Litri",
+        "car": null,
+        "laps": null,
+        "sessions": [
+          "15:00",
+          "18:00",
+          "21:00",
+          "23:00"
+        ],
+        "warnings": [
+          "Cambio gomme richiesto, ma mescole obbligatorie non specificate nel PDF."
+        ],
+        "effectivePitStops": 2,
+        "tyrePitStops": null,
+        "effectiveTyreChange": "Si"
+      },
+      "source": {
+        "url": "regolamenti_rda/ce3af36bd28c4e8596fa7b928365b5c6.pdf",
+        "title": "Torneo di Natale 2026",
+        "version": "1",
+        "sha256": "0aed3773137aa1319fb3a3ae8df6c9e74e6b0a8bfcb8af6321ee6b0d07892bd1"
+      },
+      "issue": null
+    },
+    {
+      "eventId": "future-17-2027-01-02-85",
+      "isoDate": "2027-01-02",
+      "date": "02.01.2027",
+      "title": "RDA Torneo di Natale",
+      "championship": "RDA Torneo di Natale",
+      "championshipId": 17,
+      "track": "Mount Panorama Motor Racing Circuit",
+      "master": 500,
+      "settings": {
+        "requiredTyres": null,
+        "allowedTyres": "Tutto",
+        "tyreType": "Da corsa",
+        "pitStops": "2",
+        "tyreChange": "Si",
+        "fuel": "1X",
+        "wear": "4X",
+        "start": "Dalla griglia con falsa partenza",
+        "bop": "Si",
+        "damage": "Ridotti",
+        "initialFuel": "35 Litri",
+        "car": null,
+        "laps": null,
+        "sessions": [
+          "15:00",
+          "18:00",
+          "21:00",
+          "23:00"
+        ],
+        "warnings": [
+          "Cambio gomme richiesto, ma mescole obbligatorie non specificate nel PDF."
+        ],
+        "effectivePitStops": 2,
+        "tyrePitStops": null,
+        "effectiveTyreChange": "Si"
+      },
+      "source": {
+        "url": "regolamenti_rda/ce3af36bd28c4e8596fa7b928365b5c6.pdf",
+        "title": "Torneo di Natale 2026",
+        "version": "1",
+        "sha256": "0aed3773137aa1319fb3a3ae8df6c9e74e6b0a8bfcb8af6321ee6b0d07892bd1"
+      },
+      "issue": null
+    },
+    {
+      "eventId": "future-17-2027-01-03-86",
+      "isoDate": "2027-01-03",
+      "date": "03.01.2027",
+      "title": "RDA Torneo di Natale",
+      "championship": "RDA Torneo di Natale",
+      "championshipId": 17,
+      "track": "Tsukuba Circuit",
+      "master": 500,
+      "settings": {
+        "requiredTyres": null,
+        "allowedTyres": "Tutto",
+        "tyreType": "Da corsa",
+        "pitStops": "2",
+        "tyreChange": "Si",
+        "fuel": "1X",
+        "wear": "4X",
+        "start": "Dalla griglia con falsa partenza",
+        "bop": "Si",
+        "damage": "Ridotti",
+        "initialFuel": "35 Litri",
+        "car": null,
+        "laps": null,
+        "sessions": [
+          "15:00",
+          "18:00",
+          "21:00",
+          "23:00"
+        ],
+        "warnings": [
+          "Cambio gomme richiesto, ma mescole obbligatorie non specificate nel PDF."
+        ],
+        "effectivePitStops": 2,
+        "tyrePitStops": null,
+        "effectiveTyreChange": "Si"
+      },
+      "source": {
+        "url": "regolamenti_rda/ce3af36bd28c4e8596fa7b928365b5c6.pdf",
+        "title": "Torneo di Natale 2026",
+        "version": "1",
+        "sha256": "0aed3773137aa1319fb3a3ae8df6c9e74e6b0a8bfcb8af6321ee6b0d07892bd1"
+      },
+      "issue": null
+    },
+    {
+      "eventId": "future-17-2027-01-04-87",
+      "isoDate": "2027-01-04",
+      "date": "04.01.2027",
+      "title": "RDA Torneo di Natale",
+      "championship": "RDA Torneo di Natale",
+      "championshipId": 17,
+      "track": "Northern Isle Speedway",
+      "master": 500,
+      "settings": {
+        "requiredTyres": null,
+        "allowedTyres": "Tutto",
+        "tyreType": "Da corsa",
+        "pitStops": "2",
+        "tyreChange": "Si",
+        "fuel": "1X",
+        "wear": "4X",
+        "start": "Dalla griglia con falsa partenza",
+        "bop": "Si",
+        "damage": "Ridotti",
+        "initialFuel": "35 Litri",
+        "car": null,
+        "laps": null,
+        "sessions": [
+          "15:00",
+          "18:00",
+          "21:00",
+          "23:00"
+        ],
+        "warnings": [
+          "Cambio gomme richiesto, ma mescole obbligatorie non specificate nel PDF."
+        ],
+        "effectivePitStops": 2,
+        "tyrePitStops": null,
+        "effectiveTyreChange": "Si"
+      },
+      "source": {
+        "url": "regolamenti_rda/ce3af36bd28c4e8596fa7b928365b5c6.pdf",
+        "title": "Torneo di Natale 2026",
+        "version": "1",
+        "sha256": "0aed3773137aa1319fb3a3ae8df6c9e74e6b0a8bfcb8af6321ee6b0d07892bd1"
+      },
+      "issue": null
+    },
+    {
+      "eventId": "future-17-2027-01-05-88",
+      "isoDate": "2027-01-05",
+      "date": "05.01.2027",
+      "title": "RDA Torneo di Natale",
+      "championship": "RDA Torneo di Natale",
+      "championshipId": 17,
+      "track": "Monza",
+      "master": 500,
+      "settings": {
+        "requiredTyres": null,
+        "allowedTyres": "Tutto",
+        "tyreType": "Da corsa",
+        "pitStops": "2",
+        "tyreChange": "Si",
+        "fuel": "1X",
+        "wear": "4X",
+        "start": "Dalla griglia con falsa partenza",
+        "bop": "Si",
+        "damage": "Ridotti",
+        "initialFuel": "35 Litri",
+        "car": null,
+        "laps": null,
+        "sessions": [
+          "15:00",
+          "18:00",
+          "21:00",
+          "23:00"
+        ],
+        "warnings": [
+          "Cambio gomme richiesto, ma mescole obbligatorie non specificate nel PDF."
+        ],
+        "effectivePitStops": 2,
+        "tyrePitStops": null,
+        "effectiveTyreChange": "Si"
+      },
+      "source": {
+        "url": "regolamenti_rda/ce3af36bd28c4e8596fa7b928365b5c6.pdf",
+        "title": "Torneo di Natale 2026",
+        "version": "1",
+        "sha256": "0aed3773137aa1319fb3a3ae8df6c9e74e6b0a8bfcb8af6321ee6b0d07892bd1"
+      },
+      "issue": null
+    },
+    {
+      "eventId": "future-17-2027-01-06-89",
+      "isoDate": "2027-01-06",
+      "date": "06.01.2027",
+      "title": "RDA Torneo di Natale",
+      "championship": "RDA Torneo di Natale",
+      "championshipId": 17,
+      "track": "Circuit Gilles-Villeneuve",
+      "master": 500,
+      "settings": {
+        "requiredTyres": null,
+        "allowedTyres": "Tutto",
+        "tyreType": "Da corsa",
+        "pitStops": "2",
+        "tyreChange": "Si",
+        "fuel": "1X",
+        "wear": "4X",
+        "start": "Dalla griglia con falsa partenza",
+        "bop": "Si",
+        "damage": "Ridotti",
+        "initialFuel": "35 Litri",
+        "car": null,
+        "laps": null,
+        "sessions": [
+          "15:00",
+          "18:00",
+          "21:00",
+          "23:00"
+        ],
+        "warnings": [
+          "Cambio gomme richiesto, ma mescole obbligatorie non specificate nel PDF."
+        ],
+        "effectivePitStops": 2,
+        "tyrePitStops": null,
+        "effectiveTyreChange": "Si"
+      },
+      "source": {
+        "url": "regolamenti_rda/ce3af36bd28c4e8596fa7b928365b5c6.pdf",
+        "title": "Torneo di Natale 2026",
+        "version": "1",
+        "sha256": "0aed3773137aa1319fb3a3ae8df6c9e74e6b0a8bfcb8af6321ee6b0d07892bd1"
+      },
+      "issue": null
+    },
+    {
+      "eventId": "future-17-2027-01-07-90",
+      "isoDate": "2027-01-07",
+      "date": "07.01.2027",
+      "title": "RDA Torneo di Natale",
+      "championship": "RDA Torneo di Natale",
+      "championshipId": 17,
+      "track": "Yas Marina Circuit",
+      "master": 500,
+      "settings": {
+        "requiredTyres": null,
+        "allowedTyres": "Tutto",
+        "tyreType": "Da corsa",
+        "pitStops": "2",
+        "tyreChange": "Si",
+        "fuel": "1X",
+        "wear": "4X",
+        "start": "Dalla griglia con falsa partenza",
+        "bop": "Si",
+        "damage": "Ridotti",
+        "initialFuel": "35 Litri",
+        "car": null,
+        "laps": null,
+        "sessions": [
+          "15:00",
+          "18:00",
+          "21:00",
+          "23:00"
+        ],
+        "warnings": [
+          "Cambio gomme richiesto, ma mescole obbligatorie non specificate nel PDF."
+        ],
+        "effectivePitStops": 2,
+        "tyrePitStops": null,
+        "effectiveTyreChange": "Si"
+      },
+      "source": {
+        "url": "regolamenti_rda/ce3af36bd28c4e8596fa7b928365b5c6.pdf",
+        "title": "Torneo di Natale 2026",
+        "version": "1",
+        "sha256": "0aed3773137aa1319fb3a3ae8df6c9e74e6b0a8bfcb8af6321ee6b0d07892bd1"
+      },
+      "issue": null
+    },
+    {
+      "eventId": "future-17-2027-01-08-91",
+      "isoDate": "2027-01-08",
+      "date": "08.01.2027",
+      "title": "RDA Torneo di Natale",
+      "championship": "RDA Torneo di Natale",
+      "championshipId": 17,
+      "track": "Autodromo de Interlagos",
+      "master": 500,
+      "settings": {
+        "requiredTyres": null,
+        "allowedTyres": "Tutto",
+        "tyreType": "Da corsa",
+        "pitStops": "2",
+        "tyreChange": "Si",
+        "fuel": "1X",
+        "wear": "4X",
+        "start": "Dalla griglia con falsa partenza",
+        "bop": "Si",
+        "damage": "Ridotti",
+        "initialFuel": "35 Litri",
+        "car": null,
+        "laps": null,
+        "sessions": [
+          "15:00",
+          "18:00",
+          "21:00",
+          "23:00"
+        ],
+        "warnings": [
+          "Cambio gomme richiesto, ma mescole obbligatorie non specificate nel PDF."
+        ],
+        "effectivePitStops": 2,
+        "tyrePitStops": null,
+        "effectiveTyreChange": "Si"
+      },
+      "source": {
+        "url": "regolamenti_rda/ce3af36bd28c4e8596fa7b928365b5c6.pdf",
+        "title": "Torneo di Natale 2026",
+        "version": "1",
+        "sha256": "0aed3773137aa1319fb3a3ae8df6c9e74e6b0a8bfcb8af6321ee6b0d07892bd1"
+      },
+      "issue": null
     }
   ],
   "rankingEvolution": [
