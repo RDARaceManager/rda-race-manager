@@ -1,4 +1,4 @@
-const CACHE='rda-push-cache-fix-20261206';
+const CACHE='rda-natale-completo-20261207';
 // Added only a versioned app asset; existing push handlers are retained.
 const REGULATION_CACHE='rda-regulation-documents-v1';
 const ASSETS=['./app.js?v=rda-jolly-2027-v1','./','./index.html','./styles.css','./app.js','./manifest.webmanifest','./assets/rda-mark.png?v=rda-logo-v38','./assets/rda-icon-192.png?v=rda-logo-v38','./assets/rda-icon-512.png?v=rda-logo-v38','./assets/rda-icon-maskable-512.png?v=rda-logo-v38','./assets/apple-touch-icon.png?v=rda-logo-v38','./assets/calendario-settembre-2026.jpg','./assets/rda-home-hero-v460.png'];
@@ -206,6 +206,7 @@ ASSETS.push(...[
   "./vendor/pdfjs-5.6.205/wasm/qcms_bg.wasm"
 ]);
 // Only the app shell is required to activate. Optional PDF fonts must not block push.
+ASSETS.push('./app.js?v=rda-natale-completo-20261207','./styles.css?v=rda-natale-completo-20261207');
 const CORE_ASSETS=[...new Set(ASSETS.filter(p=>!p.includes('/vendor/')).concat(['./rda-push.js?v=6','./rda-push-worker.js?v=1']))];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE_ASSETS)).then(()=>self.skipWaiting())));
 let optionalCacheJob=null;
