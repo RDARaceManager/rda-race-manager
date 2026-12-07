@@ -1,41 +1,79 @@
 const D=window.RDA_DATA||{};
-if(D.rdaChristmasTheme===true){
+function rdaInstallChristmasTheme(){
+  const shell=document.getElementById('rdaPrivateShell');
   const lights=document.getElementById('rdaChristmasLights');
   const snow=document.getElementById('rdaChristmasSnow');
   const mascot=document.getElementById('rdaChristmasHome');
-  if(lights&&snow&&mascot){
-    document.getElementById('rdaPrivateShell').classList.add('rda-christmas');
-    for(let i=0;i<16;i++){
+  const main=shell?.querySelector('main');
+  if(!shell||!lights||!snow||!main)return;
+  shell.classList.add('rda-christmas');
+  const colors=['#ff2617','#ffbd31','#24ff72','#22aaff','#c739ff'];
+  function garland(element,count){
+    element.replaceChildren();
+    for(let i=0;i<count;i++){
       const bulb=document.createElement('i');
-      bulb.style.setProperty('--bulb',['#ff555d','#ffdc66','#56ed92','#52baff','#ca6cff'][i%5]);
-      bulb.style.animationDelay=`-${i*0.37}s`;
-      lights.append(bulb);
+      bulb.style.setProperty('--bulb',colors[i%colors.length]);
+      bulb.style.setProperty('--drop',`${5+Math.sin((i+.5)/count*Math.PI)*9}px`);
+      bulb.style.left=`${(i+.5)/count*100}%`;
+      bulb.style.animationDelay=`-${i*.65}s`;
+      element.append(bulb);
     }
-    const home=document.querySelector('[data-view="home"]');
-    const hero=home.querySelector('.home-welcome-photo');
-    hero.setAttribute('aria-label','Buon Natale, piloti! Buone feste da tutta la RDA');
-    const cards=home.querySelectorAll('.home-menu > button');
-    for(let index=0;index<cards.length;index+=3){
-      const garland=document.createElement('span');
-      garland.className='rda-christmas-garland rda-christmas-mini';
-      garland.setAttribute('aria-hidden','true');
-      for(const bulb of Array.from(lights.children).slice(0,5)){
-        garland.append(bulb.cloneNode());
-      }
-      cards[index].append(garland);
-    }
-    for(let i=0;i<22;i++){
-      const flake=document.createElement('i');
-      flake.style.left=`${(i*37)%100}%`;
-      flake.style.animationDuration=`${9+i%8}s`;
-      flake.style.animationDelay=`-${(i*1.73)%16}s`;
-      snow.append(flake);
-    }
-    lights.hidden=false;
-    snow.hidden=false;
-    mascot.hidden=false;
   }
+  garland(lights,10);
+  lights.classList.add('rda-festive-decoration');
+  lights.hidden=false;
+  snow.replaceChildren();
+  for(let i=0;i<30;i++){
+    const flake=document.createElement('i');
+    flake.style.left=`${i*37%100}%`;
+    flake.style.animationDuration=`${10+i%9}s`;
+    flake.style.animationDelay=`-${i*1.73%18}s`;
+    snow.append(flake);
+  }
+  snow.hidden=false;
+  snow.classList.remove('rda-snow-light');
+  if(mascot)mascot.hidden=false;
+  shell.querySelector('.home-welcome-photo')?.setAttribute('aria-label','Buon Natale, piloti! Buone feste da tutta la RDA');
+  function decorate(){
+    const targets=main.querySelectorAll('.panel,.home-menu>button,.driver-card,.team-card,.rda-archive-edition');
+    for(const element of targets){
+      if(element.classList.contains('home-welcome-photo')||element.closest('.rda-festive-decoration'))continue;
+      element.classList.add('rda-snow-panel');
+      if(!Array.from(element.children).some(child=>child.classList.contains('rda-snow-edge'))){
+        const edge=document.createElement('span');
+        edge.className='rda-snow-edge rda-festive-decoration';
+        edge.setAttribute('aria-hidden','true');
+        element.prepend(edge);
+      }
+    }
+    main.querySelectorAll('.home-menu>button').forEach((card,index)=>{
+      if(index%2||card.querySelector('.rda-panel-garland'))return;
+      const mini=document.createElement('span');
+      mini.className='rda-christmas-garland rda-panel-garland rda-festive-decoration';
+      mini.setAttribute('aria-hidden','true');
+      garland(mini,5);card.append(mini);
+    });
+  }
+  function refresh(view){
+    const active=main.querySelector(`.view[data-view="${view}"]`)||main.querySelector('.view.active');
+    if(active&&lights.parentElement!==active)active.prepend(lights);
+    decorate();
+  }
+  let scheduled=false;
+  const observer=new MutationObserver(records=>{
+    if(scheduled||!records.some(record=>Array.from(record.addedNodes).some(node=>node.nodeType===1&&!node.classList.contains('rda-festive-decoration')&&!node.closest('.rda-festive-decoration'))))return;
+    scheduled=true;requestAnimationFrame(()=>{scheduled=false;decorate();});
+  });
+  observer.observe(main,{childList:true,subtree:true});
+  const header=shell.querySelector('.topbar');
+  const updateTop=()=>shell.style.setProperty('--rda-topbar-height',`${header?.getBoundingClientRect().height||64}px`);
+  if(header&&typeof ResizeObserver!=='undefined')new ResizeObserver(updateTop).observe(header);
+  updateTop();
+  window.RDAChristmasTheme={refresh};
+  refresh('home');
 }
+
+if(D.rdaChristmasTheme===true)rdaInstallChristmasTheme();
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)], arr=k=>Array.isArray(D[k])?D[k]:[];
 const months=['GENNAIO','FEBBRAIO','MARZO','APRILE','MAGGIO','GIUGNO','LUGLIO','AGOSTO','SETTEMBRE','OTTOBRE','NOVEMBRE','DICEMBRE'];
 const shortMonths=['GEN','FEB','MAR','APR','MAG','GIU','LUG','AGO','SET','OTT','NOV','DIC'];
@@ -506,7 +544,7 @@ function render(){
   renderChampionships();renderCalendar();renderFlyers();setupRaceArchive();
 }
 
-function go(view){if(D.rdaChristmasTheme===true){$('#rdaChristmasSnow')?.classList.toggle('rda-snow-light',['results','championship','elo','drivercard'].includes(view));}$$('.view').forEach(v=>v.classList.toggle('active',v.dataset.view===view));$$('.nav-btn').forEach(b=>b.classList.toggle('active',b.dataset.viewTarget===view));window.scrollTo({top:0,behavior:'smooth'})}
+function go(view){window.RDAChristmasTheme?.refresh(view);$$('.view').forEach(v=>v.classList.toggle('active',v.dataset.view===view));$$('.nav-btn').forEach(b=>b.classList.toggle('active',b.dataset.viewTarget===view));window.scrollTo({top:0,behavior:'smooth'})}
 $$('.nav-btn').forEach(b=>b.addEventListener('click',()=>go(b.dataset.viewTarget)));$$('[data-go]').forEach(b=>b.addEventListener('click',()=>go(b.dataset.go)));
 $('#prevMonth').addEventListener('click',()=>{calendarCursor.m--;if(calendarCursor.m<1){calendarCursor.m=12;calendarCursor.y--}selectedRace=null;renderCalendar()});
 $('#nextMonth').addEventListener('click',()=>{calendarCursor.m++;if(calendarCursor.m>12){calendarCursor.m=1;calendarCursor.y++}selectedRace=null;renderCalendar()});
