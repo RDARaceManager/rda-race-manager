@@ -149468,6 +149468,18 @@ window.RDA_DATA = {
   },
   "newsArchive": [
     {
+      "id": "2026-12-06-gara-115",
+      "eventId": "115",
+      "editionDate": "2026-12-06",
+      "title": "RDA FINALS 2026",
+      "round": 6,
+      "pages": 7,
+      "pdf": "assets/news-archive/2026-12-06-gara-115-09ce1247c3e3.pdf",
+      "cover": "assets/news-archive/2026-12-06-gara-115-09ce1247c3e3.webp",
+      "digest": "09ce1247c3e3762613a6d5ad7cceff01919e56cee28d37c73f1eb86a67c872e1",
+      "reconstructed": false
+    },
+    {
       "id": "2026-12-05-gara-114",
       "eventId": "114",
       "editionDate": "2026-12-05",
