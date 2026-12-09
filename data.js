@@ -1,7 +1,7 @@
 window.RDA_DATA = {
   "meta": {
     "hasOfficialResults": true,
-    "officialRounds": 2,
+    "officialRounds": 3,
     "publishedDrivers": 57,
     "rankingSeason": 2027,
     "rankingName": "RANKING RDA 2027",
@@ -30,11 +30,11 @@ window.RDA_DATA = {
   "dayResults": [
     {
       "pos": 1,
-      "name": "forte984riso",
-      "car": "F-type Gr.4",
-      "carId": 272,
+      "name": "Spano19",
+      "car": "SF23 Super Formula / Toyota '23",
+      "carId": 470,
       "session": "21:00",
-      "time": "34:04.738",
+      "time": "29:32.883",
       "status": "FINITO",
       "rdaSeconds": 0,
       "rdaLastPlace": false,
@@ -44,11 +44,11 @@ window.RDA_DATA = {
     },
     {
       "pos": 2,
-      "name": "Spano19",
-      "car": "F-type Gr.4",
-      "carId": 272,
-      "session": "21:00",
-      "time": "34:04.781",
+      "name": "AT29Andrea",
+      "car": "SF23 Super Formula / Toyota '23",
+      "carId": 470,
+      "session": "15:00",
+      "time": "29:37.707",
       "status": "FINITO",
       "rdaSeconds": 0,
       "rdaLastPlace": false,
@@ -58,11 +58,11 @@ window.RDA_DATA = {
     },
     {
       "pos": 3,
-      "name": "SpeedSparco",
-      "car": "F-type Gr.4",
-      "carId": 272,
-      "session": "21:00",
-      "time": "34:09.123",
+      "name": "PYX69",
+      "car": "SF23 Super Formula / Honda '23",
+      "carId": 469,
+      "session": "23:00",
+      "time": "29:49.292",
       "status": "FINITO",
       "rdaSeconds": 0,
       "rdaLastPlace": false,
@@ -72,11 +72,11 @@ window.RDA_DATA = {
     },
     {
       "pos": 4,
-      "name": "Luca_x90ct",
-      "car": "Huracan Gr.4",
-      "carId": 273,
-      "session": "21:00",
-      "time": "34:12.101",
+      "name": "a88312alfa",
+      "car": "SF23 Super Formula / Toyota '23",
+      "carId": 470,
+      "session": "23:00",
+      "time": "29:51.900",
       "status": "FINITO",
       "rdaSeconds": 0,
       "rdaLastPlace": false,
@@ -86,11 +86,11 @@ window.RDA_DATA = {
     },
     {
       "pos": 5,
-      "name": "blmta73",
-      "car": "ELANTRA N TC '24",
-      "carId": 567,
-      "session": "23:00",
-      "time": "34:13.246",
+      "name": "danwolk_68",
+      "car": "SF23 Super Formula / Toyota '23",
+      "carId": 470,
+      "session": "18:00",
+      "time": "29:52.068",
       "status": "FINITO",
       "rdaSeconds": 0,
       "rdaLastPlace": false,
@@ -100,11 +100,11 @@ window.RDA_DATA = {
     },
     {
       "pos": 6,
-      "name": "MaxMossa",
-      "car": "ELANTRA N TC '24",
-      "carId": 567,
+      "name": "Hrt_minotauro",
+      "car": "SF23 Super Formula / Toyota '23",
+      "carId": 470,
       "session": "18:00",
-      "time": "34:13.717",
+      "time": "29:55.578",
       "status": "FINITO",
       "rdaSeconds": 0,
       "rdaLastPlace": false,
@@ -114,11 +114,11 @@ window.RDA_DATA = {
     },
     {
       "pos": 7,
-      "name": "andrecalimero73",
-      "car": "ELANTRA N TC '24",
-      "carId": 567,
-      "session": "18:00",
-      "time": "34:13.789",
+      "name": "Lisander_73",
+      "car": "SF23 Super Formula / Honda '23",
+      "carId": 469,
+      "session": "21:00",
+      "time": "30:00.719",
       "status": "FINITO",
       "rdaSeconds": 0,
       "rdaLastPlace": false,
@@ -128,11 +128,11 @@ window.RDA_DATA = {
     },
     {
       "pos": 8,
-      "name": "brown_dsc",
-      "car": "ELANTRA N TC '24",
-      "carId": 567,
-      "session": "18:00",
-      "time": "34:14.231",
+      "name": "MMRT_CERQUI83",
+      "car": "SF23 Super Formula / Toyota '23",
+      "carId": 470,
+      "session": "15:00",
+      "time": "30:03.643",
       "status": "FINITO",
       "rdaSeconds": 0,
       "rdaLastPlace": false,
@@ -143,10 +143,10 @@ window.RDA_DATA = {
     {
       "pos": 9,
       "name": "gallo_opc_2",
-      "car": "ELANTRA N TC '24",
-      "carId": 567,
+      "car": "SF23 Super Formula / Toyota '23",
+      "carId": 470,
       "session": "18:00",
-      "time": "34:22.803",
+      "time": "30:05.687",
       "status": "FINITO",
       "rdaSeconds": 0,
       "rdaLastPlace": false,
@@ -156,11 +156,11 @@ window.RDA_DATA = {
     },
     {
       "pos": 10,
-      "name": "stoccametuttu",
-      "car": "ELANTRA N TC '24",
-      "carId": 567,
-      "session": "18:00",
-      "time": "34:25.115",
+      "name": "Cinciripini79",
+      "car": "SF23 Super Formula / Toyota '23",
+      "carId": 470,
+      "session": "21:00",
+      "time": "30:07.717",
       "status": "FINITO",
       "rdaSeconds": 0,
       "rdaLastPlace": false,
@@ -170,11 +170,11 @@ window.RDA_DATA = {
     },
     {
       "pos": 11,
-      "name": "danilomarika89",
-      "car": "TT Cup '16",
-      "carId": 291,
-      "session": "23:00",
-      "time": "34:28.088",
+      "name": "Onmanuel-Btw_09",
+      "car": "SF23 Super Formula / Honda '23",
+      "carId": 469,
+      "session": "15:00",
+      "time": "30:09.136",
       "status": "FINITO",
       "rdaSeconds": 0,
       "rdaLastPlace": false,
@@ -184,11 +184,11 @@ window.RDA_DATA = {
     },
     {
       "pos": 12,
-      "name": "MikaelDubbio",
-      "car": "F-type Gr.4",
-      "carId": 272,
-      "session": "21:00",
-      "time": "34:29.085",
+      "name": "NICOLACI1966",
+      "car": "SF23 Super Formula / Honda '23",
+      "carId": 469,
+      "session": "15:00",
+      "time": "30:10.712",
       "status": "FINITO",
       "rdaSeconds": 0,
       "rdaLastPlace": false,
@@ -198,11 +198,11 @@ window.RDA_DATA = {
     },
     {
       "pos": 13,
-      "name": "AT29Andrea",
-      "car": "ELANTRA N TC '24",
-      "carId": 567,
-      "session": "21:00",
-      "time": "34:29.710",
+      "name": "JONNYK7",
+      "car": "SF23 Super Formula / Toyota '23",
+      "carId": 470,
+      "session": "18:00",
+      "time": "30:18.149",
       "status": "FINITO",
       "rdaSeconds": 0,
       "rdaLastPlace": false,
@@ -212,11 +212,11 @@ window.RDA_DATA = {
     },
     {
       "pos": 14,
-      "name": "PYX69",
-      "car": "F-type Gr.4",
-      "carId": 272,
+      "name": "Twitc_Simomazz86",
+      "car": "SF23 Super Formula / Toyota '23",
+      "carId": 470,
       "session": "23:00",
-      "time": "34:33.490",
+      "time": "30:19.199",
       "status": "FINITO",
       "rdaSeconds": 0,
       "rdaLastPlace": false,
@@ -226,11 +226,11 @@ window.RDA_DATA = {
     },
     {
       "pos": 15,
-      "name": "CMS-CESA_81",
-      "car": "ELANTRA N TC '24",
-      "carId": 567,
-      "session": "21:00",
-      "time": "34:36.174",
+      "name": "mezzo_tabacco",
+      "car": "SF23 Super Formula / Toyota '23",
+      "carId": 470,
+      "session": "23:00",
+      "time": "30:21.763",
       "status": "FINITO",
       "rdaSeconds": 0,
       "rdaLastPlace": false,
@@ -240,11 +240,11 @@ window.RDA_DATA = {
     },
     {
       "pos": 16,
-      "name": "Playaz-136",
-      "car": "ELANTRA N TC '24",
-      "carId": 567,
-      "session": "21:00",
-      "time": "34:38.161",
+      "name": "stoccametuttu",
+      "car": "SF23 Super Formula / Honda '23",
+      "carId": 469,
+      "session": "18:00",
+      "time": "30:25.277",
       "status": "FINITO",
       "rdaSeconds": 0,
       "rdaLastPlace": false,
@@ -254,11 +254,11 @@ window.RDA_DATA = {
     },
     {
       "pos": 17,
-      "name": "luigigar89",
-      "car": "ELANTRA N TC '24",
-      "carId": 567,
+      "name": "illibrosnavi",
+      "car": "SF23 Super Formula / Honda '23",
+      "carId": 469,
       "session": "18:00",
-      "time": "34:39.218",
+      "time": "30:32.171",
       "status": "FINITO",
       "rdaSeconds": 0,
       "rdaLastPlace": false,
@@ -268,11 +268,11 @@ window.RDA_DATA = {
     },
     {
       "pos": 18,
-      "name": "xxsiculo96xx",
-      "car": "F-type Gr.4",
-      "carId": 272,
-      "session": "21:00",
-      "time": "34:39.780",
+      "name": "mbosi86",
+      "car": "SF23 Super Formula / Honda '23",
+      "carId": 469,
+      "session": "15:00",
+      "time": "30:36.303",
       "status": "FINITO",
       "rdaSeconds": 0,
       "rdaLastPlace": false,
@@ -282,11 +282,11 @@ window.RDA_DATA = {
     },
     {
       "pos": 19,
-      "name": "Aktarus1970",
-      "car": "MAZDA3 Gr.4",
-      "carId": 485,
-      "session": "18:00",
-      "time": "34:45.805",
+      "name": "Orsetto63",
+      "car": "SF23 Super Formula / Honda '23",
+      "carId": 469,
+      "session": "23:00",
+      "time": "30:43.229",
       "status": "FINITO",
       "rdaSeconds": 0,
       "rdaLastPlace": false,
@@ -296,11 +296,11 @@ window.RDA_DATA = {
     },
     {
       "pos": 20,
-      "name": "luglio88",
-      "car": "ELANTRA N TC '24",
-      "carId": 567,
-      "session": "18:00",
-      "time": "34:45.886",
+      "name": "Luciosly",
+      "car": "SF23 Super Formula / Toyota '23",
+      "carId": 470,
+      "session": "15:00",
+      "time": "30:46.199",
       "status": "FINITO",
       "rdaSeconds": 0,
       "rdaLastPlace": false,
@@ -310,12 +310,12 @@ window.RDA_DATA = {
     },
     {
       "pos": 21,
-      "name": "Onmanuel-Btw_09",
-      "car": "TT Cup '16",
-      "carId": 291,
-      "session": "18:00",
-      "time": "34:47.002",
-      "status": "FINITO",
+      "name": "RealKenzo94",
+      "car": "SF23 Super Formula / Toyota '23",
+      "carId": 470,
+      "session": "15:00",
+      "time": "—",
+      "status": "1giro",
       "rdaSeconds": 0,
       "rdaLastPlace": false,
       "rdaZeroRanking": false,
@@ -324,12 +324,12 @@ window.RDA_DATA = {
     },
     {
       "pos": 22,
-      "name": "Ivlaisdead",
-      "car": "F-type Gr.4",
-      "carId": 272,
-      "session": "23:00",
-      "time": "34:50.208",
-      "status": "FINITO",
+      "name": "Bloond94",
+      "car": "SF23 Super Formula / Honda '23",
+      "carId": 469,
+      "session": "15:00",
+      "time": "—",
+      "status": "1giro",
       "rdaSeconds": 0,
       "rdaLastPlace": false,
       "rdaZeroRanking": false,
@@ -338,12 +338,12 @@ window.RDA_DATA = {
     },
     {
       "pos": 23,
-      "name": "dado1381",
-      "car": "NSX Gr.4",
-      "carId": 271,
-      "session": "23:00",
-      "time": "34:50.361",
-      "status": "FINITO",
+      "name": "ICIOmnt",
+      "car": "SF23 Super Formula / Toyota '23",
+      "carId": 470,
+      "session": "18:00",
+      "time": "—",
+      "status": "1giro",
       "rdaSeconds": 0,
       "rdaLastPlace": false,
       "rdaZeroRanking": false,
@@ -352,12 +352,12 @@ window.RDA_DATA = {
     },
     {
       "pos": 24,
-      "name": "Vimdav",
-      "car": "WRX Gr.4",
-      "carId": 280,
+      "name": "Takaia75",
+      "car": "SF23 Super Formula / Honda '23",
+      "carId": 469,
       "session": "21:00",
-      "time": "34:51.712",
-      "status": "FINITO",
+      "time": "—",
+      "status": "1giro",
       "rdaSeconds": 0,
       "rdaLastPlace": false,
       "rdaZeroRanking": false,
@@ -366,12 +366,12 @@ window.RDA_DATA = {
     },
     {
       "pos": 25,
-      "name": "a88312alfa",
-      "car": "Huracan Gr.4",
-      "carId": 273,
-      "session": "18:00",
-      "time": "34:55.101",
-      "status": "FINITO",
+      "name": "Donato-il-biondo",
+      "car": "SF23 Super Formula / Toyota '23",
+      "carId": 470,
+      "session": "21:00",
+      "time": "—",
+      "status": "1 giro",
       "rdaSeconds": 0,
       "rdaLastPlace": false,
       "rdaZeroRanking": false,
@@ -380,12 +380,12 @@ window.RDA_DATA = {
     },
     {
       "pos": 26,
-      "name": "ICIOmnt",
-      "car": "ELANTRA N TC '24",
-      "carId": 567,
-      "session": "18:00",
-      "time": "34:58.734",
-      "status": "FINITO",
+      "name": "Pasky_Alfa",
+      "car": "SF23 Super Formula / Honda '23",
+      "carId": 469,
+      "session": "23:00",
+      "time": "—",
+      "status": "1giro",
       "rdaSeconds": 0,
       "rdaLastPlace": false,
       "rdaZeroRanking": false,
@@ -394,12 +394,12 @@ window.RDA_DATA = {
     },
     {
       "pos": 27,
-      "name": "Luciosly",
-      "car": "TT Cup '16",
-      "carId": 291,
-      "session": "18:00",
-      "time": "35:06.002",
-      "status": "FINITO",
+      "name": "Ivlaisdead",
+      "car": "SF23 Super Formula / Toyota '23",
+      "carId": 470,
+      "session": "23:00",
+      "time": "—",
+      "status": "1giro",
       "rdaSeconds": 0,
       "rdaLastPlace": false,
       "rdaZeroRanking": false,
@@ -408,12 +408,12 @@ window.RDA_DATA = {
     },
     {
       "pos": 28,
-      "name": "Donato-il-biondo",
-      "car": "ELANTRA N TC '24",
-      "carId": 567,
-      "session": "21:00",
-      "time": "35:14.945",
-      "status": "FINITO",
+      "name": "MaxMossa",
+      "car": "SF23 Super Formula / Toyota '23",
+      "carId": 470,
+      "session": "15:00",
+      "time": "—",
+      "status": "DNF",
       "rdaSeconds": 0,
       "rdaLastPlace": false,
       "rdaZeroRanking": false,
@@ -422,12 +422,12 @@ window.RDA_DATA = {
     },
     {
       "pos": 29,
-      "name": "AL1EN__999",
-      "car": "Huracan Gr.4",
-      "carId": 273,
-      "session": "21:00",
-      "time": "35:20.047",
-      "status": "FINITO",
+      "name": "Alus1978",
+      "car": "SF23 Super Formula / Toyota '23",
+      "carId": 470,
+      "session": "15:00",
+      "time": "—",
+      "status": "DNF",
       "rdaSeconds": 0,
       "rdaLastPlace": false,
       "rdaZeroRanking": false,
@@ -436,23 +436,9 @@ window.RDA_DATA = {
     },
     {
       "pos": 30,
-      "name": "Pasky_Alfa",
-      "car": "Silvia spec-R Aero (S15) Touring Car",
-      "carId": 413,
-      "session": "23:00",
-      "time": "35:34.149",
-      "status": "FINITO",
-      "rdaSeconds": 0,
-      "rdaLastPlace": false,
-      "rdaZeroRanking": false,
-      "rdaLabel": "",
-      "originalTime": ""
-    },
-    {
-      "pos": 31,
-      "name": "jnior_billokillo",
-      "car": "ELANTRA N TC '24",
-      "carId": 567,
+      "name": "brown_dsc",
+      "car": "SF23 Super Formula / Honda '23",
+      "carId": 469,
       "session": "21:00",
       "time": "—",
       "status": "DNF",
@@ -463,11 +449,39 @@ window.RDA_DATA = {
       "originalTime": ""
     },
     {
+      "pos": 31,
+      "name": "Playaz-136",
+      "car": "SF23 Super Formula / Toyota '23",
+      "carId": 470,
+      "session": "15:00",
+      "time": "—",
+      "status": "DSQ",
+      "rdaSeconds": 0,
+      "rdaLastPlace": false,
+      "rdaZeroRanking": false,
+      "rdaLabel": "",
+      "originalTime": ""
+    },
+    {
       "pos": 32,
-      "name": "tessuto_ancorato",
-      "car": "F-type Gr.4",
-      "carId": 272,
-      "session": "23:00",
+      "name": "ony89traccia",
+      "car": "SF23 Super Formula / Toyota '23",
+      "carId": 470,
+      "session": "15:00",
+      "time": "—",
+      "status": "DSQ",
+      "rdaSeconds": 0,
+      "rdaLastPlace": false,
+      "rdaZeroRanking": false,
+      "rdaLabel": "",
+      "originalTime": ""
+    },
+    {
+      "pos": 33,
+      "name": "Aktarus1970",
+      "car": "SF23 Super Formula / Toyota '23",
+      "carId": 470,
+      "session": "15:00",
       "time": "—",
       "status": "DSQ",
       "rdaSeconds": 0,
@@ -481,175 +495,250 @@ window.RDA_DATA = {
     {
       "pos": 1,
       "name": "Spano19",
-      "pts": 95
+      "pts": 145
     },
     {
       "pos": 2,
+      "name": "stoccametuttu",
+      "pts": 87
+    },
+    {
+      "pos": 3,
       "name": "MaxMossa",
       "pts": 74
     },
     {
-      "pos": 3,
-      "name": "stoccametuttu",
-      "pts": 72
+      "pos": 4,
+      "name": "Onmanuel-Btw_09",
+      "pts": 67
     },
     {
-      "pos": 4,
+      "pos": 5,
+      "name": "AT29Andrea",
+      "pts": 65
+    },
+    {
+      "pos": 6,
+      "name": "PYX69",
+      "pts": 61
+    },
+    {
+      "pos": 7,
+      "name": "gallo_opc_2",
+      "pts": 60
+    },
+    {
+      "pos": 8,
+      "name": "NICOLACI1966",
+      "pts": 58
+    },
+    {
+      "pos": 9,
       "name": "Playaz-136",
       "pts": 58
     },
     {
-      "pos": 5,
+      "pos": 10,
       "name": "danilomarika89",
       "pts": 55
     },
     {
-      "pos": 6,
+      "pos": 11,
       "name": "forte984riso",
       "pts": 50
     },
     {
-      "pos": 7,
+      "pos": 12,
       "name": "Vimdav",
       "pts": 47
     },
     {
-      "pos": 8,
+      "pos": 13,
+      "name": "a88312alfa",
+      "pts": 46
+    },
+    {
+      "pos": 14,
       "name": "SpeedSparco",
       "pts": 43
     },
     {
-      "pos": 9,
-      "name": "Onmanuel-Btw_09",
-      "pts": 42
-    },
-    {
-      "pos": 10,
+      "pos": 15,
       "name": "Luca_x90ct",
       "pts": 40
     },
     {
-      "pos": 11,
+      "pos": 16,
       "name": "blmta73",
       "pts": 38
     },
     {
-      "pos": 12,
-      "name": "NICOLACI1966",
+      "pos": 17,
+      "name": "danwolk_68",
+      "pts": 38
+    },
+    {
+      "pos": 18,
+      "name": "Hrt_minotauro",
       "pts": 36
     },
     {
-      "pos": 13,
+      "pos": 19,
       "name": "andrecalimero73",
       "pts": 34
     },
     {
-      "pos": 14,
+      "pos": 20,
+      "name": "Lisander_73",
+      "pts": 34
+    },
+    {
+      "pos": 21,
       "name": "tony123230",
       "pts": 34
     },
     {
-      "pos": 15,
+      "pos": 22,
       "name": "brown_dsc",
       "pts": 32
     },
     {
-      "pos": 16,
-      "name": "gallo_opc_2",
-      "pts": 30
+      "pos": 23,
+      "name": "MMRT_CERQUI83",
+      "pts": 32
     },
     {
-      "pos": 17,
+      "pos": 24,
+      "name": "Cinciripini79",
+      "pts": 27
+    },
+    {
+      "pos": 25,
       "name": "MikaelDubbio",
       "pts": 22
     },
     {
-      "pos": 18,
-      "name": "AT29Andrea",
+      "pos": 26,
+      "name": "JONNYK7",
       "pts": 20
     },
     {
-      "pos": 19,
-      "name": "PYX69",
+      "pos": 27,
+      "name": "Twitc_Simomazz86",
       "pts": 18
     },
     {
-      "pos": 20,
+      "pos": 28,
       "name": "CMS-CESA_81",
       "pts": 16
     },
     {
-      "pos": 21,
+      "pos": 29,
+      "name": "Ivlaisdead",
+      "pts": 16
+    },
+    {
+      "pos": 30,
+      "name": "mezzo_tabacco",
+      "pts": 16
+    },
+    {
+      "pos": 31,
+      "name": "Luciosly",
+      "pts": 15
+    },
+    {
+      "pos": 32,
+      "name": "illibrosnavi",
+      "pts": 14
+    },
+    {
+      "pos": 33,
       "name": "luigigar89",
       "pts": 14
     },
     {
-      "pos": 22,
+      "pos": 34,
+      "name": "mbosi86",
+      "pts": 13
+    },
+    {
+      "pos": 35,
       "name": "xxsiculo96xx",
       "pts": 13
     },
     {
-      "pos": 23,
+      "pos": 36,
       "name": "Aktarus1970",
       "pts": 12
     },
     {
-      "pos": 24,
+      "pos": 37,
+      "name": "ICIOmnt",
+      "pts": 12
+    },
+    {
+      "pos": 38,
+      "name": "Orsetto63",
+      "pts": 12
+    },
+    {
+      "pos": 39,
       "name": "luglio88",
       "pts": 11
     },
     {
-      "pos": 25,
-      "name": "Ivlaisdead",
-      "pts": 9
+      "pos": 40,
+      "name": "Donato-il-biondo",
+      "pts": 10
     },
     {
-      "pos": 26,
+      "pos": 41,
       "name": "dado1381",
       "pts": 8
     },
     {
-      "pos": 27,
-      "name": "a88312alfa",
-      "pts": 6
+      "pos": 42,
+      "name": "Pasky_Alfa",
+      "pts": 8
     },
     {
-      "pos": 28,
-      "name": "ICIOmnt",
-      "pts": 5
+      "pos": 43,
+      "name": "Bloond94",
+      "pts": 7
     },
     {
-      "pos": 29,
-      "name": "Luciosly",
-      "pts": 4
+      "pos": 44,
+      "name": "RealKenzo94",
+      "pts": 7
     },
     {
-      "pos": 30,
-      "name": "Donato-il-biondo",
-      "pts": 3
+      "pos": 45,
+      "name": "Takaia75",
+      "pts": 7
     },
     {
-      "pos": 31,
+      "pos": 46,
       "name": "AL1EN__999",
       "pts": 2
     },
     {
-      "pos": 32,
-      "name": "Pasky_Alfa",
-      "pts": 1
+      "pos": 47,
+      "name": "Alus1978",
+      "pts": 0
     },
     {
-      "pos": 33,
+      "pos": 48,
       "name": "jnior_billokillo",
       "pts": 0
     },
     {
-      "pos": 34,
+      "pos": 49,
       "name": "ony89traccia",
       "pts": 0
     },
     {
-      "pos": 35,
+      "pos": 50,
       "name": "tessuto_ancorato",
       "pts": 0
     }
@@ -1286,9 +1375,9 @@ window.RDA_DATA = {
   "drivers": [
     {
       "name": "Spano19",
-      "races": 105,
-      "wins": 34,
-      "podiums": 86,
+      "races": 106,
+      "wins": 35,
+      "podiums": 87,
       "elo": 981.38,
       "ranking": 981.38,
       "driver_id": 1,
@@ -1430,7 +1519,7 @@ window.RDA_DATA = {
     },
     {
       "name": "brown_dsc",
-      "races": 61,
+      "races": 62,
       "wins": 3,
       "podiums": 14,
       "elo": 785.0,
@@ -1494,9 +1583,9 @@ window.RDA_DATA = {
     },
     {
       "name": "AT29Andrea",
-      "races": 24,
+      "races": 25,
       "wins": 2,
-      "podiums": 4,
+      "podiums": 5,
       "elo": 622.0,
       "ranking": 622.0,
       "driver_id": 9,
@@ -1553,7 +1642,7 @@ window.RDA_DATA = {
     },
     {
       "name": "gallo_opc_2",
-      "races": 101,
+      "races": 102,
       "wins": 1,
       "podiums": 7,
       "elo": 602.28,
@@ -1600,7 +1689,7 @@ window.RDA_DATA = {
     },
     {
       "name": "MaxMossa",
-      "races": 86,
+      "races": 87,
       "wins": 3,
       "podiums": 17,
       "elo": 601.34,
@@ -1663,7 +1752,7 @@ window.RDA_DATA = {
     },
     {
       "name": "MMRT_CERQUI83",
-      "races": 32,
+      "races": 33,
       "wins": 0,
       "podiums": 1,
       "elo": 527.29,
@@ -1686,9 +1775,9 @@ window.RDA_DATA = {
     },
     {
       "name": "PYX69",
-      "races": 91,
+      "races": 92,
       "wins": 0,
-      "podiums": 7,
+      "podiums": 8,
       "elo": 487.02,
       "ranking": 487.02,
       "driver_id": 17,
@@ -1715,7 +1804,7 @@ window.RDA_DATA = {
     },
     {
       "name": "NICOLACI1966",
-      "races": 99,
+      "races": 100,
       "wins": 1,
       "podiums": 8,
       "elo": 459.38,
@@ -1780,7 +1869,7 @@ window.RDA_DATA = {
     },
     {
       "name": "Twitc_Simomazz86",
-      "races": 73,
+      "races": 74,
       "wins": 8,
       "podiums": 14,
       "elo": 399.0,
@@ -1809,7 +1898,7 @@ window.RDA_DATA = {
     },
     {
       "name": "a88312alfa",
-      "races": 84,
+      "races": 85,
       "wins": 2,
       "podiums": 5,
       "elo": 395.21,
@@ -1853,7 +1942,7 @@ window.RDA_DATA = {
     },
     {
       "name": "Onmanuel-Btw_09",
-      "races": 94,
+      "races": 95,
       "wins": 0,
       "podiums": 2,
       "elo": 370.94,
@@ -1897,7 +1986,7 @@ window.RDA_DATA = {
     },
     {
       "name": "stoccametuttu",
-      "races": 52,
+      "races": 53,
       "wins": 0,
       "podiums": 2,
       "elo": 267.5,
@@ -2075,7 +2164,7 @@ window.RDA_DATA = {
     },
     {
       "name": "mezzo_tabacco",
-      "races": 16,
+      "races": 17,
       "wins": 0,
       "podiums": 1,
       "elo": 231.88,
@@ -2202,7 +2291,7 @@ window.RDA_DATA = {
     },
     {
       "name": "illibrosnavi",
-      "races": 64,
+      "races": 65,
       "wins": 0,
       "podiums": 1,
       "elo": 197.74,
@@ -2315,7 +2404,7 @@ window.RDA_DATA = {
     },
     {
       "name": "Ivlaisdead",
-      "races": 53,
+      "races": 54,
       "wins": 0,
       "podiums": 0,
       "elo": 167.92,
@@ -2360,7 +2449,7 @@ window.RDA_DATA = {
     },
     {
       "name": "Playaz-136",
-      "races": 22,
+      "races": 23,
       "wins": 0,
       "podiums": 1,
       "elo": 158.58,
@@ -2404,7 +2493,7 @@ window.RDA_DATA = {
     },
     {
       "name": "JONNYK7",
-      "races": 46,
+      "races": 47,
       "wins": 1,
       "podiums": 6,
       "elo": 153.0,
@@ -2426,7 +2515,7 @@ window.RDA_DATA = {
     },
     {
       "name": "ony89traccia",
-      "races": 57,
+      "races": 58,
       "wins": 0,
       "podiums": 0,
       "elo": 152.71,
@@ -2470,7 +2559,7 @@ window.RDA_DATA = {
     },
     {
       "name": "Pasky_Alfa",
-      "races": 84,
+      "races": 85,
       "wins": 0,
       "podiums": 0,
       "elo": 136.77,
@@ -2580,7 +2669,7 @@ window.RDA_DATA = {
     },
     {
       "name": "Cinciripini79",
-      "races": 30,
+      "races": 31,
       "wins": 2,
       "podiums": 8,
       "elo": 73.33,
@@ -2602,7 +2691,7 @@ window.RDA_DATA = {
     },
     {
       "name": "ICIOmnt",
-      "races": 51,
+      "races": 52,
       "wins": 0,
       "podiums": 0,
       "elo": 71.0,
@@ -2690,7 +2779,7 @@ window.RDA_DATA = {
     },
     {
       "name": "Aktarus1970",
-      "races": 28,
+      "races": 29,
       "wins": 0,
       "podiums": 0,
       "elo": 33.83,
@@ -2713,7 +2802,7 @@ window.RDA_DATA = {
     },
     {
       "name": "Donato-il-biondo",
-      "races": 7,
+      "races": 8,
       "wins": 0,
       "podiums": 0,
       "elo": 33.33,
@@ -2735,7 +2824,7 @@ window.RDA_DATA = {
     },
     {
       "name": "Orsetto63",
-      "races": 32,
+      "races": 33,
       "wins": 0,
       "podiums": 0,
       "elo": 28.0,
@@ -2801,7 +2890,7 @@ window.RDA_DATA = {
     },
     {
       "name": "Luciosly",
-      "races": 18,
+      "races": 19,
       "wins": 0,
       "podiums": 0,
       "elo": 15.5,
@@ -2962,14 +3051,14 @@ window.RDA_DATA = {
       "rdaJollyUsedAt": null
     },
     {
-      "name": "Alus978",
-      "races": 0,
+      "name": "Alus1978",
+      "races": 1,
       "wins": 0,
       "podiums": 0,
       "elo": 0,
       "ranking": 0,
       "driver_id": 233,
-      "psn": "Alus978",
+      "psn": "Alus1978",
       "nicknameSecondary": "Alu",
       "nicknameRacing": "",
       "titles": [],
@@ -3309,6 +3398,26 @@ window.RDA_DATA = {
       "elo": 0,
       "ranking": 0,
       "driver_id": 122,
+      "psn": "",
+      "nicknameSecondary": "",
+      "nicknameRacing": "",
+      "titles": [],
+      "championshipPodiums": [],
+      "rdaLicencePoints": 10,
+      "rdaPenaltyCount": 0,
+      "rdaJollyYear": 2027,
+      "rdaJollyActive": false,
+      "rdaJollyAvailable": false,
+      "rdaJollyUsedAt": null
+    },
+    {
+      "name": "Bloond94",
+      "races": 1,
+      "wins": 0,
+      "podiums": 0,
+      "elo": 0,
+      "ranking": 0,
+      "driver_id": 242,
       "psn": "",
       "nicknameSecondary": "",
       "nicknameRacing": "",
@@ -3743,7 +3852,7 @@ window.RDA_DATA = {
     },
     {
       "name": "danwolk_68",
-      "races": 12,
+      "races": 13,
       "wins": 0,
       "podiums": 0,
       "elo": 0,
@@ -4330,6 +4439,26 @@ window.RDA_DATA = {
       "rdaJollyUsedAt": null
     },
     {
+      "name": "Hrt_minotauro",
+      "races": 1,
+      "wins": 0,
+      "podiums": 0,
+      "elo": 0,
+      "ranking": 0,
+      "driver_id": 243,
+      "psn": "",
+      "nicknameSecondary": "",
+      "nicknameRacing": "",
+      "titles": [],
+      "championshipPodiums": [],
+      "rdaLicencePoints": 10,
+      "rdaPenaltyCount": 0,
+      "rdaJollyYear": 2027,
+      "rdaJollyActive": false,
+      "rdaJollyAvailable": false,
+      "rdaJollyUsedAt": null
+    },
+    {
       "name": "icehands1968_",
       "races": 6,
       "wins": 0,
@@ -4339,6 +4468,26 @@ window.RDA_DATA = {
       "driver_id": 36,
       "psn": "",
       "nicknameSecondary": "icehands1968_",
+      "nicknameRacing": "",
+      "titles": [],
+      "championshipPodiums": [],
+      "rdaLicencePoints": 10,
+      "rdaPenaltyCount": 0,
+      "rdaJollyYear": 2027,
+      "rdaJollyActive": false,
+      "rdaJollyAvailable": false,
+      "rdaJollyUsedAt": null
+    },
+    {
+      "name": "IGiangy_",
+      "races": 0,
+      "wins": 0,
+      "podiums": 0,
+      "elo": 0,
+      "ranking": 0,
+      "driver_id": 239,
+      "psn": "IGiangy_",
+      "nicknameSecondary": "IGiangy_",
       "nicknameRacing": "",
       "titles": [],
       "championshipPodiums": [],
@@ -4592,7 +4741,7 @@ window.RDA_DATA = {
     },
     {
       "name": "Lisander_73",
-      "races": 0,
+      "races": 1,
       "wins": 0,
       "podiums": 0,
       "elo": 0,
@@ -4859,6 +5008,26 @@ window.RDA_DATA = {
       "elo": 0,
       "ranking": 0,
       "driver_id": 185,
+      "psn": "",
+      "nicknameSecondary": "",
+      "nicknameRacing": "",
+      "titles": [],
+      "championshipPodiums": [],
+      "rdaLicencePoints": 10,
+      "rdaPenaltyCount": 0,
+      "rdaJollyYear": 2027,
+      "rdaJollyActive": false,
+      "rdaJollyAvailable": false,
+      "rdaJollyUsedAt": null
+    },
+    {
+      "name": "mbosi86",
+      "races": 1,
+      "wins": 0,
+      "podiums": 0,
+      "elo": 0,
+      "ranking": 0,
+      "driver_id": 240,
       "psn": "",
       "nicknameSecondary": "",
       "nicknameRacing": "",
@@ -5353,6 +5522,26 @@ window.RDA_DATA = {
       "rdaJollyUsedAt": null
     },
     {
+      "name": "RealKenzo94",
+      "races": 1,
+      "wins": 0,
+      "podiums": 0,
+      "elo": 0,
+      "ranking": 0,
+      "driver_id": 241,
+      "psn": "",
+      "nicknameSecondary": "",
+      "nicknameRacing": "",
+      "titles": [],
+      "championshipPodiums": [],
+      "rdaLicencePoints": 10,
+      "rdaPenaltyCount": 0,
+      "rdaJollyYear": 2027,
+      "rdaJollyActive": false,
+      "rdaJollyAvailable": false,
+      "rdaJollyUsedAt": null
+    },
+    {
       "name": "realquadraro",
       "races": 1,
       "wins": 0,
@@ -5793,6 +5982,26 @@ window.RDA_DATA = {
       "rdaJollyUsedAt": null
     },
     {
+      "name": "Takaia75",
+      "races": 1,
+      "wins": 0,
+      "podiums": 0,
+      "elo": 0,
+      "ranking": 0,
+      "driver_id": 244,
+      "psn": "",
+      "nicknameSecondary": "",
+      "nicknameRacing": "",
+      "titles": [],
+      "championshipPodiums": [],
+      "rdaLicencePoints": 10,
+      "rdaPenaltyCount": 0,
+      "rdaJollyYear": 2027,
+      "rdaJollyActive": false,
+      "rdaJollyAvailable": false,
+      "rdaJollyUsedAt": null
+    },
+    {
       "name": "teamanuel",
       "races": 3,
       "wins": 0,
@@ -5942,6 +6151,26 @@ window.RDA_DATA = {
       "driver_id": 199,
       "psn": "TheHeavenKaiser",
       "nicknameSecondary": "Pliskin95",
+      "nicknameRacing": "",
+      "titles": [],
+      "championshipPodiums": [],
+      "rdaLicencePoints": 10,
+      "rdaPenaltyCount": 0,
+      "rdaJollyYear": 2027,
+      "rdaJollyActive": false,
+      "rdaJollyAvailable": false,
+      "rdaJollyUsedAt": null
+    },
+    {
+      "name": "Tikitaka8422",
+      "races": 0,
+      "wins": 0,
+      "podiums": 0,
+      "elo": 0,
+      "ranking": 0,
+      "driver_id": 238,
+      "psn": "Tikitaka8422",
+      "nicknameSecondary": "Blackmamba",
       "nicknameRacing": "",
       "titles": [],
       "championshipPodiums": [],
@@ -7027,35 +7256,35 @@ window.RDA_DATA = {
   "podiumDay": [
     {
       "pos": 1,
-      "name": "forte984riso",
-      "car": "F-type Gr.4",
-      "carId": 272,
+      "name": "Spano19",
+      "car": "SF23 Super Formula / Toyota '23",
+      "carId": 470,
       "session": "21:00",
-      "time": "34:04.738"
+      "time": "29:32.883"
     },
     {
       "pos": 2,
-      "name": "Spano19",
-      "car": "F-type Gr.4",
-      "carId": 272,
-      "session": "21:00",
-      "time": "34:04.781"
+      "name": "AT29Andrea",
+      "car": "SF23 Super Formula / Toyota '23",
+      "carId": 470,
+      "session": "15:00",
+      "time": "29:37.707"
     },
     {
       "pos": 3,
-      "name": "SpeedSparco",
-      "car": "F-type Gr.4",
-      "carId": 272,
-      "session": "21:00",
-      "time": "34:09.123"
+      "name": "PYX69",
+      "car": "SF23 Super Formula / Honda '23",
+      "carId": 469,
+      "session": "23:00",
+      "time": "29:49.292"
     }
   ],
   "podiumChampionship": [],
   "podiumMeta": {
     "dayTitle": "RDA DECEMBER 2026",
-    "dayDate": "2026-12-07",
-    "dayTrack": "—",
-    "dayRace": "Gara 4",
+    "dayDate": "2026-12-08",
+    "dayTrack": "Red Bull Ring",
+    "dayRace": "Gara 5",
     "champName": "RDA DECEMBER 2026",
     "champClosed": false,
     "champMaster": 0
@@ -8614,6 +8843,20 @@ window.RDA_DATA = {
       "round": 4,
       "track": "Circuito non indicato",
       "status": "UFFICIALE"
+    },
+    {
+      "eventId": 118,
+      "isoDate": "2026-12-08",
+      "day": 8,
+      "month": 12,
+      "year": 2026,
+      "date": "08.12.2026",
+      "title": "RDA DECEMBER 2026",
+      "championship": "RDA DECEMBER 2026",
+      "master": 0,
+      "round": 5,
+      "track": "Red Bull Ring",
+      "status": "UFFICIALE"
     }
   ],
   "flyers": [
@@ -8633,43 +8876,83 @@ window.RDA_DATA = {
       "id": 18,
       "name": "RDA DECEMBER 2026",
       "master": 0,
-      "officialRounds": 2,
+      "officialRounds": 3,
       "closed": false,
       "standings": [
         {
           "pos": 1,
           "name": "Spano19",
-          "pts": 95,
-          "races": 2,
-          "wins": 1,
-          "podiums": 2
+          "pts": 145,
+          "races": 3,
+          "wins": 2,
+          "podiums": 3
         },
         {
           "pos": 2,
+          "name": "stoccametuttu",
+          "pts": 87,
+          "races": 3,
+          "wins": 0,
+          "podiums": 1
+        },
+        {
+          "pos": 3,
           "name": "MaxMossa",
           "pts": 74,
+          "races": 3,
+          "wins": 0,
+          "podiums": 0
+        },
+        {
+          "pos": 4,
+          "name": "Onmanuel-Btw_09",
+          "pts": 67,
+          "races": 3,
+          "wins": 0,
+          "podiums": 0
+        },
+        {
+          "pos": 5,
+          "name": "AT29Andrea",
+          "pts": 65,
+          "races": 2,
+          "wins": 0,
+          "podiums": 1
+        },
+        {
+          "pos": 6,
+          "name": "PYX69",
+          "pts": 61,
+          "races": 2,
+          "wins": 0,
+          "podiums": 1
+        },
+        {
+          "pos": 7,
+          "name": "gallo_opc_2",
+          "pts": 60,
           "races": 2,
           "wins": 0,
           "podiums": 0
         },
         {
-          "pos": 3,
-          "name": "stoccametuttu",
-          "pts": 72,
-          "races": 2,
-          "wins": 0,
-          "podiums": 1
-        },
-        {
-          "pos": 4,
-          "name": "Playaz-136",
+          "pos": 8,
+          "name": "NICOLACI1966",
           "pts": 58,
           "races": 2,
           "wins": 0,
+          "podiums": 0
+        },
+        {
+          "pos": 9,
+          "name": "Playaz-136",
+          "pts": 58,
+          "races": 3,
+          "wins": 0,
           "podiums": 1
         },
         {
-          "pos": 5,
+          "pos": 10,
           "name": "danilomarika89",
           "pts": 55,
           "races": 2,
@@ -8677,7 +8960,7 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 6,
+          "pos": 11,
           "name": "forte984riso",
           "pts": 50,
           "races": 1,
@@ -8685,7 +8968,7 @@ window.RDA_DATA = {
           "podiums": 1
         },
         {
-          "pos": 7,
+          "pos": 12,
           "name": "Vimdav",
           "pts": 47,
           "races": 2,
@@ -8693,7 +8976,15 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 8,
+          "pos": 13,
+          "name": "a88312alfa",
+          "pts": 46,
+          "races": 2,
+          "wins": 0,
+          "podiums": 0
+        },
+        {
+          "pos": 14,
           "name": "SpeedSparco",
           "pts": 43,
           "races": 1,
@@ -8701,15 +8992,7 @@ window.RDA_DATA = {
           "podiums": 1
         },
         {
-          "pos": 9,
-          "name": "Onmanuel-Btw_09",
-          "pts": 42,
-          "races": 2,
-          "wins": 0,
-          "podiums": 0
-        },
-        {
-          "pos": 10,
+          "pos": 15,
           "name": "Luca_x90ct",
           "pts": 40,
           "races": 1,
@@ -8717,7 +9000,7 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 11,
+          "pos": 16,
           "name": "blmta73",
           "pts": 38,
           "races": 1,
@@ -8725,15 +9008,23 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 12,
-          "name": "NICOLACI1966",
+          "pos": 17,
+          "name": "danwolk_68",
+          "pts": 38,
+          "races": 1,
+          "wins": 0,
+          "podiums": 0
+        },
+        {
+          "pos": 18,
+          "name": "Hrt_minotauro",
           "pts": 36,
           "races": 1,
           "wins": 0,
           "podiums": 0
         },
         {
-          "pos": 13,
+          "pos": 19,
           "name": "andrecalimero73",
           "pts": 34,
           "races": 1,
@@ -8741,7 +9032,15 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 14,
+          "pos": 20,
+          "name": "Lisander_73",
+          "pts": 34,
+          "races": 1,
+          "wins": 0,
+          "podiums": 0
+        },
+        {
+          "pos": 21,
           "name": "tony123230",
           "pts": 34,
           "races": 1,
@@ -8749,23 +9048,31 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 15,
+          "pos": 22,
           "name": "brown_dsc",
+          "pts": 32,
+          "races": 2,
+          "wins": 0,
+          "podiums": 0
+        },
+        {
+          "pos": 23,
+          "name": "MMRT_CERQUI83",
           "pts": 32,
           "races": 1,
           "wins": 0,
           "podiums": 0
         },
         {
-          "pos": 16,
-          "name": "gallo_opc_2",
-          "pts": 30,
+          "pos": 24,
+          "name": "Cinciripini79",
+          "pts": 27,
           "races": 1,
           "wins": 0,
           "podiums": 0
         },
         {
-          "pos": 17,
+          "pos": 25,
           "name": "MikaelDubbio",
           "pts": 22,
           "races": 1,
@@ -8773,23 +9080,23 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 18,
-          "name": "AT29Andrea",
+          "pos": 26,
+          "name": "JONNYK7",
           "pts": 20,
           "races": 1,
           "wins": 0,
           "podiums": 0
         },
         {
-          "pos": 19,
-          "name": "PYX69",
+          "pos": 27,
+          "name": "Twitc_Simomazz86",
           "pts": 18,
           "races": 1,
           "wins": 0,
           "podiums": 0
         },
         {
-          "pos": 20,
+          "pos": 28,
           "name": "CMS-CESA_81",
           "pts": 16,
           "races": 1,
@@ -8797,7 +9104,39 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 21,
+          "pos": 29,
+          "name": "Ivlaisdead",
+          "pts": 16,
+          "races": 2,
+          "wins": 0,
+          "podiums": 0
+        },
+        {
+          "pos": 30,
+          "name": "mezzo_tabacco",
+          "pts": 16,
+          "races": 1,
+          "wins": 0,
+          "podiums": 0
+        },
+        {
+          "pos": 31,
+          "name": "Luciosly",
+          "pts": 15,
+          "races": 2,
+          "wins": 0,
+          "podiums": 0
+        },
+        {
+          "pos": 32,
+          "name": "illibrosnavi",
+          "pts": 14,
+          "races": 1,
+          "wins": 0,
+          "podiums": 0
+        },
+        {
+          "pos": 33,
           "name": "luigigar89",
           "pts": 14,
           "races": 1,
@@ -8805,7 +9144,15 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 22,
+          "pos": 34,
+          "name": "mbosi86",
+          "pts": 13,
+          "races": 1,
+          "wins": 0,
+          "podiums": 0
+        },
+        {
+          "pos": 35,
           "name": "xxsiculo96xx",
           "pts": 13,
           "races": 1,
@@ -8813,15 +9160,31 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 23,
+          "pos": 36,
           "name": "Aktarus1970",
+          "pts": 12,
+          "races": 2,
+          "wins": 0,
+          "podiums": 0
+        },
+        {
+          "pos": 37,
+          "name": "ICIOmnt",
+          "pts": 12,
+          "races": 2,
+          "wins": 0,
+          "podiums": 0
+        },
+        {
+          "pos": 38,
+          "name": "Orsetto63",
           "pts": 12,
           "races": 1,
           "wins": 0,
           "podiums": 0
         },
         {
-          "pos": 24,
+          "pos": 39,
           "name": "luglio88",
           "pts": 11,
           "races": 1,
@@ -8829,15 +9192,15 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 25,
-          "name": "Ivlaisdead",
-          "pts": 9,
-          "races": 1,
+          "pos": 40,
+          "name": "Donato-il-biondo",
+          "pts": 10,
+          "races": 2,
           "wins": 0,
           "podiums": 0
         },
         {
-          "pos": 26,
+          "pos": 41,
           "name": "dado1381",
           "pts": 8,
           "races": 1,
@@ -8845,39 +9208,39 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 27,
-          "name": "a88312alfa",
-          "pts": 6,
+          "pos": 42,
+          "name": "Pasky_Alfa",
+          "pts": 8,
+          "races": 2,
+          "wins": 0,
+          "podiums": 0
+        },
+        {
+          "pos": 43,
+          "name": "Bloond94",
+          "pts": 7,
           "races": 1,
           "wins": 0,
           "podiums": 0
         },
         {
-          "pos": 28,
-          "name": "ICIOmnt",
-          "pts": 5,
+          "pos": 44,
+          "name": "RealKenzo94",
+          "pts": 7,
           "races": 1,
           "wins": 0,
           "podiums": 0
         },
         {
-          "pos": 29,
-          "name": "Luciosly",
-          "pts": 4,
+          "pos": 45,
+          "name": "Takaia75",
+          "pts": 7,
           "races": 1,
           "wins": 0,
           "podiums": 0
         },
         {
-          "pos": 30,
-          "name": "Donato-il-biondo",
-          "pts": 3,
-          "races": 1,
-          "wins": 0,
-          "podiums": 0
-        },
-        {
-          "pos": 31,
+          "pos": 46,
           "name": "AL1EN__999",
           "pts": 2,
           "races": 1,
@@ -8885,15 +9248,15 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 32,
-          "name": "Pasky_Alfa",
-          "pts": 1,
+          "pos": 47,
+          "name": "Alus1978",
+          "pts": 0,
           "races": 1,
           "wins": 0,
           "podiums": 0
         },
         {
-          "pos": 33,
+          "pos": 48,
           "name": "jnior_billokillo",
           "pts": 0,
           "races": 1,
@@ -8901,15 +9264,15 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 34,
+          "pos": 49,
           "name": "ony89traccia",
           "pts": 0,
-          "races": 1,
+          "races": 2,
           "wins": 0,
           "podiums": 0
         },
         {
-          "pos": 35,
+          "pos": 50,
           "name": "tessuto_ancorato",
           "pts": 0,
           "races": 1,
@@ -9444,6 +9807,514 @@ window.RDA_DATA = {
   ],
   "currentChampionshipId": 18,
   "raceArchive": [
+    {
+      "eventId": 118,
+      "date": "08.12.2026",
+      "isoDate": "2026-12-08",
+      "title": "RDA DECEMBER 2026",
+      "championship": "RDA DECEMBER 2026",
+      "master": 0,
+      "gara": 5,
+      "track": "Red Bull Ring",
+      "championshipClosed": false,
+      "results": [
+        {
+          "pos": 1,
+          "name": "Spano19",
+          "car": "SF23 Super Formula / Toyota '23",
+          "carId": 470,
+          "session": "21:00",
+          "time": "29:32.883",
+          "status": "FINITO",
+          "points": 50.0,
+          "rdaSeconds": 0,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "",
+          "originalTime": ""
+        },
+        {
+          "pos": 2,
+          "name": "AT29Andrea",
+          "car": "SF23 Super Formula / Toyota '23",
+          "carId": 470,
+          "session": "15:00",
+          "time": "29:37.707",
+          "status": "FINITO",
+          "points": 45.0,
+          "rdaSeconds": 0,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "",
+          "originalTime": ""
+        },
+        {
+          "pos": 3,
+          "name": "PYX69",
+          "car": "SF23 Super Formula / Honda '23",
+          "carId": 469,
+          "session": "23:00",
+          "time": "29:49.292",
+          "status": "FINITO",
+          "points": 43.0,
+          "rdaSeconds": 0,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "",
+          "originalTime": ""
+        },
+        {
+          "pos": 4,
+          "name": "a88312alfa",
+          "car": "SF23 Super Formula / Toyota '23",
+          "carId": 470,
+          "session": "23:00",
+          "time": "29:51.900",
+          "status": "FINITO",
+          "points": 40.0,
+          "rdaSeconds": 0,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "",
+          "originalTime": ""
+        },
+        {
+          "pos": 5,
+          "name": "danwolk_68",
+          "car": "SF23 Super Formula / Toyota '23",
+          "carId": 470,
+          "session": "18:00",
+          "time": "29:52.068",
+          "status": "FINITO",
+          "points": 38.0,
+          "rdaSeconds": 0,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "",
+          "originalTime": ""
+        },
+        {
+          "pos": 6,
+          "name": "Hrt_minotauro",
+          "car": "SF23 Super Formula / Toyota '23",
+          "carId": 470,
+          "session": "18:00",
+          "time": "29:55.578",
+          "status": "FINITO",
+          "points": 36.0,
+          "rdaSeconds": 0,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "",
+          "originalTime": ""
+        },
+        {
+          "pos": 7,
+          "name": "Lisander_73",
+          "car": "SF23 Super Formula / Honda '23",
+          "carId": 469,
+          "session": "21:00",
+          "time": "30:00.719",
+          "status": "FINITO",
+          "points": 34.0,
+          "rdaSeconds": 0,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "",
+          "originalTime": ""
+        },
+        {
+          "pos": 8,
+          "name": "MMRT_CERQUI83",
+          "car": "SF23 Super Formula / Toyota '23",
+          "carId": 470,
+          "session": "15:00",
+          "time": "30:03.643",
+          "status": "FINITO",
+          "points": 32.0,
+          "rdaSeconds": 0,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "",
+          "originalTime": ""
+        },
+        {
+          "pos": 9,
+          "name": "gallo_opc_2",
+          "car": "SF23 Super Formula / Toyota '23",
+          "carId": 470,
+          "session": "18:00",
+          "time": "30:05.687",
+          "status": "FINITO",
+          "points": 30.0,
+          "rdaSeconds": 0,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "",
+          "originalTime": ""
+        },
+        {
+          "pos": 10,
+          "name": "Cinciripini79",
+          "car": "SF23 Super Formula / Toyota '23",
+          "carId": 470,
+          "session": "21:00",
+          "time": "30:07.717",
+          "status": "FINITO",
+          "points": 27.0,
+          "rdaSeconds": 0,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "",
+          "originalTime": ""
+        },
+        {
+          "pos": 11,
+          "name": "Onmanuel-Btw_09",
+          "car": "SF23 Super Formula / Honda '23",
+          "carId": 469,
+          "session": "15:00",
+          "time": "30:09.136",
+          "status": "FINITO",
+          "points": 25.0,
+          "rdaSeconds": 0,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "",
+          "originalTime": ""
+        },
+        {
+          "pos": 12,
+          "name": "NICOLACI1966",
+          "car": "SF23 Super Formula / Honda '23",
+          "carId": 469,
+          "session": "15:00",
+          "time": "30:10.712",
+          "status": "FINITO",
+          "points": 22.0,
+          "rdaSeconds": 0,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "",
+          "originalTime": ""
+        },
+        {
+          "pos": 13,
+          "name": "JONNYK7",
+          "car": "SF23 Super Formula / Toyota '23",
+          "carId": 470,
+          "session": "18:00",
+          "time": "30:18.149",
+          "status": "FINITO",
+          "points": 20.0,
+          "rdaSeconds": 0,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "",
+          "originalTime": ""
+        },
+        {
+          "pos": 14,
+          "name": "Twitc_Simomazz86",
+          "car": "SF23 Super Formula / Toyota '23",
+          "carId": 470,
+          "session": "23:00",
+          "time": "30:19.199",
+          "status": "FINITO",
+          "points": 18.0,
+          "rdaSeconds": 0,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "",
+          "originalTime": ""
+        },
+        {
+          "pos": 15,
+          "name": "mezzo_tabacco",
+          "car": "SF23 Super Formula / Toyota '23",
+          "carId": 470,
+          "session": "23:00",
+          "time": "30:21.763",
+          "status": "FINITO",
+          "points": 16.0,
+          "rdaSeconds": 0,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "",
+          "originalTime": ""
+        },
+        {
+          "pos": 16,
+          "name": "stoccametuttu",
+          "car": "SF23 Super Formula / Honda '23",
+          "carId": 469,
+          "session": "18:00",
+          "time": "30:25.277",
+          "status": "FINITO",
+          "points": 15.0,
+          "rdaSeconds": 0,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "",
+          "originalTime": ""
+        },
+        {
+          "pos": 17,
+          "name": "illibrosnavi",
+          "car": "SF23 Super Formula / Honda '23",
+          "carId": 469,
+          "session": "18:00",
+          "time": "30:32.171",
+          "status": "FINITO",
+          "points": 14.0,
+          "rdaSeconds": 0,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "",
+          "originalTime": ""
+        },
+        {
+          "pos": 18,
+          "name": "mbosi86",
+          "car": "SF23 Super Formula / Honda '23",
+          "carId": 469,
+          "session": "15:00",
+          "time": "30:36.303",
+          "status": "FINITO",
+          "points": 13.0,
+          "rdaSeconds": 0,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "",
+          "originalTime": ""
+        },
+        {
+          "pos": 19,
+          "name": "Orsetto63",
+          "car": "SF23 Super Formula / Honda '23",
+          "carId": 469,
+          "session": "23:00",
+          "time": "30:43.229",
+          "status": "FINITO",
+          "points": 12.0,
+          "rdaSeconds": 0,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "",
+          "originalTime": ""
+        },
+        {
+          "pos": 20,
+          "name": "Luciosly",
+          "car": "SF23 Super Formula / Toyota '23",
+          "carId": 470,
+          "session": "15:00",
+          "time": "30:46.199",
+          "status": "FINITO",
+          "points": 11.0,
+          "rdaSeconds": 0,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "",
+          "originalTime": ""
+        },
+        {
+          "pos": 21,
+          "name": "RealKenzo94",
+          "car": "SF23 Super Formula / Toyota '23",
+          "carId": 470,
+          "session": "15:00",
+          "time": "—",
+          "status": "1giro",
+          "points": 7.0,
+          "rdaSeconds": 0,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "",
+          "originalTime": ""
+        },
+        {
+          "pos": 22,
+          "name": "Bloond94",
+          "car": "SF23 Super Formula / Honda '23",
+          "carId": 469,
+          "session": "15:00",
+          "time": "—",
+          "status": "1giro",
+          "points": 7.0,
+          "rdaSeconds": 0,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "",
+          "originalTime": ""
+        },
+        {
+          "pos": 23,
+          "name": "ICIOmnt",
+          "car": "SF23 Super Formula / Toyota '23",
+          "carId": 470,
+          "session": "18:00",
+          "time": "—",
+          "status": "1giro",
+          "points": 7.0,
+          "rdaSeconds": 0,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "",
+          "originalTime": ""
+        },
+        {
+          "pos": 24,
+          "name": "Takaia75",
+          "car": "SF23 Super Formula / Honda '23",
+          "carId": 469,
+          "session": "21:00",
+          "time": "—",
+          "status": "1giro",
+          "points": 7.0,
+          "rdaSeconds": 0,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "",
+          "originalTime": ""
+        },
+        {
+          "pos": 25,
+          "name": "Donato-il-biondo",
+          "car": "SF23 Super Formula / Toyota '23",
+          "carId": 470,
+          "session": "21:00",
+          "time": "—",
+          "status": "1 giro",
+          "points": 7.0,
+          "rdaSeconds": 0,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "",
+          "originalTime": ""
+        },
+        {
+          "pos": 26,
+          "name": "Pasky_Alfa",
+          "car": "SF23 Super Formula / Honda '23",
+          "carId": 469,
+          "session": "23:00",
+          "time": "—",
+          "status": "1giro",
+          "points": 7.0,
+          "rdaSeconds": 0,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "",
+          "originalTime": ""
+        },
+        {
+          "pos": 27,
+          "name": "Ivlaisdead",
+          "car": "SF23 Super Formula / Toyota '23",
+          "carId": 470,
+          "session": "23:00",
+          "time": "—",
+          "status": "1giro",
+          "points": 7.0,
+          "rdaSeconds": 0,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "",
+          "originalTime": ""
+        },
+        {
+          "pos": 28,
+          "name": "MaxMossa",
+          "car": "SF23 Super Formula / Toyota '23",
+          "carId": 470,
+          "session": "15:00",
+          "time": "—",
+          "status": "DNF",
+          "points": 0,
+          "rdaSeconds": 0,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "",
+          "originalTime": ""
+        },
+        {
+          "pos": 29,
+          "name": "Alus1978",
+          "car": "SF23 Super Formula / Toyota '23",
+          "carId": 470,
+          "session": "15:00",
+          "time": "—",
+          "status": "DNF",
+          "points": 0,
+          "rdaSeconds": 0,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "",
+          "originalTime": ""
+        },
+        {
+          "pos": 30,
+          "name": "brown_dsc",
+          "car": "SF23 Super Formula / Honda '23",
+          "carId": 469,
+          "session": "21:00",
+          "time": "—",
+          "status": "DNF",
+          "points": 0,
+          "rdaSeconds": 0,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "",
+          "originalTime": ""
+        },
+        {
+          "pos": 31,
+          "name": "Playaz-136",
+          "car": "SF23 Super Formula / Toyota '23",
+          "carId": 470,
+          "session": "15:00",
+          "time": "—",
+          "status": "DSQ",
+          "points": 0,
+          "rdaSeconds": 0,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "",
+          "originalTime": ""
+        },
+        {
+          "pos": 32,
+          "name": "ony89traccia",
+          "car": "SF23 Super Formula / Toyota '23",
+          "carId": 470,
+          "session": "15:00",
+          "time": "—",
+          "status": "DSQ",
+          "points": 0,
+          "rdaSeconds": 0,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "",
+          "originalTime": ""
+        },
+        {
+          "pos": 33,
+          "name": "Aktarus1970",
+          "car": "SF23 Super Formula / Toyota '23",
+          "carId": 470,
+          "session": "15:00",
+          "time": "—",
+          "status": "DSQ",
+          "points": 0,
+          "rdaSeconds": 0,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "",
+          "originalTime": ""
+        }
+      ]
+    },
     {
       "eventId": 117,
       "date": "07.12.2026",
@@ -60976,26 +61847,6 @@ window.RDA_DATA = {
   "championshipPodiumVisible": false,
   "futureRaces": [
     {
-      "eventId": "future-18-2026-12-08-92",
-      "isoDate": "2026-12-08",
-      "day": 8,
-      "month": 12,
-      "year": 2026,
-      "date": "08.12.2026",
-      "title": "RDA DECEMBER 2026",
-      "championship": "RDA DECEMBER 2026",
-      "championshipId": 18,
-      "master": 0,
-      "round": 0,
-      "gara": 0,
-      "track": "Red Bull Ring",
-      "regulation": {
-        "championshipId": 18,
-        "label": "Regolamento ufficiale",
-        "file": "regolamenti/regolamento-rda-december-2026.pdf"
-      }
-    },
-    {
       "eventId": "future-18-2026-12-09-93",
       "isoDate": "2026-12-09",
       "day": 9,
@@ -61721,35 +62572,35 @@ window.RDA_DATA = {
       "championshipId": 18,
       "championship": "RDA DECEMBER 2026",
       "master": 0,
-      "eventId": 117,
+      "eventId": 118,
       "title": "RDA DECEMBER 2026",
-      "date": "2026-12-07",
-      "track": "Circuito non indicato",
-      "gara": 4,
+      "date": "2026-12-08",
+      "track": "Red Bull Ring",
+      "gara": 5,
       "rows": [
         {
           "pos": 1,
-          "name": "forte984riso",
-          "car": "F-type Gr.4",
-          "carId": 272,
-          "time": "34:04.738",
-          "car_image": "car_images/car_272.webp"
+          "name": "Spano19",
+          "car": "SF23 Super Formula / Toyota '23",
+          "carId": 470,
+          "time": "29:32.883",
+          "car_image": "car_images/car_470.webp"
         },
         {
           "pos": 2,
-          "name": "Spano19",
-          "car": "F-type Gr.4",
-          "carId": 272,
-          "time": "34:04.781",
-          "car_image": "car_images/car_272.webp"
+          "name": "AT29Andrea",
+          "car": "SF23 Super Formula / Toyota '23",
+          "carId": 470,
+          "time": "29:37.707",
+          "car_image": "car_images/car_470.webp"
         },
         {
           "pos": 3,
-          "name": "SpeedSparco",
-          "car": "F-type Gr.4",
-          "carId": 272,
-          "time": "34:09.123",
-          "car_image": "car_images/car_272.webp"
+          "name": "PYX69",
+          "car": "SF23 Super Formula / Honda '23",
+          "carId": 469,
+          "time": "29:49.292",
+          "car_image": "car_images/car_469.webp"
         }
       ]
     },
@@ -61794,6 +62645,13 @@ window.RDA_DATA = {
   "finalPodiumsByChampionship": [],
   "championshipRaces": {
     "18": [
+      {
+        "eventId": 118,
+        "date": "08.12.2026",
+        "gara": 5,
+        "track": "Red Bull Ring",
+        "title": "RDA DECEMBER 2026"
+      },
       {
         "eventId": 117,
         "date": "07.12.2026",
@@ -62600,6 +63458,29 @@ window.RDA_DATA = {
   "trackRecords": [],
   "rdaChristmasTheme": true,
   "raceBestLaps": [
+    {
+      "eventId": 118,
+      "kind": "race",
+      "title": "RDA DECEMBER 2026",
+      "date": "2026-12-08",
+      "track": "Red Bull Ring",
+      "championshipId": 18,
+      "championship": "RDA DECEMBER 2026",
+      "gara": 5,
+      "round": 5,
+      "lap_ms": 71594,
+      "time": "1:11.594",
+      "drivers": [
+        {
+          "resultId": 4708,
+          "driverId": 9,
+          "name": "AT29Andrea",
+          "carId": 470,
+          "car": "SF23 Super Formula / Toyota '23",
+          "car_image": "car_images/car_470.webp"
+        }
+      ]
+    },
     {
       "eventId": 117,
       "kind": "race",
@@ -133623,48 +134504,6 @@ window.RDA_DATA = {
     }
   ],
   "raceBriefings": [
-    {
-      "eventId": "future-18-2026-12-08-92",
-      "isoDate": "2026-12-08",
-      "date": "08.12.2026",
-      "title": "RDA DECEMBER 2026",
-      "championship": "RDA DECEMBER 2026",
-      "championshipId": 18,
-      "track": "Red Bull Ring",
-      "master": 0,
-      "settings": {
-        "requiredTyres": "Dure",
-        "allowedTyres": "Tutto",
-        "tyreType": "Da corsa",
-        "pitStops": "1",
-        "tyreChange": "SI",
-        "fuel": "2x",
-        "wear": "1X",
-        "start": "Dalla griglia con falsa partenza",
-        "bop": "Si",
-        "damage": "Ridotti",
-        "initialFuel": "100 litri",
-        "car": "RICHIESTA: DALLARA SF23  SUPER FORMULA ‘23",
-        "laps": "24",
-        "sessions": [
-          "15:00",
-          "18:00",
-          "21:00",
-          "23:00"
-        ],
-        "warnings": [],
-        "effectivePitStops": 1,
-        "tyrePitStops": 0,
-        "effectiveTyreChange": "SI"
-      },
-      "source": {
-        "url": "regolamenti_rda/5f76dafd04174240a2dc67359c594751.pdf",
-        "title": "RDA DECEMBER 2026",
-        "version": "1",
-        "sha256": "e6baaa21f1401a23c1444f1573536a72680e7ffd76d6485700de1223266aeff0"
-      },
-      "issue": null
-    },
     {
       "eventId": "future-18-2026-12-09-93",
       "isoDate": "2026-12-09",
