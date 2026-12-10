@@ -3631,26 +3631,6 @@ window.RDA_DATA = {
       "rdaJollyUsedAt": null
     },
     {
-      "name": "Bloond94",
-      "races": 1,
-      "wins": 0,
-      "podiums": 0,
-      "elo": 0,
-      "ranking": 0,
-      "driver_id": 242,
-      "psn": "",
-      "nicknameSecondary": "",
-      "nicknameRacing": "",
-      "titles": [],
-      "championshipPodiums": [],
-      "rdaLicencePoints": 10,
-      "rdaPenaltyCount": 0,
-      "rdaJollyYear": 2027,
-      "rdaJollyActive": false,
-      "rdaJollyAvailable": false,
-      "rdaJollyUsedAt": null
-    },
-    {
       "name": "Bomber_dragons",
       "races": 0,
       "wins": 0,
@@ -4413,14 +4393,14 @@ window.RDA_DATA = {
     },
     {
       "name": "freddo94",
-      "races": 2,
+      "races": 3,
       "wins": 0,
       "podiums": 0,
       "elo": 0,
       "ranking": 0,
       "driver_id": 225,
       "psn": "freddo94",
-      "nicknameSecondary": "Puzzaditroll94",
+      "nicknameSecondary": "Bloond94",
       "nicknameRacing": "",
       "titles": [],
       "championshipPodiums": [],
@@ -9317,6 +9297,14 @@ window.RDA_DATA = {
         },
         {
           "pos": 22,
+          "name": "freddo94",
+          "pts": 37,
+          "races": 2,
+          "wins": 0,
+          "podiums": 0
+        },
+        {
+          "pos": 23,
           "name": "Hrt_minotauro",
           "pts": 36,
           "races": 1,
@@ -9324,7 +9312,7 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 23,
+          "pos": 24,
           "name": "andrecalimero73",
           "pts": 34,
           "races": 1,
@@ -9332,7 +9320,7 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 24,
+          "pos": 25,
           "name": "Lisander_73",
           "pts": 34,
           "races": 1,
@@ -9340,7 +9328,7 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 25,
+          "pos": 26,
           "name": "tony123230",
           "pts": 34,
           "races": 1,
@@ -9348,7 +9336,7 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 26,
+          "pos": 27,
           "name": "brown_dsc",
           "pts": 32,
           "races": 2,
@@ -9356,7 +9344,7 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 27,
+          "pos": 28,
           "name": "IGiangy_",
           "pts": 32,
           "races": 1,
@@ -9364,17 +9352,9 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 28,
+          "pos": 29,
           "name": "MMRT_CERQUI83",
           "pts": 32,
-          "races": 1,
-          "wins": 0,
-          "podiums": 0
-        },
-        {
-          "pos": 29,
-          "name": "freddo94",
-          "pts": 30,
           "races": 1,
           "wins": 0,
           "podiums": 0
@@ -9525,14 +9505,6 @@ window.RDA_DATA = {
         },
         {
           "pos": 48,
-          "name": "Bloond94",
-          "pts": 7,
-          "races": 1,
-          "wins": 0,
-          "podiums": 0
-        },
-        {
-          "pos": 49,
           "name": "RealKenzo94",
           "pts": 7,
           "races": 2,
@@ -9540,7 +9512,7 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 50,
+          "pos": 49,
           "name": "Takaia75",
           "pts": 7,
           "races": 1,
@@ -9548,7 +9520,7 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 51,
+          "pos": 50,
           "name": "AL1EN__999",
           "pts": 2,
           "races": 1,
@@ -9556,7 +9528,7 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 52,
+          "pos": 51,
           "name": "Alus1978",
           "pts": 0,
           "races": 1,
@@ -9564,7 +9536,7 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 53,
+          "pos": 52,
           "name": "jnior_billokillo",
           "pts": 0,
           "races": 1,
@@ -9572,7 +9544,7 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 54,
+          "pos": 53,
           "name": "ony89traccia",
           "pts": 0,
           "races": 2,
@@ -9580,7 +9552,7 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 55,
+          "pos": 54,
           "name": "premanugito",
           "pts": 0,
           "races": 1,
@@ -9588,7 +9560,7 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 56,
+          "pos": 55,
           "name": "tessuto_ancorato",
           "pts": 0,
           "races": 1,
@@ -11333,7 +11305,7 @@ window.RDA_DATA = {
         },
         {
           "pos": 22,
-          "name": "Bloond94",
+          "name": "freddo94",
           "car": "SF23 Super Formula / Honda '23",
           "carId": 469,
           "session": "15:00",
@@ -151589,10 +151561,12 @@ window.RDA_DATA = {
     }
   ],
   "canonicalDriverIds": {
-    "168": 113
+    "168": 113,
+    "242": 225
   },
   "driverMergeAliases": {
-    "onofrio": 113
+    "onofrio": 113,
+    "bloond94": 225
   },
   "newsArchive": [
     {
