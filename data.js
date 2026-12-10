@@ -2613,11 +2613,12 @@ window.RDA_DATA = {
       "titles": [],
       "championshipPodiums": [],
       "rdaLicencePoints": 10,
-      "rdaPenaltyCount": 0,
+      "rdaPenaltyCount": 1,
       "rdaJollyYear": 2027,
       "rdaJollyActive": false,
       "rdaJollyAvailable": false,
       "rdaJollyUsedAt": null,
+      "rdaLatestPenaltyAt": "2026-12-10T16:28:07+00:00",
       "quarterBonus": 0,
       "rankingBase": 169.25
     },
@@ -14998,21 +14999,6 @@ window.RDA_DATA = {
         },
         {
           "pos": 35,
-          "name": "jnior_billokillo",
-          "car": "SLS AMG Gr.4",
-          "carId": 238,
-          "session": "18:00 · Stanza 2",
-          "time": "34:41.710",
-          "status": "FINITO",
-          "points": 0,
-          "rdaSeconds": 0,
-          "rdaLastPlace": false,
-          "rdaZeroRanking": false,
-          "rdaLabel": "",
-          "originalTime": ""
-        },
-        {
-          "pos": 36,
           "name": "Alessin",
           "car": "SLS AMG Gr.4",
           "carId": 238,
@@ -15027,7 +15013,7 @@ window.RDA_DATA = {
           "originalTime": ""
         },
         {
-          "pos": 37,
+          "pos": 36,
           "name": "Luciosly",
           "car": "SLS AMG Gr.4",
           "carId": 238,
@@ -15042,7 +15028,7 @@ window.RDA_DATA = {
           "originalTime": ""
         },
         {
-          "pos": 38,
+          "pos": 37,
           "name": "luglio88",
           "car": "SLS AMG Gr.4",
           "carId": 238,
@@ -15057,7 +15043,7 @@ window.RDA_DATA = {
           "originalTime": ""
         },
         {
-          "pos": 39,
+          "pos": 38,
           "name": "Orsetto63",
           "car": "SLS AMG Gr.4",
           "carId": 238,
@@ -15070,6 +15056,21 @@ window.RDA_DATA = {
           "rdaZeroRanking": false,
           "rdaLabel": "",
           "originalTime": ""
+        },
+        {
+          "pos": 39,
+          "name": "jnior_billokillo",
+          "car": "SLS AMG Gr.4",
+          "carId": 238,
+          "session": "18:00 · Stanza 2",
+          "time": "34:46.710",
+          "status": "FINITO",
+          "points": 0,
+          "rdaSeconds": 5,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "Penalità RDA +5 sec",
+          "originalTime": "34:41.710"
         },
         {
           "pos": 40,
@@ -80492,6 +80493,150 @@ window.RDA_DATA = {
         "width": "2.077 mm",
         "height": "1.071 mm"
       }
+    },
+    {
+      "carId": 591,
+      "model": "2002 Turbo '74",
+      "brand": "BMW",
+      "category": "Gr.N",
+      "car_image": "",
+      "gt7": {
+        "id": "car3448",
+        "url": "https://www.gran-turismo.com/it/gt7/carlist/id/car3448",
+        "brand": "BMW",
+        "model": "2002 Turbo '74",
+        "category": "Gr.N",
+        "pp": "PP 400.16",
+        "displacement": "1.990 cc",
+        "drivetrain": "FR",
+        "max_power": "170 CV / 5.800 G/min",
+        "max_torque": "240,1 Nm / 4.000 G/min",
+        "weight": "1.080 kg",
+        "aspiration": "TC",
+        "length": "4.220 mm",
+        "width": "1.620 mm",
+        "height": "1.410 mm"
+      }
+    },
+    {
+      "carId": 592,
+      "model": "Prelude Gr.3",
+      "brand": "HRC",
+      "category": "Gr.3",
+      "car_image": "",
+      "gt7": {
+        "id": "car3657",
+        "url": "https://www.gran-turismo.com/it/gt7/carlist/id/car3657",
+        "brand": "HRC",
+        "model": "Prelude Gr.3",
+        "category": "Gr.3",
+        "pp": "PP 722.46",
+        "displacement": "3.397 cc",
+        "drivetrain": "FR",
+        "max_power": "550 CV / 8.900 G/min",
+        "max_torque": "496,4 Nm / 6.000 G/min",
+        "weight": "1.300 kg",
+        "aspiration": "AN",
+        "length": "4.675 mm",
+        "width": "2.085 mm",
+        "height": "1.220 mm"
+      }
+    },
+    {
+      "carId": 593,
+      "model": "GR86 Drift Car '24",
+      "brand": "Toyota",
+      "category": "Gr.X",
+      "car_image": "",
+      "gt7": {
+        "id": "car3658",
+        "url": "https://www.gran-turismo.com/it/gt7/carlist/id/car3658",
+        "brand": "Toyota",
+        "model": "GR86 Drift Car '24",
+        "category": "Gr.X",
+        "pp": "PP 625.40",
+        "displacement": "3.400 cc",
+        "drivetrain": "FR",
+        "max_power": "900 CV / 7.500 G/min",
+        "max_torque": "882,0 Nm / 4.500 G/min",
+        "weight": "1.280 kg",
+        "aspiration": "TC",
+        "length": "4.360 mm",
+        "width": "1.960 mm",
+        "height": "1.240 mm"
+      }
+    },
+    {
+      "carId": 594,
+      "model": "Prius Z Plug-in Hybrid '23",
+      "brand": "Toyota",
+      "category": "Gr.N",
+      "car_image": "",
+      "gt7": {
+        "id": "car3659",
+        "url": "https://www.gran-turismo.com/it/gt7/carlist/id/car3659",
+        "brand": "Toyota",
+        "model": "Prius Z Plug-in Hybrid '23",
+        "category": "Gr.N",
+        "pp": "PP 394.60",
+        "displacement": "1.986 cc",
+        "drivetrain": "FF",
+        "max_power": "223 CV / 6.000 G/min",
+        "max_torque": "188,3 Nm / 4.500 G/min",
+        "weight": "1.590 kg",
+        "aspiration": "AN",
+        "length": "4.600 mm",
+        "width": "1.780 mm",
+        "height": "1.430 mm"
+      }
+    },
+    {
+      "carId": 595,
+      "model": "U9 Xtreme '26",
+      "brand": "Yangwang",
+      "category": "Gr.X",
+      "car_image": "",
+      "gt7": {
+        "id": "car3660",
+        "url": "https://www.gran-turismo.com/it/gt7/carlist/id/car3660",
+        "brand": "Yangwang",
+        "model": "U9 Xtreme '26",
+        "category": "Gr.X",
+        "pp": "PP 788.70",
+        "displacement": "- cc",
+        "drivetrain": "4WD",
+        "max_power": "3.018 CV / - G/min",
+        "max_torque": "- Nm / - G/min",
+        "weight": "2.480 kg",
+        "aspiration": "VE",
+        "length": "4.991 mm",
+        "width": "2.029 mm",
+        "height": "1.351 mm"
+      }
+    },
+    {
+      "carId": 596,
+      "model": "M5 '05",
+      "brand": "BMW",
+      "category": "Gr.N",
+      "car_image": "",
+      "gt7": {
+        "id": "car865",
+        "url": "https://www.gran-turismo.com/it/gt7/carlist/id/car865",
+        "brand": "BMW",
+        "model": "M5 '05",
+        "category": "Gr.N",
+        "pp": "PP 544.52",
+        "displacement": "4.999 cc",
+        "drivetrain": "FR",
+        "max_power": "507 CV / 7.800 G/min",
+        "max_torque": "520,3 Nm / 6.100 G/min",
+        "weight": "1.715 kg",
+        "aspiration": "AN",
+        "length": "4.855 mm",
+        "width": "1.846 mm",
+        "height": "1.490 mm"
+      }
     }
   ],
   "hallOfFame": [
@@ -135243,6 +135388,24 @@ window.RDA_DATA = {
     }
   ],
   "rdaNews": [
+    {
+      "title": "Provvedimento disciplinare — Contatto tra piloti",
+      "date": "2026-12-10",
+      "kind": "Penalità",
+      "driver": "jnior_billokillo [ID 26]",
+      "championship": "RDA FINALS 2026",
+      "track": "Autodromo de Interlagos",
+      "penalty": "5",
+      "license_points": "-",
+      "body": "La Direzione Gara comunica che al pilota jnior_billokillo viene inflitta una penalità di 5 secondi, a seguito di un contatto ai danni del pilota VanMike91.\n\nDopo aver valutato l’episodio, la Direzione Gara ha ritenuto il contatto meritevole di sanzione, in quanto contrario ai principi di correttezza e rispetto sportivo in pista.\n\nPenalità assegnate:\n\n- 5 secondi di penalità.\n- - punti patente decurtati.\n\nSi invitano tutti i piloti a mantenere una condotta di gara corretta e rispettosa degli avversari.\n\nCordiali saluti,\nLa Direzione Gara RDA",
+      "image": "",
+      "race_round": "3",
+      "incident_lap": "17",
+      "published": true,
+      "signature_choice": "Firma e timbro RDA",
+      "id": "eaddcf43eca948f1bee2e08aa8f56e89",
+      "updated_at": "2026-12-10T16:30:51.402215+00:00"
+    },
     {
       "title": "Provvedimento disciplinare — Contatto tra piloti",
       "date": "2026-12-07",
