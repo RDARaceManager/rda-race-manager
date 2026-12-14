@@ -27,9 +27,10 @@
  function gradient(ctx,y,h,colors){const g=ctx.createLinearGradient(0,y,0,y+h);colors.forEach(([stop,color])=>g.addColorStop(stop,color));return g;}
  function text(ctx,value,x,y,size,color,align='center',style='bold',max){ctx.font=style+' '+size+'px Arial, sans-serif';ctx.textAlign=align;ctx.fillStyle=color;ctx.fillText(String(value),x,y,max);}
  function number(ctx,v,x,y,size,align='right'){
-  ctx.save();ctx.textAlign=align;ctx.lineJoin='round';ctx.font=(v.style==='racing'?'italic 900 ':'900 ')+size+'px Arial, sans-serif';
+  ctx.save();ctx.textAlign=align;ctx.lineJoin='round';ctx.font=(['chrome','racing'].includes(v.style)?'italic 900 ':'900 ')+size+'px Arial, sans-serif';
   if(v.style==='chrome'){
-   ctx.lineWidth=7;ctx.strokeStyle='#061320';for(let i=12;i>=2;i--){ctx.fillStyle=i>6?'#123e51':v.color;ctx.fillText(v.number,x+i*.45,y+i);}
+   ctx.lineWidth=10;ctx.strokeStyle='#04121d';for(let i=15;i>=2;i--){ctx.fillStyle=i>8?'#06131e':v.color;ctx.fillText(v.number,x+i*.48,y+i);}
+   ctx.lineWidth=7;ctx.strokeStyle=v.color;ctx.strokeText(v.number,x+1,y+2);ctx.lineWidth=4;ctx.strokeStyle='#061320';
    ctx.strokeText(v.number,x,y);ctx.fillStyle=gradient(ctx,y-size,size,[[0,'#ffffff'],[.25,'#eff5ff'],[.48,'#899aa9'],[.52,'#d7e5ef'],[.72,'#617080'],[1,'#e4f3fc']]);ctx.fillText(v.number,x,y);
    ctx.lineWidth=1.5;ctx.strokeStyle='#d5efff';ctx.strokeText(v.number,x,y);
   }else if(v.style==='neon'){
@@ -67,27 +68,23 @@
   const header=document.createElement('div');header.className='rda-figurina-dialog-head';const h=document.createElement('h2');h.textContent='La mia figurina';h.id='rdaFigurinaTitle';dialog.setAttribute('aria-labelledby',h.id);
   const button=document.createElement('button');button.type='button';button.textContent='Chiudi';button.className='rda-figurina-close';button.onclick=close;header.append(h,button);
   const holder=document.createElement('div');holder.className='rda-figurina-art';const canvas=document.createElement('canvas');canvas.setAttribute('role','img');canvas.setAttribute('aria-label','Figurina personale RDA');holder.append(canvas);
-  const actions=document.createElement('div');actions.className='rda-figurina-actions';const download=document.createElement('button'),share=document.createElement('button');download.type=share.type='button';download.textContent='Scarica immagine';share.textContent='Condividi';actions.append(download,share);
-  const status=document.createElement('p');status.className='rda-figurina-status';status.setAttribute('role','status');dialog.append(header,holder,actions,status);dialog.addEventListener('close',()=>{ticket++;status.textContent='';});dialog.addEventListener('click',event=>{if(event.target!==dialog)return;const r=dialog.getBoundingClientRect();if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)close();});document.body.append(dialog);active=dialog;
-  dialog.parts={canvas,download,share,status};return dialog;
+  const status=document.createElement('p');status.className='rda-figurina-status';status.setAttribute('role','status');dialog.append(header,holder,status);dialog.addEventListener('close',()=>{ticket++;status.textContent='';});dialog.addEventListener('click',event=>{if(event.target!==dialog)return;const r=dialog.getBoundingClientRect();if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)close();});document.body.append(dialog);active=dialog;
+  dialog.parts={canvas,status};return dialog;
  }
  async function open(driver,data,value){
-  const dialog=getDialog(),stamp=++ticket,{canvas,download,share,status}=dialog.parts;download.disabled=share.disabled=true;canvas.hidden=true;status.textContent='Preparazione figurina…';if(!dialog.open)dialog.showModal();
+  const dialog=getDialog(),stamp=++ticket,{canvas,status}=dialog.parts;canvas.hidden=true;status.textContent='Preparazione figurina…';if(!dialog.open)dialog.showModal();
   try{
-   await draw(canvas,driver,data,value);if(stamp!==ticket||!dialog.open)return;canvas.hidden=false;canvas.setAttribute('aria-label','Figurina di '+driver.name+', numero '+value.number);status.textContent='Avatar e numero personalizzati · statistiche dell’ultima pubblicazione.';download.disabled=share.disabled=false;
-   const filename='RDA_Figurina_'+String(driver.name).replace(/[^a-z0-9_-]/gi,'_')+'.png';
-   download.onclick=()=>{const a=document.createElement('a');a.download=filename;a.href=canvas.toDataURL('image/png');a.click();};
-   share.onclick=async()=>{try{const blob=await new Promise(resolve=>canvas.toBlob(resolve,'image/png'));const file=new File([blob],filename,{type:'image/png'});if(navigator.canShare?.({files:[file]}))await navigator.share({files:[file],title:'Figurina RDA · '+driver.name});else{download.click();status.textContent='Immagine scaricata. Puoi inviarla su WhatsApp.';}}catch(error){if(error.name!=='AbortError')status.textContent='Condivisione non disponibile. Usa “Scarica immagine”.';}};
+   await draw(canvas,driver,data,value);if(stamp!==ticket||!dialog.open)return;canvas.hidden=false;canvas.setAttribute('aria-label','Figurina di '+driver.name+', numero '+value.number);status.textContent='Avatar e numero personalizzati · statistiche dell’ultima pubblicazione.';
   }catch(error){if(stamp===ticket)status.textContent='Avatar non disponibile. Riprova dopo aver verificato la connessione.';}
  }
  function mount(driver,data){
   const root=document.getElementById('driverIdentityCard');if(!root)return;root.querySelector('.rda-figurina-compact')?.remove();
   const value=configuration(driver.pilotCard,location.protocol==='file:');if(!value)return;const top=root.querySelector('.identity-top');if(!top)return;
-  const panel=document.createElement('section');panel.className='rda-figurina-compact';panel.style.setProperty('--figurina-accent',value.color);panel.setAttribute('aria-label','Figurina personale di '+driver.name);
+  const panel=document.createElement('section');panel.className='rda-figurina-compact';panel.setAttribute('aria-label','Figurina personale di '+driver.name);
   const avatar=document.createElement('img');avatar.src=value.avatar;avatar.alt='Avatar di '+driver.name;avatar.loading='lazy';avatar.className='rda-figurina-avatar';avatar.onerror=()=>{avatar.hidden=true;};
   const body=document.createElement('div');body.className='rda-figurina-description';const title=document.createElement('h3');title.textContent='La mia figurina';const caption=document.createElement('p');caption.textContent='Avatar e numero personale';
   const button=document.createElement('button');button.type='button';button.className='rda-figurina-open';button.textContent='Apri la mia figurina';button.onclick=()=>open(driver,data,value);body.append(title,caption,button);
-  const figure=document.createElement('canvas');figure.className='rda-figurina-number';figure.width=350;figure.height=220;figure.setAttribute('role','img');figure.setAttribute('aria-label','Numero personale '+value.number);number(figure.getContext('2d'),value,325,171,value.number.length>2?132:174);
+  const figure=document.createElement('canvas');figure.className='rda-figurina-number';figure.width=320;figure.height=250;figure.setAttribute('role','img');figure.setAttribute('aria-label','Numero personale '+value.number);number(figure.getContext('2d'),value,276,193,value.number.length>2?150:218);
   panel.append(avatar,body,figure);top.after(panel);
  }
  window.addEventListener('pagehide',close);window.RDAPilotCard=Object.freeze({mount,draw,statistics,configuration,close});
