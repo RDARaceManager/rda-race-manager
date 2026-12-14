@@ -2900,7 +2900,7 @@ window.RDA_DATA = {
         "enabled": true,
         "number": "84",
         "style": "chrome",
-        "color": "#ffff00",
+        "color": "#32dff3",
         "avatar": "assets/pilot-cards/d814922c93cfc56d732d7afec9c9f41c3fef99d1e98f66fdb810e70454c4eb1a.webp",
         "schema": 1
       }
