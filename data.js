@@ -2165,7 +2165,15 @@ window.RDA_DATA = {
       "rdaJollyAvailable": false,
       "rdaJollyUsedAt": null,
       "quarterBonus": 0,
-      "rankingBase": 298.07
+      "rankingBase": 298.07,
+      "pilotCard": {
+        "enabled": true,
+        "number": "70",
+        "style": "chrome",
+        "color": "#159fad",
+        "avatar": "assets/pilot-cards/efb16e6cd417bb0b32b016ad65c641258497fa7ccc69a7076245ebc9c548da59.webp",
+        "schema": 1
+      }
     },
     {
       "name": "stoccametuttu",
@@ -2193,7 +2201,7 @@ window.RDA_DATA = {
         "number": "12",
         "style": "chrome",
         "color": "#80ffff",
-        "avatar": "assets/pilot-cards/5518f29595e5d3fbb85f4e1ab923ac95eb209accf66b40fa721eff06d2d09bdc.webp",
+        "avatar": "assets/pilot-cards/e2e3caf5536d482579c1f8b2d4abe8d44837291916f4f261f094a011f349dfcc.webp",
         "schema": 1
       }
     },
@@ -2261,7 +2269,15 @@ window.RDA_DATA = {
       "rdaJollyAvailable": false,
       "rdaJollyUsedAt": null,
       "quarterBonus": 0,
-      "rankingBase": 243.67
+      "rankingBase": 243.67,
+      "pilotCard": {
+        "enabled": true,
+        "number": "20",
+        "style": "chrome",
+        "color": "#c969d3",
+        "avatar": "assets/pilot-cards/047cc82697384991e6ad36d26a72a94a33b720b1c82d75e8b5325a2b23496fac.webp",
+        "schema": 1
+      }
     },
     {
       "name": "luglio88",
@@ -2492,7 +2508,7 @@ window.RDA_DATA = {
         "number": "19",
         "style": "chrome",
         "color": "#0b9eae",
-        "avatar": "assets/pilot-cards/a8b99a82451029250b7431d6cce259c773bb8fc5cc013b78cf64d7a0cc46d654.webp",
+        "avatar": "assets/pilot-cards/5afc0ccef6cfd35e60cac4199df84628cf4c07e96be78aa2780566329db51879.webp",
         "schema": 1
       }
     },
@@ -2749,7 +2765,15 @@ window.RDA_DATA = {
       "rdaJollyAvailable": false,
       "rdaJollyUsedAt": null,
       "quarterBonus": 0,
-      "rankingBase": 152.71
+      "rankingBase": 152.71,
+      "pilotCard": {
+        "enabled": true,
+        "number": "14",
+        "style": "chrome",
+        "color": "#d6ff00",
+        "avatar": "assets/pilot-cards/c31f64e800de04e853df49d301f52e30c866766e87bbd3ef41f49374c8da02ad.webp",
+        "schema": 1
+      }
     },
     {
       "name": "ghostman_79",
@@ -2971,7 +2995,15 @@ window.RDA_DATA = {
       "rdaJollyAvailable": false,
       "rdaJollyUsedAt": null,
       "quarterBonus": 0,
-      "rankingBase": 65.21
+      "rankingBase": 65.21,
+      "pilotCard": {
+        "enabled": true,
+        "number": "89",
+        "style": "chrome",
+        "color": "#087f4f",
+        "avatar": "assets/pilot-cards/a926e05d28d894d9910283664bde0c42488b5660afa636a5ab13a28eb6b54281.webp",
+        "schema": 1
+      }
     },
     {
       "name": "DOMIX90P",
@@ -5835,7 +5867,15 @@ window.RDA_DATA = {
       "rdaJollyYear": 2027,
       "rdaJollyActive": false,
       "rdaJollyAvailable": false,
-      "rdaJollyUsedAt": null
+      "rdaJollyUsedAt": null,
+      "pilotCard": {
+        "enabled": true,
+        "number": "94",
+        "style": "chrome",
+        "color": "#e31b23",
+        "avatar": "assets/pilot-cards/c8e6745b161e6cffd8770ad091f6ceb6a7aee045a8232c32dced0ff93c84714e.webp",
+        "schema": 1
+      }
     },
     {
       "name": "realquadraro",
