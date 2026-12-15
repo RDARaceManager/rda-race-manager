@@ -2113,7 +2113,15 @@ window.RDA_DATA = {
       "rdaJollyAvailable": false,
       "rdaJollyUsedAt": null,
       "quarterBonus": 0,
-      "rankingBase": 372.32
+      "rankingBase": 372.32,
+      "pilotCard": {
+        "enabled": true,
+        "number": "29",
+        "style": "chrome",
+        "color": "#32dff3",
+        "avatar": "assets/pilot-cards/dbf83f58e6cd2c48dec71be968956543ef103a8422bf217d5363bd765b54ce37.webp",
+        "schema": 1
+      }
     },
     {
       "name": "Onmanuel-Btw_09",
@@ -2478,7 +2486,15 @@ window.RDA_DATA = {
       "rdaJollyAvailable": false,
       "rdaJollyUsedAt": null,
       "quarterBonus": 0,
-      "rankingBase": 212.62
+      "rankingBase": 212.62,
+      "pilotCard": {
+        "enabled": true,
+        "number": "19",
+        "style": "chrome",
+        "color": "#0b9eae",
+        "avatar": "assets/pilot-cards/a8b99a82451029250b7431d6cce259c773bb8fc5cc013b78cf64d7a0cc46d654.webp",
+        "schema": 1
+      }
     },
     {
       "name": "illibrosnavi",
@@ -2930,7 +2946,7 @@ window.RDA_DATA = {
         "enabled": true,
         "number": "27",
         "style": "chrome",
-        "color": "#15234b",
+        "color": "#ff8000",
         "avatar": "assets/pilot-cards/86f2e442f0d9bbda63db27475f69fdb67ca4110cf7efe367590c11f9f778b74a.webp",
         "schema": 1
       }
