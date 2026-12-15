@@ -1797,7 +1797,15 @@ window.RDA_DATA = {
       "rdaJollyAvailable": false,
       "rdaJollyUsedAt": null,
       "quarterBonus": 0,
-      "rankingBase": 611.73
+      "rankingBase": 611.73,
+      "pilotCard": {
+        "enabled": true,
+        "number": "18",
+        "style": "chrome",
+        "color": "#b7f000",
+        "avatar": "assets/pilot-cards/85687e638a16c0ad9e2bd991ef96e664fe7f3e8ec56106b01f7a7df6b334b683.webp",
+        "schema": 1
+      }
     },
     {
       "name": "gallo_opc_2",
@@ -2917,7 +2925,15 @@ window.RDA_DATA = {
       "rdaJollyAvailable": false,
       "rdaJollyUsedAt": null,
       "quarterBonus": 0,
-      "rankingBase": 71.0
+      "rankingBase": 71.0,
+      "pilotCard": {
+        "enabled": true,
+        "number": "27",
+        "style": "chrome",
+        "color": "#15234b",
+        "avatar": "assets/pilot-cards/86f2e442f0d9bbda63db27475f69fdb67ca4110cf7efe367590c11f9f778b74a.webp",
+        "schema": 1
+      }
     },
     {
       "name": "danilomarika89",
