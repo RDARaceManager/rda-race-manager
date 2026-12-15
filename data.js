@@ -3268,7 +3268,15 @@ window.RDA_DATA = {
       "rdaJollyYear": 2027,
       "rdaJollyActive": false,
       "rdaJollyAvailable": false,
-      "rdaJollyUsedAt": null
+      "rdaJollyUsedAt": null,
+      "pilotCard": {
+        "enabled": true,
+        "number": "29",
+        "style": "chrome",
+        "color": "#ff8000",
+        "avatar": "assets/pilot-cards/8e9973e814eba3a7d4f2d9d82c761e809e2a25d037992e4246e25311c56d7537.webp",
+        "schema": 1
+      }
     },
     {
       "name": "alexpec83",
