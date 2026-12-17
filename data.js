@@ -2405,7 +2405,15 @@ window.RDA_DATA = {
       "rdaJollyAvailable": false,
       "rdaJollyUsedAt": null,
       "quarterBonus": 0,
-      "rankingBase": 222.92
+      "rankingBase": 222.92,
+      "pilotCard": {
+        "enabled": true,
+        "number": "23",
+        "style": "chrome",
+        "color": "#ffe600",
+        "avatar": "assets/pilot-cards/ccaa4371ee25da009d5f773cd9ffe396868fa4c043c530237cdd1e3b3bfa6d89.webp",
+        "schema": 1
+      }
     },
     {
       "name": "Svenom_21",
@@ -2459,7 +2467,15 @@ window.RDA_DATA = {
       "rdaJollyAvailable": false,
       "rdaJollyUsedAt": null,
       "quarterBonus": 0,
-      "rankingBase": 218.12
+      "rankingBase": 218.12,
+      "pilotCard": {
+        "enabled": true,
+        "number": "16",
+        "style": "chrome",
+        "color": "#32dff3",
+        "avatar": "assets/pilot-cards/000c860cdf688b6dc4d36fc775b720f8bfebd971fd9e73309b0f552b5daea768.webp",
+        "schema": 1
+      }
     },
     {
       "name": "cambridgino92",
