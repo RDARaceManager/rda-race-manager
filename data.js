@@ -2916,7 +2916,8 @@ window.RDA_DATA = {
         "style": "chrome",
         "color": "#32dff3",
         "avatar": "assets/pilot-cards/52460ebf1fb8c45296f059f4c63b1b0a0bd1f450a8a6801ce1037ca31a0ab6ce.webp",
-        "schema": 1
+        "schema": 1,
+        "title": "Cuore Sardo, Spirito Racing"
       }
     },
     {
@@ -157296,6 +157297,11 @@ window.RDA_DATA = {
       "reconstructed": true
     }
   ],
+  "pilotShowcase": {
+    "spotlight": true,
+    "grid": true,
+    "titles": true
+  },
   "raceNewsEdition": {
     "eventId": "134",
     "pages": [
