@@ -2747,7 +2747,15 @@ window.RDA_DATA = {
       "rdaJollyAvailable": false,
       "rdaJollyUsedAt": null,
       "quarterBonus": 0,
-      "rankingBase": 153.0
+      "rankingBase": 153.0,
+      "pilotCard": {
+        "enabled": true,
+        "number": "7",
+        "style": "chrome",
+        "color": "#32dff3",
+        "avatar": "assets/pilot-cards/31da3a73e7f55a9abd90fc0541271066c7f2070f7bbd16c905347b06f23e3904.webp",
+        "schema": 1
+      }
     },
     {
       "name": "ony89traccia",
