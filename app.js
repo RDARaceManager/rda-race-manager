@@ -404,6 +404,7 @@ function renderChampionships(){
   const all=publicChampionships(), selector=$('#championshipSelector');
   if(!selector)return;
   if(!all.length){
+    window.RDAPilotShowcase?.clearGrid();
     selector.innerHTML=emptyState('Nessun campionato con Round ufficiali pubblicati');
     $('#championshipTable').innerHTML=emptyState('Nessuna classifica generale disponibile');
     $('#selectedChampName').textContent='—'; $('#selectedChampMaster').textContent='—';
@@ -435,6 +436,7 @@ function renderChampionships(){
     {label:'Punti',render:r=>`<strong>${r.pts}</strong>`}
   ],'Nessun pilota classificato');
   rdaHighlightChampionshipPilot();
+  window.RDAPilotShowcase?.championship(c,D,openDriverCardById);
 }
 
 
@@ -542,6 +544,7 @@ function render(){
 
   renderCompleted();
   renderChampionships();renderCalendar();renderFlyers();setupRaceArchive();
+  window.RDAPilotShowcase?.home(D,openDriverCardById);
 }
 
 function go(view){window.RDAChristmasTheme?.refresh(view);$$('.view').forEach(v=>v.classList.toggle('active',v.dataset.view===view));$$('.nav-btn').forEach(b=>b.classList.toggle('active',b.dataset.viewTarget===view));window.scrollTo({top:0,behavior:'smooth'})}
