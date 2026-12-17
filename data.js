@@ -2324,7 +2324,15 @@ window.RDA_DATA = {
       "rdaJollyUsedAt": null,
       "rdaLatestPenaltyAt": "2026-12-07T13:32:41+00:00",
       "quarterBonus": 0,
-      "rankingBase": 239.4
+      "rankingBase": 239.4,
+      "pilotCard": {
+        "enabled": true,
+        "number": "55",
+        "style": "chrome",
+        "color": "#d6ff00",
+        "avatar": "assets/pilot-cards/564447560c1582b9632b5cfe683874b651dad04f7d32eb4592b12814ef3c5146.webp",
+        "schema": 1
+      }
     },
     {
       "name": "Squilybrio",
@@ -4457,7 +4465,15 @@ window.RDA_DATA = {
       "rdaJollyYear": 2027,
       "rdaJollyActive": false,
       "rdaJollyAvailable": false,
-      "rdaJollyUsedAt": null
+      "rdaJollyUsedAt": null,
+      "pilotCard": {
+        "enabled": true,
+        "number": "02",
+        "style": "chrome",
+        "color": "#ed1c24",
+        "avatar": "assets/pilot-cards/c85ba6e1ddaf73775130af472a88704b920f200b079a1b8433fd316117bd17b3.webp",
+        "schema": 1
+      }
     },
     {
       "name": "FrenkMpower",
