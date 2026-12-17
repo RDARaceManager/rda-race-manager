@@ -6,7 +6,7 @@
   if(!value||value.enabled!==true||!/^\d{1,3}$/.test(value.number)||!STYLES.has(value.style)||!/^#[0-9a-f]{6}$/i.test(value.color))return null;
   const normal=/^assets\/pilot-cards\/[0-9a-f]{64}\.webp$/.test(value.avatar);
   const inline=preview&&typeof value.avatar==='string'&&value.avatar.length<500000&&/^data:image\/webp;base64,[a-z0-9+/=]+$/i.test(value.avatar);
-  return normal||inline?{enabled:true,number:value.number,style:value.style,color:value.color,avatar:value.avatar}:null;
+  return normal||inline?{enabled:true,number:value.number,style:value.style,color:value.color,avatar:value.avatar,title:typeof value.title==='string'?value.title.slice(0,36):''}:null;
  }
  function statistics(driver,data){
   const canonical=data.canonicalDriverIds||{};
@@ -55,7 +55,7 @@
   number(ctx,v,872,430,v.number.length>2?175:222);
   round(ctx,64,938,832,160,20,gradient(ctx,938,160,[[0,'#122c43'],[.5,'#081421'],[1,'#15344a']]),accent,3);
   text(ctx,driver.name||'Pilota RDA',480,1044,78,silver,'center','900',790);
-  round(ctx,64,1110,832,67,12,gradient(ctx,1110,67,[[0,'#c9d6e0'],[.5,'#536675'],[1,'#dce7ed']]),'#d5e0e9',2);text(ctx,'PILOTA RDA',480,1158,39,'#102232','center','italic 900');
+  round(ctx,64,1110,832,67,12,gradient(ctx,1110,67,[[0,'#c9d6e0'],[.5,'#536675'],[1,'#dce7ed']]),'#d5e0e9',2);text(ctx,data.pilotShowcase?.titles!==false&&v.title?v.title:'PILOTA RDA',480,1158,v.title?30:39,'#102232','center','italic 900',790);
   const stats=statistics(driver,data);
   for(const [x,count,label]of [[64,stats.races,'GARE DISPUTATE'],[490,stats.championships,'CAMPIONATI']]){
    round(ctx,x,1196,406,170,16,'#0c2032',accent,2);text(ctx,count,x+203,1300,85,accent,'center','900');text(ctx,label,x+203,1344,25,'#e6f4ff','center','bold');
@@ -85,7 +85,9 @@
   const body=document.createElement('div');body.className='rda-figurina-description';const title=document.createElement('h3');title.textContent='La mia figurina';const caption=document.createElement('p');caption.textContent='Avatar e numero personale';
   const button=document.createElement('button');button.type='button';button.className='rda-figurina-open';button.textContent='Apri la mia figurina';button.onclick=()=>open(driver,data,value);body.append(title,caption,button);
   const figure=document.createElement('canvas');figure.className='rda-figurina-number';figure.width=320;figure.height=250;figure.setAttribute('role','img');figure.setAttribute('aria-label','Numero personale '+value.number);number(figure.getContext('2d'),value,276,193,value.number.length>2?150:218);
-  panel.append(avatar,body,figure);top.after(panel);
+  panel.append(avatar,body,figure);
+  if(data.pilotShowcase?.titles!==false&&value.title){const personal=document.createElement('p');personal.className='rda-figurina-personal-title';personal.textContent=value.title;panel.append(personal);}
+  top.after(panel);
  }
- window.addEventListener('pagehide',close);window.RDAPilotCard=Object.freeze({mount,draw,statistics,configuration,close});
+ window.addEventListener('pagehide',close);window.RDAPilotCard=Object.freeze({mount,draw,statistics,configuration,close,paintNumber:number});
 })();
