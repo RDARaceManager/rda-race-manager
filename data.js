@@ -2046,7 +2046,15 @@ window.RDA_DATA = {
       "rdaJollyUsedAt": null,
       "rdaLatestPenaltyAt": "2026-10-27T16:47:16+00:00",
       "quarterBonus": 0,
-      "rankingBase": 459.38
+      "rankingBase": 459.38,
+      "pilotCard": {
+        "enabled": true,
+        "number": "54",
+        "style": "chrome",
+        "color": "#3e3eff",
+        "avatar": "assets/pilot-cards/6cf264e6696ae6d1ab8883c5a32ab6e46a03908de85df6ad219b8c2bd733bcc2.webp",
+        "schema": 1
+      }
     },
     {
       "name": "forte984riso",
@@ -5711,8 +5719,8 @@ window.RDA_DATA = {
       "elo": 0,
       "ranking": 0,
       "driver_id": 248,
-      "psn": "",
-      "nicknameSecondary": "",
+      "psn": "Onofa_Chris05",
+      "nicknameSecondary": "vikingo-antonino",
       "nicknameRacing": "",
       "titles": [],
       "championshipPodiums": [],
@@ -5721,7 +5729,15 @@ window.RDA_DATA = {
       "rdaJollyYear": 2027,
       "rdaJollyActive": false,
       "rdaJollyAvailable": false,
-      "rdaJollyUsedAt": null
+      "rdaJollyUsedAt": null,
+      "pilotCard": {
+        "enabled": true,
+        "number": "5",
+        "style": "chrome",
+        "color": "#eb0214",
+        "avatar": "assets/pilot-cards/d63acd5d32f29a179f2fa432a168efd47bf8fbb61d90e7f2bd60a20328f146ae.webp",
+        "schema": 1
+      }
     },
     {
       "name": "Orzowei73",
