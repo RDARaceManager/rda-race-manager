@@ -6024,7 +6024,7 @@ window.RDA_DATA = {
       "elo": 0,
       "ranking": 0,
       "driver_id": 241,
-      "psn": "",
+      "psn": "RealKenzo94",
       "nicknameSecondary": "Kenzo",
       "nicknameRacing": "",
       "titles": [],
