@@ -1,3 +1,39 @@
+/* RDA_REMINDER_EMBEDDED_V3 */
+/* Personal reminder only. Never reserves a lobby or changes race eligibility. */
+(()=>{'use strict';let generation=0,box=null,timer=null;
+const choices=['15:00','18:00','21:00','23:00','Assente','Forse'];
+function day(){return new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Rome',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());}
+function clear(){generation++;if(timer)clearInterval(timer);timer=null;box?.remove();box=null;}
+function deadline(p){return Promise.race([p,new Promise((_,reject)=>setTimeout(()=>reject(Error('Collegamento non confermato. Riprova.')),12000))]);}
+function storage(key,value){try{if(value===undefined)return JSON.parse(localStorage.getItem(key)||'null');localStorage.setItem(key,JSON.stringify(value));return true;}catch{return null;}}
+function mount({F,db,user}){clear();const ticket=generation;let cfg=null,saving=false;
+const entry=document.getElementById('rdaBriefingEntry');if(!entry)return;
+box=document.createElement('section');box.id='rdaPersonalReminder';box.className='rda-reminder';entry.closest('.home-menu').insertAdjacentElement('beforebegin',box);
+const valid=()=>ticket===generation;let currentDay='',raceSelect,status,button,radios,records=[];
+function draw(){if(!valid())return;currentDay=day();records=(window.RDAReminderData?.()||[]).filter(r=>r.isoDate===currentDay);box.replaceChildren();
+const h=document.createElement('h3');h.textContent='🔔 La mia gara di oggi';box.append(h);
+const intro=document.createElement('p');intro.textContent=records.length?'Scegli il tuo promemoria personale.':'Nessuna gara pubblicata per oggi.';box.append(intro);if(!records.length)return;
+raceSelect=document.createElement('select');raceSelect.setAttribute('aria-label','Gara del promemoria');records.forEach((r,i)=>{const o=document.createElement('option');o.value=String(i);o.textContent=[r.championship||r.title,r.track].filter(Boolean).join(' · ');raceSelect.append(o);});box.append(raceSelect);
+const fs=document.createElement('fieldset'),legend=document.createElement('legend');legend.textContent='A che ora pensi di correre?';fs.append(legend);radios=[];
+choices.forEach(value=>{const label=document.createElement('label'),input=document.createElement('input'),text=document.createElement('span');input.type='radio';input.name='rda-personal-reminder-time';input.value=value;text.textContent=value;label.append(input,text);fs.append(label);radios.push(input);input.onchange=update;});box.append(fs);
+status=document.createElement('p');status.className='rda-reminder-status';status.setAttribute('aria-live','polite');button=document.createElement('button');button.type='button';button.onclick=save;box.append(status,button);
+const briefing=document.createElement('button');briefing.type='button';briefing.className='rda-reminder-brief';briefing.textContent='Leggi il briefing';briefing.onclick=()=>window.RDAOpenReminderBriefing?.(currentDay);box.append(briefing);
+const note=document.createElement('p');note.className='rda-reminder-note';note.textContent='Puoi correre in qualsiasi sessione, anche con Assente o Forse.';box.append(note);raceSelect.onchange=load;load();}
+function key(){const r=records[Number(raceSelect.value)];return JSON.stringify(['rda-reminder-v1',user.uid,currentDay,r.championship||r.title||'',r.track||'']);}
+function active(){return cfg?.enabled===true&&(cfg.mode==='all'||cfg.mode==='test'&&cfg.testUid===user.uid);}
+function update(){if(!valid()||!records.length)return;const value=radios.find(r=>r.checked)?.value;button.disabled=!value||saving;button.textContent=active()?'Conferma promemoria':'Salva la mia scelta';if(!value){status.textContent='Seleziona un orario, Assente o Forse.';return;}
+status.textContent=value.includes(':')?(active()?`Avviso previsto alle ${String(Number(value.slice(0,2))-1).padStart(2,'0')}:45. Tocca la notifica per aprire il briefing.`:'Avvisi automatici non ancora attivi. Per ora puoi salvare la scelta su questo dispositivo.'):'Nessun promemoria. Puoi comunque entrare e correre quando vuoi.';}
+function load(){const saved=storage(key());radios.forEach(r=>r.checked=saved?.choice===r.value);update();}
+async function save(){const value=radios.find(r=>r.checked)?.value;if(!value||saving||!valid())return;saving=true;update();const selectedKey=key(),date=currentDay,r=records[Number(raceSelect.value)];raceSelect.disabled=true;radios.forEach(r=>r.disabled=true);
+try{if(active()){if(window.Notification?.permission!=='granted')throw Error('Attiva prima le notifiche RDA su questo telefono.');const raw=new TextEncoder().encode([user.uid,date,r.championship||r.title||'',r.track||''].join('|'));const id=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',raw)),n=>n.toString(16).padStart(2,'0')).join('');await deadline(F.setDoc(F.doc(db,'rda_mobile_reminders',id),{uid:user.uid,date,choice:value,championship:String(r.championship||r.title||''),track:String(r.track||''),updatedAt:F.serverTimestamp()}));await deadline(F.getDocFromServer(F.doc(db,'rda_mobile_reminders',id))).then(s=>{if(!s.exists()||s.data().choice!==value)throw Error('Scelta non confermata dal server.');});}
+const stored=storage(selectedKey,{choice:value});if(valid())status.textContent=active()?'✓ Scelta confermata.':stored?'✓ Scelta salvata su questo dispositivo. Avviso automatico non ancora attivo.':'Impossibile salvare su questo dispositivo. Scelta non memorizzata.';
+}catch(e){if(valid())status.textContent='Promemoria non confermato: '+(e.code==='permission-denied'?'collegamento server da completare.':e.message||'riprova.');}
+finally{saving=false;if(valid()){button.disabled=false;raceSelect.disabled=false;radios.forEach(r=>r.disabled=false);}}}
+draw();timer=setInterval(()=>{if(valid()&&currentDay!==day())draw();},60000);
+deadline(F.getDocFromServer(F.doc(db,'rda_mobile_reminder_config','current'))).then(s=>{if(valid()){cfg=s.exists()?s.data():null;update();}}).catch(()=>{});
+}
+window.RDAPersonalReminder={mount,clear};})();
+
 const D=window.RDA_DATA||{};
 function rdaInstallChristmasTheme(){
   const shell=document.getElementById('rdaPrivateShell');
