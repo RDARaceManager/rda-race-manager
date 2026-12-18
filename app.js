@@ -788,6 +788,9 @@ function openRdaCommunications(){
   const ownPilotButton=el('rdaNewsMyPilot');
 
   function openNewsLanding(account){
+    const reminderDate=new URL(location.href).searchParams.get("rdaBriefingDate");
+    if(/^\d{4}-\d{2}-\d{2}$/.test(reminderDate||"")){window.RDAOpenReminderBriefing?.(reminderDate);return;}
+
     if(el('rda-race-news')?.dataset.newsAvailable==='true'){
       go('race-news');
     }else if(account.role==='ADMIN'||!openDriverCardById(account.driver_id)){
@@ -808,7 +811,7 @@ function openRdaCommunications(){
     shell.hidden=true;shell.inert=true;shell.setAttribute('aria-hidden','true');shell.style.display='none';gate.hidden=false;
   }
   function unlock(){gate.hidden=true;shell.hidden=false;shell.inert=false;shell.removeAttribute('aria-hidden');shell.style.removeProperty('display');}
-  function stop(){window.RDAMobilePush?.clear();session++;revision++;if(unsubscribe)unsubscribe();unsubscribe=null;}
+  function stop(){window.RDAMobilePush?.clear();window.RDAPersonalReminder?.clear();session++;revision++;if(unsubscribe)unsubscribe();unsubscribe=null;}
   function controls(){
     requestFields.disabled=!ready||busy;loginFields.disabled=!ready||busy;registerFields.disabled=!ready||busy;
     modeButton.disabled=!ready||busy;refresh.disabled=busy;logout.disabled=busy;
@@ -889,7 +892,7 @@ function openRdaCommunications(){
           if(isCurrent()&&!shell.hidden)openNewsLanding(account);
         };
         unlock();
-        window.RDAMobilePush?.mount({F,db,user});
+        window.RDAMobilePush?.mount({F,db,user});window.RDAPersonalReminder?.mount({F,db,user});
         if(!ownCardAttempted){
           ownCardAttempted=true;
           openNewsLanding(account);
@@ -1379,3 +1382,6 @@ setupRdaRankingEvolution();
  let ready=false;host.addEventListener('toggle',()=>{if(host.open&&!ready){ready=true;render();}});
  input.addEventListener('input',render);
 })();
+
+window.RDAReminderData=()=>Array.isArray(D.raceBriefings)?D.raceBriefings:[];
+window.RDAOpenReminderBriefing=date=>{const host=document.getElementById("rdaBriefingContent");if(host&&/^\d{4}-\d{2}-\d{2}$/.test(date)){host.dataset.selectedDate=date;renderRdaBriefing();go("race-briefing");}};
