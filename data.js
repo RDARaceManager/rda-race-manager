@@ -2387,7 +2387,15 @@ window.RDA_DATA = {
       "rdaJollyAvailable": false,
       "rdaJollyUsedAt": null,
       "quarterBonus": 0,
-      "rankingBase": 239.64
+      "rankingBase": 239.64,
+      "pilotCard": {
+        "enabled": true,
+        "number": "73",
+        "style": "chrome",
+        "color": "#a5095a",
+        "avatar": "assets/pilot-cards/2e5bde252e59c3be41fbdf69d7b359182476ff5e5b9227b10777f2fffe12cd9f.webp",
+        "schema": 1
+      }
     },
     {
       "name": "VanMike91",
@@ -2797,7 +2805,15 @@ window.RDA_DATA = {
       "rdaJollyAvailable": false,
       "rdaJollyUsedAt": null,
       "quarterBonus": 0,
-      "rankingBase": 158.58
+      "rankingBase": 158.58,
+      "pilotCard": {
+        "enabled": true,
+        "number": "136",
+        "style": "chrome",
+        "color": "#ffff00",
+        "avatar": "assets/pilot-cards/489f2301a5e04a847198159cb08103d701e503a106d05fcfa3b03f003552d464.webp",
+        "schema": 1
+      }
     },
     {
       "name": "giorobert",
