@@ -825,9 +825,13 @@ function openRdaCommunications(){
   let ownCardUid=null,ownCardAttempted=false;
   const ownPilotButton=el('rdaNewsMyPilot');
 
+  let pendingReminderDate=new URL(location.href).searchParams.get("rdaBriefingDate");
   function openNewsLanding(account){
-    const reminderDate=new URL(location.href).searchParams.get("rdaBriefingDate");
-    if(/^\d{4}-\d{2}-\d{2}$/.test(reminderDate||"")){window.RDAOpenReminderBriefing?.(reminderDate);return;}
+    if(/^\d{4}-\d{2}-\d{2}$/.test(pendingReminderDate||"")&&typeof window.RDAOpenReminderBriefing==='function'){
+      const date=pendingReminderDate;pendingReminderDate=null;
+      try{const clean=new URL(location.href);clean.searchParams.delete('rdaBriefingDate');history.replaceState(history.state,'',clean.href);}catch{}
+      window.RDAOpenReminderBriefing(date);return;
+    }
 
     if(el('rda-race-news')?.dataset.newsAvailable==='true'){
       go('race-news');
