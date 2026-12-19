@@ -403,7 +403,7 @@
 <link rel="stylesheet" href="pilot-showcase.css?v=1">
 <script src="pilot-showcase.js?v=1"></script>
 <script src="pilot-card.js?v=showcase-1"></script>
-<script src="app.js?v=rda-reminder-v4"></script>
+<script src="app.js?v=rda-news-open-v1"></script>
 <script src="car-card.js?v=gt7-1"></script>
 <script>
 
@@ -414,7 +414,7 @@
   const race = races.reduce((latest, item) => !latest || item.isoDate > latest.isoDate ||
     (item.isoDate === latest.isoDate && Number(item.eventId) > Number(latest.eventId)) ? item : latest, null);
   const edition = data.raceNewsEdition;
-  const available = !!race && edition?.eventId === String(race.eventId) &&
+  const available = typeof edition?.eventId === 'string' && /^\d+$/.test(edition.eventId) &&
     Array.isArray(edition.pages) && edition.pages.length >= 2 &&
     edition.pages.every(page => typeof page === 'string' && /^[A-Za-z0-9+/]+={0,2}$/.test(page));
   root.dataset.newsAvailable = String(available);
