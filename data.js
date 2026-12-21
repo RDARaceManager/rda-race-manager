@@ -538,42 +538,42 @@ window.RDA_DATA = {
     {
       "pos": 4,
       "name": "brown_dsc",
-      "pts": 493
+      "pts": 496
     },
     {
       "pos": 5,
       "name": "mezzo_tabacco",
-      "pts": 471
+      "pts": 473
     },
     {
       "pos": 6,
       "name": "Izras1990",
-      "pts": 464
+      "pts": 428
     },
     {
       "pos": 7,
       "name": "Knowhere_7",
-      "pts": 385
+      "pts": 387
     },
     {
       "pos": 8,
       "name": "Twitc_Simomazz86",
-      "pts": 380
+      "pts": 382
     },
     {
       "pos": 9,
       "name": "NICOLACI1966",
-      "pts": 372
+      "pts": 373
     },
     {
       "pos": 10,
       "name": "danwolk_68",
-      "pts": 368
+      "pts": 371
     },
     {
       "pos": 11,
       "name": "gallo_opc_2",
-      "pts": 352
+      "pts": 353
     },
     {
       "pos": 12,
@@ -583,7 +583,7 @@ window.RDA_DATA = {
     {
       "pos": 13,
       "name": "PYX69",
-      "pts": 279
+      "pts": 281
     },
     {
       "pos": 14,
@@ -598,7 +598,7 @@ window.RDA_DATA = {
     {
       "pos": 16,
       "name": "luigigar89",
-      "pts": 237
+      "pts": 238
     },
     {
       "pos": 17,
@@ -608,7 +608,7 @@ window.RDA_DATA = {
     {
       "pos": 18,
       "name": "gancio-criptico",
-      "pts": 226
+      "pts": 227
     },
     {
       "pos": 19,
@@ -618,7 +618,7 @@ window.RDA_DATA = {
     {
       "pos": 20,
       "name": "Playaz-136",
-      "pts": 188
+      "pts": 189
     },
     {
       "pos": 21,
@@ -628,27 +628,27 @@ window.RDA_DATA = {
     {
       "pos": 22,
       "name": "NicolaCirotto",
-      "pts": 161
+      "pts": 162
     },
     {
       "pos": 23,
       "name": "stoccametuttu",
-      "pts": 157
+      "pts": 159
     },
     {
       "pos": 24,
-      "name": "supercucca",
+      "name": "blmta73",
       "pts": 155
     },
     {
       "pos": 25,
-      "name": "blmta73",
-      "pts": 154
+      "name": "supercucca",
+      "pts": 155
     },
     {
       "pos": 26,
       "name": "cambridgino92",
-      "pts": 147
+      "pts": 148
     },
     {
       "pos": 27,
@@ -658,12 +658,12 @@ window.RDA_DATA = {
     {
       "pos": 28,
       "name": "streetracer2701",
-      "pts": 135
+      "pts": 136
     },
     {
       "pos": 29,
       "name": "LordAki_88",
-      "pts": 131
+      "pts": 133
     },
     {
       "pos": 30,
@@ -688,22 +688,22 @@ window.RDA_DATA = {
     {
       "pos": 34,
       "name": "G-BERNA",
-      "pts": 117
+      "pts": 118
     },
     {
       "pos": 35,
       "name": "a88312alfa",
-      "pts": 114
+      "pts": 115
     },
     {
       "pos": 36,
       "name": "illibrosnavi",
-      "pts": 113
+      "pts": 114
     },
     {
       "pos": 37,
       "name": "VanMike91",
-      "pts": 108
+      "pts": 109
     },
     {
       "pos": 38,
@@ -758,7 +758,7 @@ window.RDA_DATA = {
     {
       "pos": 48,
       "name": "tony123230",
-      "pts": 35
+      "pts": 36
     },
     {
       "pos": 49,
@@ -768,17 +768,17 @@ window.RDA_DATA = {
     {
       "pos": 50,
       "name": "kakovts",
-      "pts": 32
+      "pts": 33
     },
     {
       "pos": 51,
       "name": "Squilybrio",
-      "pts": 20
+      "pts": 21
     },
     {
       "pos": 52,
       "name": "JONNYK7",
-      "pts": 18
+      "pts": 20
     },
     {
       "pos": 53,
@@ -4999,13 +4999,13 @@ window.RDA_DATA = {
       "nicknameRacing": "",
       "titles": [],
       "championshipPodiums": [],
-      "rdaLicencePoints": 9,
-      "rdaPenaltyCount": 1,
+      "rdaLicencePoints": 7,
+      "rdaPenaltyCount": 2,
       "rdaJollyYear": 2027,
       "rdaJollyActive": false,
       "rdaJollyAvailable": false,
       "rdaJollyUsedAt": null,
-      "rdaLatestPenaltyAt": "2026-11-13T11:27:01+00:00"
+      "rdaLatestPenaltyAt": "2026-12-21T19:40:48+00:00"
     },
     {
       "name": "J_F_Walker",
@@ -10398,7 +10398,7 @@ window.RDA_DATA = {
         {
           "pos": 4,
           "name": "brown_dsc",
-          "pts": 493,
+          "pts": 496,
           "races": 16,
           "wins": 0,
           "podiums": 1
@@ -10406,7 +10406,7 @@ window.RDA_DATA = {
         {
           "pos": 5,
           "name": "mezzo_tabacco",
-          "pts": 471,
+          "pts": 473,
           "races": 16,
           "wins": 0,
           "podiums": 1
@@ -10414,7 +10414,7 @@ window.RDA_DATA = {
         {
           "pos": 6,
           "name": "Izras1990",
-          "pts": 464,
+          "pts": 428,
           "races": 13,
           "wins": 0,
           "podiums": 4
@@ -10422,7 +10422,7 @@ window.RDA_DATA = {
         {
           "pos": 7,
           "name": "Knowhere_7",
-          "pts": 385,
+          "pts": 387,
           "races": 13,
           "wins": 0,
           "podiums": 1
@@ -10430,7 +10430,7 @@ window.RDA_DATA = {
         {
           "pos": 8,
           "name": "Twitc_Simomazz86",
-          "pts": 380,
+          "pts": 382,
           "races": 16,
           "wins": 1,
           "podiums": 2
@@ -10438,7 +10438,7 @@ window.RDA_DATA = {
         {
           "pos": 9,
           "name": "NICOLACI1966",
-          "pts": 372,
+          "pts": 373,
           "races": 18,
           "wins": 0,
           "podiums": 2
@@ -10446,7 +10446,7 @@ window.RDA_DATA = {
         {
           "pos": 10,
           "name": "danwolk_68",
-          "pts": 368,
+          "pts": 371,
           "races": 18,
           "wins": 0,
           "podiums": 0
@@ -10454,7 +10454,7 @@ window.RDA_DATA = {
         {
           "pos": 11,
           "name": "gallo_opc_2",
-          "pts": 352,
+          "pts": 353,
           "races": 18,
           "wins": 0,
           "podiums": 0
@@ -10470,7 +10470,7 @@ window.RDA_DATA = {
         {
           "pos": 13,
           "name": "PYX69",
-          "pts": 279,
+          "pts": 281,
           "races": 18,
           "wins": 0,
           "podiums": 0
@@ -10494,7 +10494,7 @@ window.RDA_DATA = {
         {
           "pos": 16,
           "name": "luigigar89",
-          "pts": 237,
+          "pts": 238,
           "races": 18,
           "wins": 0,
           "podiums": 0
@@ -10510,7 +10510,7 @@ window.RDA_DATA = {
         {
           "pos": 18,
           "name": "gancio-criptico",
-          "pts": 226,
+          "pts": 227,
           "races": 13,
           "wins": 0,
           "podiums": 0
@@ -10526,7 +10526,7 @@ window.RDA_DATA = {
         {
           "pos": 20,
           "name": "Playaz-136",
-          "pts": 188,
+          "pts": 189,
           "races": 17,
           "wins": 0,
           "podiums": 0
@@ -10542,7 +10542,7 @@ window.RDA_DATA = {
         {
           "pos": 22,
           "name": "NicolaCirotto",
-          "pts": 161,
+          "pts": 162,
           "races": 7,
           "wins": 0,
           "podiums": 0
@@ -10550,13 +10550,21 @@ window.RDA_DATA = {
         {
           "pos": 23,
           "name": "stoccametuttu",
-          "pts": 157,
+          "pts": 159,
           "races": 13,
           "wins": 0,
           "podiums": 0
         },
         {
           "pos": 24,
+          "name": "blmta73",
+          "pts": 155,
+          "races": 16,
+          "wins": 0,
+          "podiums": 0
+        },
+        {
+          "pos": 25,
           "name": "supercucca",
           "pts": 155,
           "races": 6,
@@ -10564,17 +10572,9 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 25,
-          "name": "blmta73",
-          "pts": 154,
-          "races": 16,
-          "wins": 0,
-          "podiums": 0
-        },
-        {
           "pos": 26,
           "name": "cambridgino92",
-          "pts": 147,
+          "pts": 148,
           "races": 17,
           "wins": 0,
           "podiums": 0
@@ -10590,7 +10590,7 @@ window.RDA_DATA = {
         {
           "pos": 28,
           "name": "streetracer2701",
-          "pts": 135,
+          "pts": 136,
           "races": 14,
           "wins": 0,
           "podiums": 0
@@ -10598,7 +10598,7 @@ window.RDA_DATA = {
         {
           "pos": 29,
           "name": "LordAki_88",
-          "pts": 131,
+          "pts": 133,
           "races": 7,
           "wins": 0,
           "podiums": 0
@@ -10638,7 +10638,7 @@ window.RDA_DATA = {
         {
           "pos": 34,
           "name": "G-BERNA",
-          "pts": 117,
+          "pts": 118,
           "races": 14,
           "wins": 0,
           "podiums": 0
@@ -10646,7 +10646,7 @@ window.RDA_DATA = {
         {
           "pos": 35,
           "name": "a88312alfa",
-          "pts": 114,
+          "pts": 115,
           "races": 16,
           "wins": 0,
           "podiums": 0
@@ -10654,7 +10654,7 @@ window.RDA_DATA = {
         {
           "pos": 36,
           "name": "illibrosnavi",
-          "pts": 113,
+          "pts": 114,
           "races": 15,
           "wins": 0,
           "podiums": 0
@@ -10662,7 +10662,7 @@ window.RDA_DATA = {
         {
           "pos": 37,
           "name": "VanMike91",
-          "pts": 108,
+          "pts": 109,
           "races": 18,
           "wins": 0,
           "podiums": 0
@@ -10750,7 +10750,7 @@ window.RDA_DATA = {
         {
           "pos": 48,
           "name": "tony123230",
-          "pts": 35,
+          "pts": 36,
           "races": 7,
           "wins": 0,
           "podiums": 0
@@ -10766,7 +10766,7 @@ window.RDA_DATA = {
         {
           "pos": 50,
           "name": "kakovts",
-          "pts": 32,
+          "pts": 33,
           "races": 15,
           "wins": 0,
           "podiums": 0
@@ -10774,7 +10774,7 @@ window.RDA_DATA = {
         {
           "pos": 51,
           "name": "Squilybrio",
-          "pts": 20,
+          "pts": 21,
           "races": 10,
           "wins": 0,
           "podiums": 0
@@ -10782,7 +10782,7 @@ window.RDA_DATA = {
         {
           "pos": 52,
           "name": "JONNYK7",
-          "pts": 18,
+          "pts": 20,
           "races": 2,
           "wins": 0,
           "podiums": 0
@@ -13249,11 +13249,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 6,
-          "name": "Izras1990",
+          "name": "Twitc_Simomazz86",
           "car": "WRX Gr.4",
           "carId": 280,
-          "session": "23:00",
-          "time": "45:08.874",
+          "session": "21:00",
+          "time": "45:09.623",
           "status": "FINITO",
           "points": 36.0,
           "rdaSeconds": 0,
@@ -13264,11 +13264,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 7,
-          "name": "Twitc_Simomazz86",
+          "name": "LordAki_88",
           "car": "WRX Gr.4",
           "carId": 280,
-          "session": "21:00",
-          "time": "45:09.623",
+          "session": "23:00",
+          "time": "45:09.689",
           "status": "FINITO",
           "points": 34.0,
           "rdaSeconds": 0,
@@ -13279,11 +13279,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 8,
-          "name": "LordAki_88",
+          "name": "mezzo_tabacco",
           "car": "WRX Gr.4",
           "carId": 280,
           "session": "23:00",
-          "time": "45:09.689",
+          "time": "45:09.809",
           "status": "FINITO",
           "points": 32.0,
           "rdaSeconds": 0,
@@ -13294,11 +13294,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 9,
-          "name": "mezzo_tabacco",
+          "name": "brown_dsc",
           "car": "WRX Gr.4",
           "carId": 280,
-          "session": "23:00",
-          "time": "45:09.809",
+          "session": "18:00",
+          "time": "45:13.076",
           "status": "FINITO",
           "points": 30.0,
           "rdaSeconds": 0,
@@ -13309,11 +13309,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 10,
-          "name": "brown_dsc",
+          "name": "Knowhere_7",
           "car": "WRX Gr.4",
           "carId": 280,
-          "session": "18:00",
-          "time": "45:13.076",
+          "session": "23:00 · Stanza 2",
+          "time": "45:17.881",
           "status": "FINITO",
           "points": 27.0,
           "rdaSeconds": 0,
@@ -13324,11 +13324,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 11,
-          "name": "Knowhere_7",
+          "name": "danwolk_68",
           "car": "WRX Gr.4",
           "carId": 280,
-          "session": "23:00 · Stanza 2",
-          "time": "45:17.881",
+          "session": "18:00",
+          "time": "45:19.787",
           "status": "FINITO",
           "points": 25.0,
           "rdaSeconds": 0,
@@ -13339,11 +13339,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 12,
-          "name": "danwolk_68",
+          "name": "stoccametuttu",
           "car": "WRX Gr.4",
           "carId": 280,
           "session": "18:00",
-          "time": "45:19.787",
+          "time": "45:20.321",
           "status": "FINITO",
           "points": 22.0,
           "rdaSeconds": 0,
@@ -13354,11 +13354,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 13,
-          "name": "stoccametuttu",
+          "name": "PYX69",
           "car": "WRX Gr.4",
           "carId": 280,
-          "session": "18:00",
-          "time": "45:20.321",
+          "session": "23:00 · Stanza 2",
+          "time": "45:25.478",
           "status": "FINITO",
           "points": 20.0,
           "rdaSeconds": 0,
@@ -13369,11 +13369,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 14,
-          "name": "PYX69",
+          "name": "JONNYK7",
           "car": "WRX Gr.4",
           "carId": 280,
-          "session": "23:00 · Stanza 2",
-          "time": "45:25.478",
+          "session": "23:00",
+          "time": "45:26.496",
           "status": "FINITO",
           "points": 18.0,
           "rdaSeconds": 0,
@@ -13384,11 +13384,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 15,
-          "name": "JONNYK7",
+          "name": "blmta73",
           "car": "WRX Gr.4",
           "carId": 280,
           "session": "23:00",
-          "time": "45:26.496",
+          "time": "45:30.194",
           "status": "FINITO",
           "points": 16.0,
           "rdaSeconds": 0,
@@ -13399,11 +13399,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 16,
-          "name": "blmta73",
+          "name": "gancio-criptico",
           "car": "WRX Gr.4",
           "carId": 280,
-          "session": "23:00",
-          "time": "45:30.194",
+          "session": "18:00",
+          "time": "45:32.707",
           "status": "FINITO",
           "points": 15.0,
           "rdaSeconds": 0,
@@ -13414,11 +13414,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 17,
-          "name": "gancio-criptico",
+          "name": "NicolaCirotto",
           "car": "WRX Gr.4",
           "carId": 280,
-          "session": "18:00",
-          "time": "45:32.707",
+          "session": "21:00",
+          "time": "45:33.883",
           "status": "FINITO",
           "points": 14.0,
           "rdaSeconds": 0,
@@ -13429,11 +13429,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 18,
-          "name": "NicolaCirotto",
+          "name": "streetracer2701",
           "car": "WRX Gr.4",
           "carId": 280,
-          "session": "21:00",
-          "time": "45:33.883",
+          "session": "23:00",
+          "time": "45:34.213",
           "status": "FINITO",
           "points": 13.0,
           "rdaSeconds": 0,
@@ -13444,11 +13444,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 19,
-          "name": "streetracer2701",
+          "name": "gallo_opc_2",
           "car": "WRX Gr.4",
           "carId": 280,
-          "session": "23:00",
-          "time": "45:34.213",
+          "session": "18:00",
+          "time": "45:35.914",
           "status": "FINITO",
           "points": 12.0,
           "rdaSeconds": 0,
@@ -13459,11 +13459,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 20,
-          "name": "gallo_opc_2",
+          "name": "luigigar89",
           "car": "WRX Gr.4",
           "carId": 280,
-          "session": "18:00",
-          "time": "45:35.914",
+          "session": "23:00 · Stanza 2",
+          "time": "45:36.883",
           "status": "FINITO",
           "points": 11.0,
           "rdaSeconds": 0,
@@ -13474,11 +13474,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 21,
-          "name": "luigigar89",
+          "name": "a88312alfa",
           "car": "WRX Gr.4",
           "carId": 280,
           "session": "23:00 · Stanza 2",
-          "time": "45:36.883",
+          "time": "45:37.319",
           "status": "FINITO",
           "points": 10.0,
           "rdaSeconds": 0,
@@ -13489,11 +13489,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 22,
-          "name": "a88312alfa",
+          "name": "NICOLACI1966",
           "car": "WRX Gr.4",
           "carId": 280,
-          "session": "23:00 · Stanza 2",
-          "time": "45:37.319",
+          "session": "18:00",
+          "time": "45:37.580",
           "status": "FINITO",
           "points": 9.0,
           "rdaSeconds": 0,
@@ -13504,11 +13504,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 23,
-          "name": "NICOLACI1966",
+          "name": "Playaz-136",
           "car": "WRX Gr.4",
           "carId": 280,
-          "session": "18:00",
-          "time": "45:37.580",
+          "session": "21:00",
+          "time": "45:41.863",
           "status": "FINITO",
           "points": 8.0,
           "rdaSeconds": 0,
@@ -13519,11 +13519,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 24,
-          "name": "Playaz-136",
+          "name": "illibrosnavi",
           "car": "WRX Gr.4",
           "carId": 280,
-          "session": "21:00",
-          "time": "45:41.863",
+          "session": "18:00",
+          "time": "45:42.808",
           "status": "FINITO",
           "points": 7.0,
           "rdaSeconds": 0,
@@ -13534,11 +13534,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 25,
-          "name": "illibrosnavi",
+          "name": "cambridgino92",
           "car": "WRX Gr.4",
           "carId": 280,
-          "session": "18:00",
-          "time": "45:42.808",
+          "session": "23:00 · Stanza 2",
+          "time": "45:43.137",
           "status": "FINITO",
           "points": 6.0,
           "rdaSeconds": 0,
@@ -13549,11 +13549,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 26,
-          "name": "cambridgino92",
+          "name": "tony123230",
           "car": "WRX Gr.4",
           "carId": 280,
-          "session": "23:00 · Stanza 2",
-          "time": "45:43.137",
+          "session": "18:00",
+          "time": "45:49.472",
           "status": "FINITO",
           "points": 5.0,
           "rdaSeconds": 0,
@@ -13564,11 +13564,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 27,
-          "name": "tony123230",
+          "name": "G-BERNA",
           "car": "WRX Gr.4",
           "carId": 280,
-          "session": "18:00",
-          "time": "45:49.472",
+          "session": "23:00",
+          "time": "45:54.896",
           "status": "FINITO",
           "points": 4.0,
           "rdaSeconds": 0,
@@ -13579,11 +13579,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 28,
-          "name": "G-BERNA",
+          "name": "Squilybrio",
           "car": "WRX Gr.4",
           "carId": 280,
           "session": "23:00",
-          "time": "45:54.896",
+          "time": "45:58.635",
           "status": "FINITO",
           "points": 3.0,
           "rdaSeconds": 0,
@@ -13594,11 +13594,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 29,
-          "name": "Squilybrio",
+          "name": "VanMike91",
           "car": "WRX Gr.4",
           "carId": 280,
-          "session": "23:00",
-          "time": "45:58.635",
+          "session": "18:00",
+          "time": "46:05.518",
           "status": "FINITO",
           "points": 2.0,
           "rdaSeconds": 0,
@@ -13609,11 +13609,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 30,
-          "name": "VanMike91",
+          "name": "kakovts",
           "car": "WRX Gr.4",
           "carId": 280,
-          "session": "18:00",
-          "time": "46:05.518",
+          "session": "23:00",
+          "time": "46:14.888",
           "status": "FINITO",
           "points": 1.0,
           "rdaSeconds": 0,
@@ -13624,21 +13624,6 @@ window.RDA_DATA = {
         },
         {
           "pos": 31,
-          "name": "kakovts",
-          "car": "WRX Gr.4",
-          "carId": 280,
-          "session": "23:00",
-          "time": "46:14.888",
-          "status": "FINITO",
-          "points": 0,
-          "rdaSeconds": 0,
-          "rdaLastPlace": false,
-          "rdaZeroRanking": false,
-          "rdaLabel": "",
-          "originalTime": ""
-        },
-        {
-          "pos": 32,
           "name": "danilomarika89",
           "car": "WRX Gr.4",
           "carId": 280,
@@ -13653,7 +13638,7 @@ window.RDA_DATA = {
           "originalTime": ""
         },
         {
-          "pos": 33,
+          "pos": 32,
           "name": "luglio88",
           "car": "WRX Gr.4",
           "carId": 280,
@@ -13668,7 +13653,7 @@ window.RDA_DATA = {
           "originalTime": ""
         },
         {
-          "pos": 34,
+          "pos": 33,
           "name": "ony89traccia",
           "car": "WRX Gr.4",
           "carId": 280,
@@ -13683,7 +13668,7 @@ window.RDA_DATA = {
           "originalTime": ""
         },
         {
-          "pos": 35,
+          "pos": 34,
           "name": "Alessin",
           "car": "WRX Gr.4",
           "carId": 280,
@@ -13698,7 +13683,7 @@ window.RDA_DATA = {
           "originalTime": ""
         },
         {
-          "pos": 36,
+          "pos": 35,
           "name": "Onmanuel-Btw_09",
           "car": "WRX Gr.4",
           "carId": 280,
@@ -13713,7 +13698,7 @@ window.RDA_DATA = {
           "originalTime": ""
         },
         {
-          "pos": 37,
+          "pos": 36,
           "name": "Pasky_Alfa",
           "car": "WRX Gr.4",
           "carId": 280,
@@ -13728,7 +13713,7 @@ window.RDA_DATA = {
           "originalTime": ""
         },
         {
-          "pos": 38,
+          "pos": 37,
           "name": "lucap1969",
           "car": "WRX Gr.4",
           "carId": 280,
@@ -13740,6 +13725,21 @@ window.RDA_DATA = {
           "rdaLastPlace": false,
           "rdaZeroRanking": false,
           "rdaLabel": "",
+          "originalTime": ""
+        },
+        {
+          "pos": 38,
+          "name": "Izras1990",
+          "car": "WRX Gr.4",
+          "carId": 280,
+          "session": "23:00",
+          "time": "45:08.874",
+          "status": "FINITO",
+          "points": 0,
+          "rdaSeconds": 0,
+          "rdaLastPlace": true,
+          "rdaZeroRanking": false,
+          "rdaLabel": "Penalità RDA Ultimo posto · −2 punti patente",
           "originalTime": ""
         },
         {
@@ -146865,6 +146865,24 @@ window.RDA_DATA = {
     }
   ],
   "rdaNews": [
+    {
+      "title": "Provvedimento disciplinare — Contatto tra piloti",
+      "date": "2026-12-21",
+      "kind": "Penalità",
+      "driver": "Izras1990 [ID 137]",
+      "championship": "RDA Finals 2026",
+      "track": "Circuit de Spa-Francorchamps",
+      "penalty": "-",
+      "license_points": "2",
+      "body": "La Direzione Gara comunica che il pilota Izras90 viene retrocesso all’ultima posizione della classifica giornaliera di gara a seguito di un contatto ai danni del pilota Alessin AGB29.\n\nDopo aver valutato l’episodio, la Direzione Gara ha ritenuto il contatto meritevole di sanzione, in quanto contrario ai principi di correttezza e rispetto sportivo in pista.\n\nPenalità assegnate\n\n- Retrocessione all’ultima posizione della classifica giornaliera di gara.\n- Assegnazione di 0 punti Ranking per la gara in oggetto.\n- Decurtazione di 2 punti dalla patente RDA.\n\nSi invitano tutti i piloti a mantenere una condotta di gara corretta e rispettosa degli avversari.\n\nCordiali saluti,\nLa Direzione Gara RDA",
+      "image": "",
+      "race_round": "15",
+      "incident_lap": "1",
+      "published": true,
+      "signature_choice": "Firma e timbro RDA",
+      "id": "1881d99bfe194dc39863247b42139b6e",
+      "updated_at": "2026-12-21T19:43:25.870151+00:00"
+    },
     {
       "title": "Esito investigazione — Contatto di gara",
       "date": "2026-12-17",
