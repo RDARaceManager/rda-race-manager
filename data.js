@@ -5205,7 +5205,15 @@ window.RDA_DATA = {
       "rdaJollyYear": 2027,
       "rdaJollyActive": false,
       "rdaJollyAvailable": false,
-      "rdaJollyUsedAt": null
+      "rdaJollyUsedAt": null,
+      "pilotCard": {
+        "enabled": true,
+        "number": "97",
+        "style": "chrome",
+        "color": "#ff8500",
+        "avatar": "assets/pilot-cards/efa219ac0ae9c15165b8f1284633151d20b8fb366cb7f811d25dcc99acce6a3a.webp",
+        "schema": 1
+      }
     },
     {
       "name": "LordAki_88",
@@ -9799,14 +9807,14 @@ window.RDA_DATA = {
   ],
   "flyers": [
     {
-      "id": "26ed3947-d767-4084-b51c-b28b9db49a39",
+      "id": "26ed3947-d767-4084-b51c-b28b9db49a39-2",
       "label": "26Ed3947 D767 4084 B51C B28B9Db49A39",
-      "image": "assets/volantino-26ed3947-d767-4084-b51c-b28b9db49a39.png"
+      "image": "assets/volantino-26ed3947-d767-4084-b51c-b28b9db49a39-2.png"
     },
     {
-      "id": "volantino-finals-2026",
-      "label": "Volantino Finals 2026",
-      "image": "assets/volantino-volantino-finals-2026.jpeg"
+      "id": "copertina-torneo-natale-2026",
+      "label": "Copertina Torneo Natale 2026",
+      "image": "assets/volantino-copertina-torneo-natale-2026.jpg"
     }
   ],
   "championships": [
