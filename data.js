@@ -562,6 +562,20 @@ window.RDA_DATA = {
     },
     {
       "pos": 39,
+      "name": "il_fabiet",
+      "car": "Swift Sport '17",
+      "carId": 407,
+      "session": "23:00",
+      "time": "24:56.693",
+      "status": "FINITO",
+      "rdaSeconds": 0,
+      "rdaLastPlace": false,
+      "rdaZeroRanking": false,
+      "rdaLabel": "",
+      "originalTime": ""
+    },
+    {
+      "pos": 40,
       "name": "illibrosnavi",
       "car": "Swift Sport '17",
       "carId": 407,
@@ -575,7 +589,7 @@ window.RDA_DATA = {
       "originalTime": ""
     },
     {
-      "pos": 40,
+      "pos": 41,
       "name": "premanugito",
       "car": "Swift Sport '17",
       "carId": 407,
@@ -589,7 +603,7 @@ window.RDA_DATA = {
       "originalTime": ""
     },
     {
-      "pos": 41,
+      "pos": 42,
       "name": "Onmanuel-Btw_09",
       "car": "Swift Sport '17",
       "carId": 407,
@@ -603,7 +617,7 @@ window.RDA_DATA = {
       "originalTime": ""
     },
     {
-      "pos": 42,
+      "pos": 43,
       "name": "MaxMossa",
       "car": "Swift Sport '17",
       "carId": 407,
@@ -785,46 +799,51 @@ window.RDA_DATA = {
     },
     {
       "pos": 34,
-      "name": "illibrosnavi",
+      "name": "il_fabiet",
       "pts": 0
     },
     {
       "pos": 35,
-      "name": "kakovts",
+      "name": "illibrosnavi",
       "pts": 0
     },
     {
       "pos": 36,
-      "name": "lamonaca72",
+      "name": "kakovts",
       "pts": 0
     },
     {
       "pos": 37,
-      "name": "MaxMossa",
+      "name": "lamonaca72",
       "pts": 0
     },
     {
       "pos": 38,
-      "name": "Onmanuel-Btw_09",
+      "name": "MaxMossa",
       "pts": 0
     },
     {
       "pos": 39,
-      "name": "premanugito",
+      "name": "Onmanuel-Btw_09",
       "pts": 0
     },
     {
       "pos": 40,
-      "name": "raffage1988",
+      "name": "premanugito",
       "pts": 0
     },
     {
       "pos": 41,
-      "name": "stoccametuttu",
+      "name": "raffage1988",
       "pts": 0
     },
     {
       "pos": 42,
+      "name": "stoccametuttu",
+      "pts": 0
+    },
+    {
+      "pos": 43,
       "name": "VanMike91",
       "pts": 0
     }
@@ -3345,6 +3364,26 @@ window.RDA_DATA = {
       "rdaJollyUsedAt": null
     },
     {
+      "name": "Aleandro9524",
+      "races": 0,
+      "wins": 0,
+      "podiums": 0,
+      "elo": 0,
+      "ranking": 0,
+      "driver_id": 256,
+      "psn": "Aleandro9524",
+      "nicknameSecondary": "F.Aleandro",
+      "nicknameRacing": "",
+      "titles": [],
+      "championshipPodiums": [],
+      "rdaLicencePoints": 10,
+      "rdaPenaltyCount": 0,
+      "rdaJollyYear": 2027,
+      "rdaJollyActive": false,
+      "rdaJollyAvailable": false,
+      "rdaJollyUsedAt": null
+    },
+    {
       "name": "aleporto1986",
       "races": 0,
       "wins": 0,
@@ -3602,6 +3641,26 @@ window.RDA_DATA = {
       "driver_id": 165,
       "psn": "",
       "nicknameSecondary": "",
+      "nicknameRacing": "",
+      "titles": [],
+      "championshipPodiums": [],
+      "rdaLicencePoints": 10,
+      "rdaPenaltyCount": 0,
+      "rdaJollyYear": 2027,
+      "rdaJollyActive": false,
+      "rdaJollyAvailable": false,
+      "rdaJollyUsedAt": null
+    },
+    {
+      "name": "asprinio77",
+      "races": 0,
+      "wins": 0,
+      "podiums": 0,
+      "elo": 0,
+      "ranking": 0,
+      "driver_id": 254,
+      "psn": "asprinio77",
+      "nicknameSecondary": "Thiago",
       "nicknameRacing": "",
       "titles": [],
       "championshipPodiums": [],
@@ -4737,6 +4796,26 @@ window.RDA_DATA = {
       "rdaJollyUsedAt": null
     },
     {
+      "name": "Gualaz",
+      "races": 0,
+      "wins": 0,
+      "podiums": 0,
+      "elo": 0,
+      "ranking": 0,
+      "driver_id": 253,
+      "psn": "Gualaz",
+      "nicknameSecondary": "Gualaz",
+      "nicknameRacing": "",
+      "titles": [],
+      "championshipPodiums": [],
+      "rdaLicencePoints": 10,
+      "rdaPenaltyCount": 0,
+      "rdaJollyYear": 2027,
+      "rdaJollyActive": false,
+      "rdaJollyAvailable": false,
+      "rdaJollyUsedAt": null
+    },
+    {
       "name": "guidojr",
       "races": 0,
       "wins": 0,
@@ -4894,6 +4973,26 @@ window.RDA_DATA = {
       "driver_id": 239,
       "psn": "IGiangy_",
       "nicknameSecondary": "IGiangy_",
+      "nicknameRacing": "",
+      "titles": [],
+      "championshipPodiums": [],
+      "rdaLicencePoints": 10,
+      "rdaPenaltyCount": 0,
+      "rdaJollyYear": 2027,
+      "rdaJollyActive": false,
+      "rdaJollyAvailable": false,
+      "rdaJollyUsedAt": null
+    },
+    {
+      "name": "il_fabiet",
+      "races": 1,
+      "wins": 0,
+      "podiums": 0,
+      "elo": 0,
+      "ranking": 0,
+      "driver_id": 257,
+      "psn": "",
+      "nicknameSecondary": "",
       "nicknameRacing": "",
       "titles": [],
       "championshipPodiums": [],
@@ -5364,6 +5463,26 @@ window.RDA_DATA = {
       "driver_id": 88,
       "psn": "",
       "nicknameSecondary": "",
+      "nicknameRacing": "",
+      "titles": [],
+      "championshipPodiums": [],
+      "rdaLicencePoints": 10,
+      "rdaPenaltyCount": 0,
+      "rdaJollyYear": 2027,
+      "rdaJollyActive": false,
+      "rdaJollyAvailable": false,
+      "rdaJollyUsedAt": null
+    },
+    {
+      "name": "Makuma0084",
+      "races": 0,
+      "wins": 0,
+      "podiums": 0,
+      "elo": 0,
+      "ranking": 0,
+      "driver_id": 255,
+      "psn": "Makuma0084",
+      "nicknameSecondary": "Mafi",
       "nicknameRacing": "",
       "titles": [],
       "championshipPodiums": [],
@@ -10061,7 +10180,7 @@ window.RDA_DATA = {
         },
         {
           "pos": 34,
-          "name": "illibrosnavi",
+          "name": "il_fabiet",
           "pts": 0,
           "races": 1,
           "wins": 0,
@@ -10069,7 +10188,7 @@ window.RDA_DATA = {
         },
         {
           "pos": 35,
-          "name": "kakovts",
+          "name": "illibrosnavi",
           "pts": 0,
           "races": 1,
           "wins": 0,
@@ -10077,7 +10196,7 @@ window.RDA_DATA = {
         },
         {
           "pos": 36,
-          "name": "lamonaca72",
+          "name": "kakovts",
           "pts": 0,
           "races": 1,
           "wins": 0,
@@ -10085,7 +10204,7 @@ window.RDA_DATA = {
         },
         {
           "pos": 37,
-          "name": "MaxMossa",
+          "name": "lamonaca72",
           "pts": 0,
           "races": 1,
           "wins": 0,
@@ -10093,7 +10212,7 @@ window.RDA_DATA = {
         },
         {
           "pos": 38,
-          "name": "Onmanuel-Btw_09",
+          "name": "MaxMossa",
           "pts": 0,
           "races": 1,
           "wins": 0,
@@ -10101,7 +10220,7 @@ window.RDA_DATA = {
         },
         {
           "pos": 39,
-          "name": "premanugito",
+          "name": "Onmanuel-Btw_09",
           "pts": 0,
           "races": 1,
           "wins": 0,
@@ -10109,7 +10228,7 @@ window.RDA_DATA = {
         },
         {
           "pos": 40,
-          "name": "raffage1988",
+          "name": "premanugito",
           "pts": 0,
           "races": 1,
           "wins": 0,
@@ -10117,7 +10236,7 @@ window.RDA_DATA = {
         },
         {
           "pos": 41,
-          "name": "stoccametuttu",
+          "name": "raffage1988",
           "pts": 0,
           "races": 1,
           "wins": 0,
@@ -10125,6 +10244,14 @@ window.RDA_DATA = {
         },
         {
           "pos": 42,
+          "name": "stoccametuttu",
+          "pts": 0,
+          "races": 1,
+          "wins": 0,
+          "podiums": 0
+        },
+        {
+          "pos": 43,
           "name": "VanMike91",
           "pts": 0,
           "races": 1,
@@ -10137,560 +10264,6 @@ window.RDA_DATA = {
         "label": "Regolamento ufficiale",
         "file": "regolamenti/regolamento-rda-torneo-di-natale.pdf"
       }
-    },
-    {
-      "id": 18,
-      "name": "RDA DECEMBER 2026",
-      "master": 0,
-      "officialRounds": 15,
-      "closed": true,
-      "standings": [
-        {
-          "pos": 1,
-          "name": "Spano19",
-          "pts": 595,
-          "races": 12,
-          "wins": 11,
-          "podiums": 12
-        },
-        {
-          "pos": 2,
-          "name": "Playaz-136",
-          "pts": 479,
-          "races": 15,
-          "wins": 0,
-          "podiums": 2
-        },
-        {
-          "pos": 3,
-          "name": "gallo_opc_2",
-          "pts": 465,
-          "races": 13,
-          "wins": 0,
-          "podiums": 5
-        },
-        {
-          "pos": 4,
-          "name": "Lisander_73",
-          "pts": 437,
-          "races": 11,
-          "wins": 0,
-          "podiums": 3
-        },
-        {
-          "pos": 5,
-          "name": "Tikitaka8422",
-          "pts": 285,
-          "races": 9,
-          "wins": 0,
-          "podiums": 0
-        },
-        {
-          "pos": 6,
-          "name": "freddo94",
-          "pts": 245,
-          "races": 10,
-          "wins": 0,
-          "podiums": 0
-        },
-        {
-          "pos": 7,
-          "name": "manuz1109",
-          "pts": 185,
-          "races": 6,
-          "wins": 0,
-          "podiums": 1
-        },
-        {
-          "pos": 8,
-          "name": "PYX69",
-          "pts": 185,
-          "races": 5,
-          "wins": 0,
-          "podiums": 3
-        },
-        {
-          "pos": 9,
-          "name": "Luca_x90ct",
-          "pts": 155,
-          "races": 6,
-          "wins": 0,
-          "podiums": 2
-        },
-        {
-          "pos": 10,
-          "name": "AT29Andrea",
-          "pts": 151,
-          "races": 6,
-          "wins": 1,
-          "podiums": 2
-        },
-        {
-          "pos": 11,
-          "name": "Onofa_Chris05",
-          "pts": 146,
-          "races": 5,
-          "wins": 0,
-          "podiums": 1
-        },
-        {
-          "pos": 12,
-          "name": "a88312alfa",
-          "pts": 136,
-          "races": 5,
-          "wins": 1,
-          "podiums": 1
-        },
-        {
-          "pos": 13,
-          "name": "MaxMossa",
-          "pts": 117,
-          "races": 4,
-          "wins": 0,
-          "podiums": 1
-        },
-        {
-          "pos": 14,
-          "name": "brown_dsc",
-          "pts": 115,
-          "races": 4,
-          "wins": 0,
-          "podiums": 1
-        },
-        {
-          "pos": 15,
-          "name": "tessuto_ancorato",
-          "pts": 112,
-          "races": 4,
-          "wins": 0,
-          "podiums": 0
-        },
-        {
-          "pos": 16,
-          "name": "NICOLACI1966",
-          "pts": 90,
-          "races": 3,
-          "wins": 0,
-          "podiums": 0
-        },
-        {
-          "pos": 17,
-          "name": "Knowhere_7",
-          "pts": 88,
-          "races": 2,
-          "wins": 0,
-          "podiums": 2
-        },
-        {
-          "pos": 18,
-          "name": "stoccametuttu",
-          "pts": 87,
-          "races": 3,
-          "wins": 0,
-          "podiums": 1
-        },
-        {
-          "pos": 19,
-          "name": "Onmanuel-Btw_09",
-          "pts": 84,
-          "races": 4,
-          "wins": 0,
-          "podiums": 0
-        },
-        {
-          "pos": 20,
-          "name": "giorobert",
-          "pts": 77,
-          "races": 2,
-          "wins": 0,
-          "podiums": 1
-        },
-        {
-          "pos": 21,
-          "name": "IGiangy_",
-          "pts": 66,
-          "races": 2,
-          "wins": 0,
-          "podiums": 0
-        },
-        {
-          "pos": 22,
-          "name": "ICIOmnt",
-          "pts": 64,
-          "races": 4,
-          "wins": 0,
-          "podiums": 0
-        },
-        {
-          "pos": 23,
-          "name": "Ivlaisdead",
-          "pts": 64,
-          "races": 4,
-          "wins": 0,
-          "podiums": 0
-        },
-        {
-          "pos": 24,
-          "name": "Donato-il-biondo",
-          "pts": 62,
-          "races": 4,
-          "wins": 0,
-          "podiums": 0
-        },
-        {
-          "pos": 25,
-          "name": "Orsetto63",
-          "pts": 62,
-          "races": 3,
-          "wins": 0,
-          "podiums": 0
-        },
-        {
-          "pos": 26,
-          "name": "premanugito",
-          "pts": 57,
-          "races": 3,
-          "wins": 0,
-          "podiums": 0
-        },
-        {
-          "pos": 27,
-          "name": "danilomarika89",
-          "pts": 55,
-          "races": 2,
-          "wins": 0,
-          "podiums": 0
-        },
-        {
-          "pos": 28,
-          "name": "Pasky_Alfa",
-          "pts": 51,
-          "races": 4,
-          "wins": 0,
-          "podiums": 0
-        },
-        {
-          "pos": 29,
-          "name": "forte984riso",
-          "pts": 50,
-          "races": 1,
-          "wins": 1,
-          "podiums": 1
-        },
-        {
-          "pos": 30,
-          "name": "Tommy_2107_TS",
-          "pts": 50,
-          "races": 1,
-          "wins": 1,
-          "podiums": 1
-        },
-        {
-          "pos": 31,
-          "name": "Vimdav",
-          "pts": 47,
-          "races": 2,
-          "wins": 0,
-          "podiums": 0
-        },
-        {
-          "pos": 32,
-          "name": "gda079",
-          "pts": 45,
-          "races": 1,
-          "wins": 0,
-          "podiums": 1
-        },
-        {
-          "pos": 33,
-          "name": "ice_Fire_77",
-          "pts": 45,
-          "races": 1,
-          "wins": 0,
-          "podiums": 1
-        },
-        {
-          "pos": 34,
-          "name": "J_F_Walker",
-          "pts": 45,
-          "races": 2,
-          "wins": 0,
-          "podiums": 1
-        },
-        {
-          "pos": 35,
-          "name": "lamonaca72",
-          "pts": 44,
-          "races": 2,
-          "wins": 0,
-          "podiums": 0
-        },
-        {
-          "pos": 36,
-          "name": "raffage1988",
-          "pts": 43,
-          "races": 1,
-          "wins": 0,
-          "podiums": 1
-        },
-        {
-          "pos": 37,
-          "name": "RealKenzo94",
-          "pts": 43,
-          "races": 3,
-          "wins": 0,
-          "podiums": 0
-        },
-        {
-          "pos": 38,
-          "name": "SpeedSparco",
-          "pts": 43,
-          "races": 1,
-          "wins": 0,
-          "podiums": 1
-        },
-        {
-          "pos": 39,
-          "name": "Aktarus1970",
-          "pts": 42,
-          "races": 5,
-          "wins": 0,
-          "podiums": 0
-        },
-        {
-          "pos": 40,
-          "name": "mbosi86",
-          "pts": 40,
-          "races": 2,
-          "wins": 0,
-          "podiums": 0
-        },
-        {
-          "pos": 41,
-          "name": "blmta73",
-          "pts": 38,
-          "races": 1,
-          "wins": 0,
-          "podiums": 0
-        },
-        {
-          "pos": 42,
-          "name": "dado1381",
-          "pts": 38,
-          "races": 2,
-          "wins": 0,
-          "podiums": 0
-        },
-        {
-          "pos": 43,
-          "name": "danwolk_68",
-          "pts": 38,
-          "races": 1,
-          "wins": 0,
-          "podiums": 0
-        },
-        {
-          "pos": 44,
-          "name": "Hrt_minotauro",
-          "pts": 36,
-          "races": 1,
-          "wins": 0,
-          "podiums": 0
-        },
-        {
-          "pos": 45,
-          "name": "ony89traccia",
-          "pts": 35,
-          "races": 4,
-          "wins": 0,
-          "podiums": 0
-        },
-        {
-          "pos": 46,
-          "name": "andrecalimero73",
-          "pts": 34,
-          "races": 1,
-          "wins": 0,
-          "podiums": 0
-        },
-        {
-          "pos": 47,
-          "name": "tony123230",
-          "pts": 34,
-          "races": 1,
-          "wins": 0,
-          "podiums": 0
-        },
-        {
-          "pos": 48,
-          "name": "MMRT_CERQUI83",
-          "pts": 32,
-          "races": 1,
-          "wins": 0,
-          "podiums": 0
-        },
-        {
-          "pos": 49,
-          "name": "VanMike91",
-          "pts": 32,
-          "races": 1,
-          "wins": 0,
-          "podiums": 0
-        },
-        {
-          "pos": 50,
-          "name": "zio_zero7",
-          "pts": 30,
-          "races": 2,
-          "wins": 0,
-          "podiums": 0
-        },
-        {
-          "pos": 51,
-          "name": "Cinciripini79",
-          "pts": 27,
-          "races": 1,
-          "wins": 0,
-          "podiums": 0
-        },
-        {
-          "pos": 52,
-          "name": "fia_nero",
-          "pts": 27,
-          "races": 1,
-          "wins": 0,
-          "podiums": 0
-        },
-        {
-          "pos": 53,
-          "name": "MikaelDubbio",
-          "pts": 22,
-          "races": 1,
-          "wins": 0,
-          "podiums": 0
-        },
-        {
-          "pos": 54,
-          "name": "JONNYK7",
-          "pts": 20,
-          "races": 1,
-          "wins": 0,
-          "podiums": 0
-        },
-        {
-          "pos": 55,
-          "name": "Twitc_Simomazz86",
-          "pts": 18,
-          "races": 1,
-          "wins": 0,
-          "podiums": 0
-        },
-        {
-          "pos": 56,
-          "name": "CMS-CESA_81",
-          "pts": 16,
-          "races": 1,
-          "wins": 0,
-          "podiums": 0
-        },
-        {
-          "pos": 57,
-          "name": "mezzo_tabacco",
-          "pts": 16,
-          "races": 1,
-          "wins": 0,
-          "podiums": 0
-        },
-        {
-          "pos": 58,
-          "name": "Luciosly",
-          "pts": 15,
-          "races": 2,
-          "wins": 0,
-          "podiums": 0
-        },
-        {
-          "pos": 59,
-          "name": "illibrosnavi",
-          "pts": 14,
-          "races": 2,
-          "wins": 0,
-          "podiums": 0
-        },
-        {
-          "pos": 60,
-          "name": "luigigar89",
-          "pts": 14,
-          "races": 1,
-          "wins": 0,
-          "podiums": 0
-        },
-        {
-          "pos": 61,
-          "name": "xxsiculo96xx",
-          "pts": 13,
-          "races": 1,
-          "wins": 0,
-          "podiums": 0
-        },
-        {
-          "pos": 62,
-          "name": "luglio88",
-          "pts": 11,
-          "races": 1,
-          "wins": 0,
-          "podiums": 0
-        },
-        {
-          "pos": 63,
-          "name": "Takaia75",
-          "pts": 7,
-          "races": 1,
-          "wins": 0,
-          "podiums": 0
-        },
-        {
-          "pos": 64,
-          "name": "AL1EN__999",
-          "pts": 2,
-          "races": 1,
-          "wins": 0,
-          "podiums": 0
-        },
-        {
-          "pos": 65,
-          "name": "Alus1978",
-          "pts": 0,
-          "races": 1,
-          "wins": 0,
-          "podiums": 0
-        },
-        {
-          "pos": 66,
-          "name": "HellBoy8408",
-          "pts": 0,
-          "races": 1,
-          "wins": 0,
-          "podiums": 0
-        },
-        {
-          "pos": 67,
-          "name": "jnior_billokillo",
-          "pts": 0,
-          "races": 1,
-          "wins": 0,
-          "podiums": 0
-        },
-        {
-          "pos": 68,
-          "name": "ninok_90",
-          "pts": 0,
-          "races": 1,
-          "wins": 0,
-          "podiums": 0
-        }
-      ],
-      "regulation": null
     },
     {
       "id": 16,
@@ -11854,6 +11427,22 @@ window.RDA_DATA = {
         },
         {
           "pos": 39,
+          "name": "il_fabiet",
+          "car": "Swift Sport '17",
+          "carId": 407,
+          "session": "23:00",
+          "time": "24:56.693",
+          "status": "FINITO",
+          "points": 0,
+          "rdaSeconds": 0,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "",
+          "originalTime": "",
+          "rankingRacePoints": 0.0
+        },
+        {
+          "pos": 40,
           "name": "illibrosnavi",
           "car": "Swift Sport '17",
           "carId": 407,
@@ -11869,7 +11458,7 @@ window.RDA_DATA = {
           "rankingRacePoints": 0.0
         },
         {
-          "pos": 40,
+          "pos": 41,
           "name": "premanugito",
           "car": "Swift Sport '17",
           "carId": 407,
@@ -11885,7 +11474,7 @@ window.RDA_DATA = {
           "rankingRacePoints": 0.0
         },
         {
-          "pos": 41,
+          "pos": 42,
           "name": "Onmanuel-Btw_09",
           "car": "Swift Sport '17",
           "carId": 407,
@@ -11901,7 +11490,7 @@ window.RDA_DATA = {
           "rankingRacePoints": 0.0
         },
         {
-          "pos": 42,
+          "pos": 43,
           "name": "MaxMossa",
           "car": "Swift Sport '17",
           "carId": 407,
@@ -73540,42 +73129,6 @@ window.RDA_DATA = {
       ]
     },
     {
-      "championshipId": 18,
-      "championship": "RDA DECEMBER 2026",
-      "master": 0,
-      "eventId": 141,
-      "title": "RDA DECEMBER 2026",
-      "date": "2026-12-20",
-      "track": "Daytona Road Course",
-      "gara": 17,
-      "rows": [
-        {
-          "pos": 1,
-          "name": "AT29Andrea",
-          "car": "TS050 - Hybrid '16",
-          "carId": 302,
-          "time": "23:45.686",
-          "car_image": "car_images/car_302.webp"
-        },
-        {
-          "pos": 2,
-          "name": "brown_dsc",
-          "car": "TS050 - Hybrid '16",
-          "carId": 302,
-          "time": "23:50.122",
-          "car_image": "car_images/car_302.webp"
-        },
-        {
-          "pos": 3,
-          "name": "MaxMossa",
-          "car": "TS050 - Hybrid '16",
-          "carId": 302,
-          "time": "23:55.467",
-          "car_image": "car_images/car_302.webp"
-        }
-      ]
-    },
-    {
       "championshipId": 16,
       "championship": "RDA FINALS 2026",
       "master": 0,
@@ -73614,31 +73167,6 @@ window.RDA_DATA = {
     }
   ],
   "finalPodiumsByChampionship": [
-    {
-      "championshipId": 18,
-      "championship": "RDA DECEMBER 2026",
-      "master": 0,
-      "rows": [
-        {
-          "pos": 1,
-          "name": "Spano19",
-          "pts": 595,
-          "wins": 11
-        },
-        {
-          "pos": 2,
-          "name": "Playaz-136",
-          "pts": 479,
-          "wins": 0
-        },
-        {
-          "pos": 3,
-          "name": "gallo_opc_2",
-          "pts": 465,
-          "wins": 0
-        }
-      ]
-    },
     {
       "championshipId": 16,
       "championship": "RDA FINALS 2026",
@@ -151452,7 +150980,7 @@ window.RDA_DATA = {
           "eventId": 143,
           "championship": "RDA Torneo di Natale",
           "round": 1,
-          "position": 42,
+          "position": 43,
           "racePoints": 0
         }
       ],
@@ -154797,7 +154325,7 @@ window.RDA_DATA = {
           "eventId": 143,
           "championship": "RDA Torneo di Natale",
           "round": 1,
-          "position": 41,
+          "position": 42,
           "racePoints": 0
         }
       ],
@@ -158612,7 +158140,7 @@ window.RDA_DATA = {
           "eventId": 143,
           "championship": "RDA Torneo di Natale",
           "round": 1,
-          "position": 39,
+          "position": 40,
           "racePoints": 0
         }
       ],
