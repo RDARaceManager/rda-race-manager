@@ -806,7 +806,7 @@ window.RDA_DATA = {
     {
       "pos": 10,
       "name": "Lisander_73",
-      "pts": 62
+      "pts": 63
     },
     {
       "pos": 11,
@@ -841,16 +841,16 @@ window.RDA_DATA = {
     {
       "pos": 17,
       "name": "gallo_opc_2",
-      "pts": 37
+      "pts": 38
     },
     {
       "pos": 18,
-      "name": "icehands1968_",
-      "pts": 36
+      "name": "tony123230",
+      "pts": 37
     },
     {
       "pos": 19,
-      "name": "tony123230",
+      "name": "icehands1968_",
       "pts": 36
     },
     {
@@ -910,17 +910,17 @@ window.RDA_DATA = {
     },
     {
       "pos": 31,
+      "name": "Squilybrio",
+      "pts": 20
+    },
+    {
+      "pos": 32,
       "name": "danilomarika89",
       "pts": 19
     },
     {
-      "pos": 32,
-      "name": "Mattiz92_14",
-      "pts": 19
-    },
-    {
       "pos": 33,
-      "name": "Squilybrio",
+      "name": "Mattiz92_14",
       "pts": 19
     },
     {
@@ -935,13 +935,13 @@ window.RDA_DATA = {
     },
     {
       "pos": 36,
-      "name": "tessuto_ancorato",
-      "pts": 14
+      "name": "BelleAbarth-FNX",
+      "pts": 13
     },
     {
       "pos": 37,
-      "name": "BelleAbarth-FNX",
-      "pts": 13
+      "name": "MikaelDubbio",
+      "pts": 12
     },
     {
       "pos": 38,
@@ -950,7 +950,7 @@ window.RDA_DATA = {
     },
     {
       "pos": 39,
-      "name": "MikaelDubbio",
+      "name": "jnior_billokillo",
       "pts": 11
     },
     {
@@ -965,23 +965,23 @@ window.RDA_DATA = {
     },
     {
       "pos": 42,
-      "name": "jnior_billokillo",
-      "pts": 10
-    },
-    {
-      "pos": 43,
       "name": "lamonaca72",
       "pts": 8
     },
     {
-      "pos": 44,
+      "pos": 43,
       "name": "ninok_90",
-      "pts": 5
+      "pts": 6
+    },
+    {
+      "pos": 44,
+      "name": "tessuto_ancorato",
+      "pts": 6
     },
     {
       "pos": 45,
       "name": "Tikitaka8422",
-      "pts": 4
+      "pts": 5
     },
     {
       "pos": 46,
@@ -1111,13 +1111,13 @@ window.RDA_DATA = {
     {
       "pos": 4,
       "name": "gallo_opc_2",
-      "elo": 663.94,
-      "ranking": 663.94,
+      "elo": 665.61,
+      "ranking": 665.61,
       "championships": 5,
       "races": 30,
       "quarterBonus": 0,
-      "rankingBase": 663.94,
-      "delta": 61.66
+      "rankingBase": 665.61,
+      "delta": 63.33
     },
     {
       "pos": 5,
@@ -1298,13 +1298,13 @@ window.RDA_DATA = {
     {
       "pos": 21,
       "name": "Squilybrio",
-      "elo": 264.91,
-      "ranking": 264.91,
+      "elo": 266.58,
+      "ranking": 266.58,
       "championships": 5,
       "races": 27,
       "quarterBonus": 0,
-      "rankingBase": 264.91,
-      "delta": 31.67
+      "rankingBase": 266.58,
+      "delta": 33.34
     },
     {
       "pos": 22,
@@ -1562,13 +1562,13 @@ window.RDA_DATA = {
     {
       "pos": 45,
       "name": "tony123230",
-      "elo": 145.21,
-      "ranking": 145.21,
+      "elo": 146.88,
+      "ranking": 146.88,
       "championships": 3,
       "races": 13,
       "quarterBonus": 0,
-      "rankingBase": 145.21,
-      "delta": 60.0
+      "rankingBase": 146.88,
+      "delta": 61.67
     },
     {
       "pos": 46,
@@ -1617,13 +1617,13 @@ window.RDA_DATA = {
     {
       "pos": 50,
       "name": "Lisander_73",
-      "elo": 103.33,
-      "ranking": 103.33,
+      "elo": 105.0,
+      "ranking": 105.0,
       "championships": 1,
       "races": 3,
       "quarterBonus": 0,
-      "rankingBase": 103.33,
-      "delta": 103.33
+      "rankingBase": 105.0,
+      "delta": 105.0
     },
     {
       "pos": 51,
@@ -1771,13 +1771,13 @@ window.RDA_DATA = {
     {
       "pos": 64,
       "name": "Tikitaka8422",
-      "elo": 6.67,
-      "ranking": 6.67,
+      "elo": 8.33,
+      "ranking": 8.33,
       "championships": 1,
       "races": 3,
       "quarterBonus": 0,
-      "rankingBase": 6.67,
-      "delta": 6.67
+      "rankingBase": 8.33,
+      "delta": 8.33
     },
     {
       "pos": 65,
@@ -2043,8 +2043,8 @@ window.RDA_DATA = {
       "races": 128,
       "wins": 1,
       "podiums": 12,
-      "elo": 663.94,
-      "ranking": 663.94,
+      "elo": 665.61,
+      "ranking": 665.61,
       "driver_id": 10,
       "psn": "gallo_opc_2",
       "nicknameSecondary": "Gallo ST",
@@ -2089,7 +2089,7 @@ window.RDA_DATA = {
       "rdaJollyAvailable": false,
       "rdaJollyUsedAt": null,
       "quarterBonus": 0,
-      "rankingBase": 663.94
+      "rankingBase": 665.61
     },
     {
       "name": "SpeedSparco",
@@ -2598,8 +2598,8 @@ window.RDA_DATA = {
       "races": 56,
       "wins": 0,
       "podiums": 0,
-      "elo": 264.91,
-      "ranking": 264.91,
+      "elo": 266.58,
+      "ranking": 266.58,
       "driver_id": 46,
       "psn": "Squilybrio",
       "nicknameSecondary": "Gabriele",
@@ -2613,7 +2613,7 @@ window.RDA_DATA = {
       "rdaJollyAvailable": false,
       "rdaJollyUsedAt": null,
       "quarterBonus": 0,
-      "rankingBase": 264.91,
+      "rankingBase": 266.58,
       "pilotCard": {
         "enabled": true,
         "number": "90",
@@ -3292,8 +3292,8 @@ window.RDA_DATA = {
       "races": 30,
       "wins": 0,
       "podiums": 0,
-      "elo": 145.21,
-      "ranking": 145.21,
+      "elo": 146.88,
+      "ranking": 146.88,
       "driver_id": 107,
       "psn": "tony123230",
       "nicknameSecondary": "A.Marongiu",
@@ -3307,7 +3307,7 @@ window.RDA_DATA = {
       "rdaJollyAvailable": false,
       "rdaJollyUsedAt": null,
       "quarterBonus": 0,
-      "rankingBase": 145.21,
+      "rankingBase": 146.88,
       "pilotCard": {
         "enabled": true,
         "number": "84",
@@ -3427,8 +3427,8 @@ window.RDA_DATA = {
       "races": 14,
       "wins": 0,
       "podiums": 3,
-      "elo": 103.33,
-      "ranking": 103.33,
+      "elo": 105.0,
+      "ranking": 105.0,
       "driver_id": 237,
       "psn": "Lisander_73",
       "nicknameSecondary": "Sandro",
@@ -3442,7 +3442,7 @@ window.RDA_DATA = {
       "rdaJollyAvailable": false,
       "rdaJollyUsedAt": null,
       "quarterBonus": 0,
-      "rankingBase": 103.33,
+      "rankingBase": 105.0,
       "pilotCard": {
         "enabled": true,
         "number": "97",
@@ -3768,8 +3768,8 @@ window.RDA_DATA = {
       "races": 12,
       "wins": 0,
       "podiums": 0,
-      "elo": 6.67,
-      "ranking": 6.67,
+      "elo": 8.33,
+      "ranking": 8.33,
       "driver_id": 238,
       "psn": "Tikitaka8422",
       "nicknameSecondary": "Blackmamba",
@@ -3783,7 +3783,7 @@ window.RDA_DATA = {
       "rdaJollyAvailable": false,
       "rdaJollyUsedAt": null,
       "quarterBonus": 0,
-      "rankingBase": 6.67
+      "rankingBase": 8.33
     },
     {
       "name": "il_fabiet",
@@ -7169,12 +7169,13 @@ window.RDA_DATA = {
       "nicknameRacing": "",
       "titles": [],
       "championshipPodiums": [],
-      "rdaLicencePoints": 10,
-      "rdaPenaltyCount": 0,
+      "rdaLicencePoints": 8,
+      "rdaPenaltyCount": 1,
       "rdaJollyYear": 2027,
       "rdaJollyActive": false,
       "rdaJollyAvailable": false,
-      "rdaJollyUsedAt": null
+      "rdaJollyUsedAt": null,
+      "rdaLatestPenaltyAt": "2026-12-24T07:35:12+00:00"
     },
     {
       "name": "testardo-cortese",
@@ -7784,13 +7785,13 @@ window.RDA_DATA = {
     {
       "pos": 4,
       "name": "gallo_opc_2",
-      "elo": 663.94,
-      "ranking": 663.94,
+      "elo": 665.61,
+      "ranking": 665.61,
       "championships": 5,
       "races": 30,
       "quarterBonus": 0,
-      "rankingBase": 663.94,
-      "delta": 61.66
+      "rankingBase": 665.61,
+      "delta": 63.33
     },
     {
       "pos": 5,
@@ -7971,13 +7972,13 @@ window.RDA_DATA = {
     {
       "pos": 21,
       "name": "Squilybrio",
-      "elo": 264.91,
-      "ranking": 264.91,
+      "elo": 266.58,
+      "ranking": 266.58,
       "championships": 5,
       "races": 27,
       "quarterBonus": 0,
-      "rankingBase": 264.91,
-      "delta": 31.67
+      "rankingBase": 266.58,
+      "delta": 33.34
     },
     {
       "pos": 22,
@@ -8235,13 +8236,13 @@ window.RDA_DATA = {
     {
       "pos": 45,
       "name": "tony123230",
-      "elo": 145.21,
-      "ranking": 145.21,
+      "elo": 146.88,
+      "ranking": 146.88,
       "championships": 3,
       "races": 13,
       "quarterBonus": 0,
-      "rankingBase": 145.21,
-      "delta": 60.0
+      "rankingBase": 146.88,
+      "delta": 61.67
     },
     {
       "pos": 46,
@@ -8290,13 +8291,13 @@ window.RDA_DATA = {
     {
       "pos": 50,
       "name": "Lisander_73",
-      "elo": 103.33,
-      "ranking": 103.33,
+      "elo": 105.0,
+      "ranking": 105.0,
       "championships": 1,
       "races": 3,
       "quarterBonus": 0,
-      "rankingBase": 103.33,
-      "delta": 103.33
+      "rankingBase": 105.0,
+      "delta": 105.0
     },
     {
       "pos": 51,
@@ -8444,13 +8445,13 @@ window.RDA_DATA = {
     {
       "pos": 64,
       "name": "Tikitaka8422",
-      "elo": 6.67,
-      "ranking": 6.67,
+      "elo": 8.33,
+      "ranking": 8.33,
       "championships": 1,
       "races": 3,
       "quarterBonus": 0,
-      "rankingBase": 6.67,
-      "delta": 6.67
+      "rankingBase": 8.33,
+      "delta": 8.33
     },
     {
       "pos": 65,
@@ -10543,7 +10544,7 @@ window.RDA_DATA = {
         {
           "pos": 10,
           "name": "Lisander_73",
-          "pts": 62,
+          "pts": 63,
           "races": 3,
           "wins": 0,
           "podiums": 0
@@ -10599,22 +10600,22 @@ window.RDA_DATA = {
         {
           "pos": 17,
           "name": "gallo_opc_2",
-          "pts": 37,
+          "pts": 38,
           "races": 3,
           "wins": 0,
           "podiums": 0
         },
         {
           "pos": 18,
-          "name": "icehands1968_",
-          "pts": 36,
+          "name": "tony123230",
+          "pts": 37,
           "races": 3,
           "wins": 0,
           "podiums": 0
         },
         {
           "pos": 19,
-          "name": "tony123230",
+          "name": "icehands1968_",
           "pts": 36,
           "races": 3,
           "wins": 0,
@@ -10710,6 +10711,14 @@ window.RDA_DATA = {
         },
         {
           "pos": 31,
+          "name": "Squilybrio",
+          "pts": 20,
+          "races": 3,
+          "wins": 0,
+          "podiums": 0
+        },
+        {
+          "pos": 32,
           "name": "danilomarika89",
           "pts": 19,
           "races": 3,
@@ -10717,18 +10726,10 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 32,
+          "pos": 33,
           "name": "Mattiz92_14",
           "pts": 19,
           "races": 2,
-          "wins": 0,
-          "podiums": 0
-        },
-        {
-          "pos": 33,
-          "name": "Squilybrio",
-          "pts": 19,
-          "races": 3,
           "wins": 0,
           "podiums": 0
         },
@@ -10750,16 +10751,16 @@ window.RDA_DATA = {
         },
         {
           "pos": 36,
-          "name": "tessuto_ancorato",
-          "pts": 14,
+          "name": "BelleAbarth-FNX",
+          "pts": 13,
           "races": 2,
           "wins": 0,
           "podiums": 0
         },
         {
           "pos": 37,
-          "name": "BelleAbarth-FNX",
-          "pts": 13,
+          "name": "MikaelDubbio",
+          "pts": 12,
           "races": 2,
           "wins": 0,
           "podiums": 0
@@ -10774,7 +10775,7 @@ window.RDA_DATA = {
         },
         {
           "pos": 39,
-          "name": "MikaelDubbio",
+          "name": "jnior_billokillo",
           "pts": 11,
           "races": 2,
           "wins": 0,
@@ -10798,14 +10799,6 @@ window.RDA_DATA = {
         },
         {
           "pos": 42,
-          "name": "jnior_billokillo",
-          "pts": 10,
-          "races": 2,
-          "wins": 0,
-          "podiums": 0
-        },
-        {
-          "pos": 43,
           "name": "lamonaca72",
           "pts": 8,
           "races": 3,
@@ -10813,17 +10806,25 @@ window.RDA_DATA = {
           "podiums": 0
         },
         {
-          "pos": 44,
+          "pos": 43,
           "name": "ninok_90",
-          "pts": 5,
+          "pts": 6,
           "races": 1,
+          "wins": 0,
+          "podiums": 0
+        },
+        {
+          "pos": 44,
+          "name": "tessuto_ancorato",
+          "pts": 6,
+          "races": 2,
           "wins": 0,
           "podiums": 0
         },
         {
           "pos": 45,
           "name": "Tikitaka8422",
-          "pts": 4,
+          "pts": 5,
           "races": 3,
           "wins": 0,
           "podiums": 0
@@ -12813,11 +12814,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 23,
-          "name": "tessuto_ancorato",
+          "name": "Lisander_73",
           "car": "Swift Sport '17",
           "carId": 407,
           "session": "21:00",
-          "time": "24:39.202",
+          "time": "24:39.746",
           "status": "FINITO",
           "points": 8.0,
           "rdaSeconds": 0,
@@ -12829,11 +12830,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 24,
-          "name": "Lisander_73",
+          "name": "Squilybrio",
           "car": "Swift Sport '17",
           "carId": 407,
-          "session": "21:00",
-          "time": "24:39.746",
+          "session": "23:00",
+          "time": "24:40.622",
           "status": "FINITO",
           "points": 7.0,
           "rdaSeconds": 0,
@@ -12845,11 +12846,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 25,
-          "name": "Squilybrio",
+          "name": "ninok_90",
           "car": "Swift Sport '17",
           "carId": 407,
-          "session": "23:00",
-          "time": "24:40.622",
+          "session": "15:00",
+          "time": "24:41.247",
           "status": "FINITO",
           "points": 6.0,
           "rdaSeconds": 0,
@@ -12861,11 +12862,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 26,
-          "name": "ninok_90",
+          "name": "Tikitaka8422",
           "car": "Swift Sport '17",
           "carId": 407,
-          "session": "15:00",
-          "time": "24:41.247",
+          "session": "21:00",
+          "time": "24:42.135",
           "status": "FINITO",
           "points": 5.0,
           "rdaSeconds": 0,
@@ -12877,11 +12878,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 27,
-          "name": "Tikitaka8422",
+          "name": "tony123230",
           "car": "Swift Sport '17",
           "carId": 407,
-          "session": "21:00",
-          "time": "24:42.135",
+          "session": "18:00",
+          "time": "24:42.167",
           "status": "FINITO",
           "points": 4.0,
           "rdaSeconds": 0,
@@ -12893,11 +12894,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 28,
-          "name": "tony123230",
+          "name": "MikaelDubbio",
           "car": "Swift Sport '17",
           "carId": 407,
-          "session": "18:00",
-          "time": "24:42.167",
+          "session": "21:00",
+          "time": "24:42.739",
           "status": "FINITO",
           "points": 3.0,
           "rdaSeconds": 0,
@@ -12909,11 +12910,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 29,
-          "name": "MikaelDubbio",
+          "name": "jnior_billokillo",
           "car": "Swift Sport '17",
           "carId": 407,
           "session": "21:00",
-          "time": "24:42.739",
+          "time": "24:43.233",
           "status": "FINITO",
           "points": 2.0,
           "rdaSeconds": 0,
@@ -12925,11 +12926,11 @@ window.RDA_DATA = {
         },
         {
           "pos": 30,
-          "name": "jnior_billokillo",
+          "name": "gallo_opc_2",
           "car": "Swift Sport '17",
           "carId": 407,
-          "session": "21:00",
-          "time": "24:43.233",
+          "session": "18:00",
+          "time": "24:43.385",
           "status": "FINITO",
           "points": 1.0,
           "rdaSeconds": 0,
@@ -12941,22 +12942,6 @@ window.RDA_DATA = {
         },
         {
           "pos": 31,
-          "name": "gallo_opc_2",
-          "car": "Swift Sport '17",
-          "carId": 407,
-          "session": "18:00",
-          "time": "24:43.385",
-          "status": "FINITO",
-          "points": 0,
-          "rdaSeconds": 0,
-          "rdaLastPlace": false,
-          "rdaZeroRanking": false,
-          "rdaLabel": "",
-          "originalTime": "",
-          "rankingRacePoints": 0.0
-        },
-        {
-          "pos": 32,
           "name": "stoccametuttu",
           "car": "Swift Sport '17",
           "carId": 407,
@@ -12972,7 +12957,7 @@ window.RDA_DATA = {
           "rankingRacePoints": 0.0
         },
         {
-          "pos": 33,
+          "pos": 32,
           "name": "lamonaca72",
           "car": "Swift Sport '17",
           "carId": 407,
@@ -12988,7 +12973,7 @@ window.RDA_DATA = {
           "rankingRacePoints": 0.0
         },
         {
-          "pos": 34,
+          "pos": 33,
           "name": "VanMike91",
           "car": "Swift Sport '17",
           "carId": 407,
@@ -13004,7 +12989,7 @@ window.RDA_DATA = {
           "rankingRacePoints": 0.0
         },
         {
-          "pos": 35,
+          "pos": 34,
           "name": "ICIOmnt",
           "car": "Swift Sport '17",
           "carId": 407,
@@ -13020,7 +13005,7 @@ window.RDA_DATA = {
           "rankingRacePoints": 0.0
         },
         {
-          "pos": 36,
+          "pos": 35,
           "name": "raffage1988",
           "car": "Swift Sport '17",
           "carId": 407,
@@ -13036,7 +13021,7 @@ window.RDA_DATA = {
           "rankingRacePoints": 0.0
         },
         {
-          "pos": 37,
+          "pos": 36,
           "name": "kakovts",
           "car": "Swift Sport '17",
           "carId": 407,
@@ -13052,7 +13037,7 @@ window.RDA_DATA = {
           "rankingRacePoints": 0.0
         },
         {
-          "pos": 38,
+          "pos": 37,
           "name": "Dom_78_furious",
           "car": "Swift Sport '17",
           "carId": 407,
@@ -13068,7 +13053,7 @@ window.RDA_DATA = {
           "rankingRacePoints": 0.0
         },
         {
-          "pos": 39,
+          "pos": 38,
           "name": "il_fabiet",
           "car": "Swift Sport '17",
           "carId": 407,
@@ -13084,7 +13069,7 @@ window.RDA_DATA = {
           "rankingRacePoints": 0.0
         },
         {
-          "pos": 40,
+          "pos": 39,
           "name": "illibrosnavi",
           "car": "Swift Sport '17",
           "carId": 407,
@@ -13097,6 +13082,22 @@ window.RDA_DATA = {
           "rdaZeroRanking": false,
           "rdaLabel": "",
           "originalTime": "",
+          "rankingRacePoints": 0.0
+        },
+        {
+          "pos": 40,
+          "name": "tessuto_ancorato",
+          "car": "Swift Sport '17",
+          "carId": 407,
+          "session": "21:00",
+          "time": "25:04.202",
+          "status": "FINITO",
+          "points": 0,
+          "rdaSeconds": 25,
+          "rdaLastPlace": false,
+          "rdaZeroRanking": false,
+          "rdaLabel": "Penalità RDA +25 sec · −2 punti patente",
+          "originalTime": "24:39.202",
           "rankingRacePoints": 0.0
         },
         {
@@ -149114,6 +149115,24 @@ window.RDA_DATA = {
   ],
   "rdaNews": [
     {
+      "title": "Provvedimento disciplinare RDA-2026-025 — Contatto tra piloti",
+      "date": "2026-12-24",
+      "kind": "Penalità",
+      "driver": "tessuto_ancorato [ID 234]",
+      "championship": "RDA Torneo di Natale",
+      "track": "Kyoto Driving Park - Miyabi",
+      "penalty": "25",
+      "license_points": "2",
+      "body": "La Direzione Gara comunica che al pilota Tessutto_ancorato viene inflitta una penalità di 25 secondi, a seguito di un contatto ai danni del pilota Lisander_73.\n\nDopo aver valutato l’episodio, la Direzione Gara ha ritenuto il contatto meritevole di sanzione, in quanto contrario ai principi di correttezza e rispetto sportivo in pista.\n\nPenalità assegnate:\n\n- 25 secondi di penalità.\n- 2 punti patente decurtati.\n\nSi invitano tutti i piloti a mantenere una condotta di gara corretta e rispettosa degli avversari.\n\nCordiali saluti,\nLa Direzione Gara RDA",
+      "image": "",
+      "race_round": "1",
+      "incident_lap": "5",
+      "published": true,
+      "signature_choice": "Firma e timbro RDA",
+      "id": "59bd9431709647cb8627bcc95b1fc7b4",
+      "updated_at": "2026-12-24T07:38:32.758153+00:00"
+    },
+    {
       "title": "Provvedimento disciplinare — Contatto tra piloti",
       "date": "2026-12-21",
       "kind": "Penalità",
@@ -151381,8 +151400,8 @@ window.RDA_DATA = {
     {
       "name": "gallo_opc_2",
       "pos": 4,
-      "rating": 663.94,
-      "delta": 61.66,
+      "rating": 665.61,
+      "delta": 63.33,
       "points": [
         {
           "kind": "race",
@@ -151816,8 +151835,8 @@ window.RDA_DATA = {
           "eventId": 143,
           "championship": "RDA Torneo di Natale",
           "round": 1,
-          "position": 31,
-          "racePoints": 0
+          "position": 30,
+          "racePoints": 1.0
         },
         {
           "kind": "race",
@@ -151838,9 +151857,9 @@ window.RDA_DATA = {
           "kind": "race",
           "g": 31,
           "date": "2026-12-23",
-          "rating": 663.94,
+          "rating": 665.61,
           "previous": 602.28,
-          "delta": 61.66,
+          "delta": 63.33,
           "qualified": true,
           "contributions": 5,
           "eventId": 145,
@@ -151851,7 +151870,7 @@ window.RDA_DATA = {
         }
       ],
       "races": 31,
-      "best": 663.94
+      "best": 665.61
     },
     {
       "name": "SpeedSparco",
@@ -156771,7 +156790,7 @@ window.RDA_DATA = {
           "eventId": 143,
           "championship": "RDA Torneo di Natale",
           "round": 1,
-          "position": 32,
+          "position": 31,
           "racePoints": 0
         },
         {
@@ -157051,7 +157070,7 @@ window.RDA_DATA = {
           "eventId": 143,
           "championship": "RDA Torneo di Natale",
           "round": 1,
-          "position": 34,
+          "position": 33,
           "racePoints": 0
         },
         {
@@ -157401,8 +157420,8 @@ window.RDA_DATA = {
     {
       "name": "Squilybrio",
       "pos": 21,
-      "rating": 264.91,
-      "delta": 31.67,
+      "rating": 266.58,
+      "delta": 33.34,
       "points": [
         {
           "kind": "race",
@@ -157776,8 +157795,8 @@ window.RDA_DATA = {
           "eventId": 143,
           "championship": "RDA Torneo di Natale",
           "round": 1,
-          "position": 25,
-          "racePoints": 6.0
+          "position": 24,
+          "racePoints": 7.0
         },
         {
           "kind": "race",
@@ -157798,9 +157817,9 @@ window.RDA_DATA = {
           "kind": "race",
           "g": 27,
           "date": "2026-12-23",
-          "rating": 264.91,
+          "rating": 266.58,
           "previous": 233.24,
-          "delta": 31.67,
+          "delta": 33.34,
           "qualified": true,
           "contributions": 5,
           "eventId": 145,
@@ -157811,7 +157830,7 @@ window.RDA_DATA = {
         }
       ],
       "races": 27,
-      "best": 264.91
+      "best": 266.58
     },
     {
       "name": "xxsiculo96xx",
@@ -160271,7 +160290,7 @@ window.RDA_DATA = {
           "eventId": 143,
           "championship": "RDA Torneo di Natale",
           "round": 1,
-          "position": 40,
+          "position": 39,
           "racePoints": 0
         }
       ],
@@ -161106,7 +161125,7 @@ window.RDA_DATA = {
           "eventId": 143,
           "championship": "RDA Torneo di Natale",
           "round": 1,
-          "position": 37,
+          "position": 36,
           "racePoints": 0
         },
         {
@@ -161371,8 +161390,8 @@ window.RDA_DATA = {
           "eventId": 143,
           "championship": "RDA Torneo di Natale",
           "round": 1,
-          "position": 30,
-          "racePoints": 1.0
+          "position": 29,
+          "racePoints": 2.0
         },
         {
           "kind": "race",
@@ -162921,8 +162940,8 @@ window.RDA_DATA = {
     {
       "name": "tony123230",
       "pos": 45,
-      "rating": 145.21,
-      "delta": 60.0,
+      "rating": 146.88,
+      "delta": 61.67,
       "points": [
         {
           "kind": "race",
@@ -163131,8 +163150,8 @@ window.RDA_DATA = {
           "eventId": 143,
           "championship": "RDA Torneo di Natale",
           "round": 1,
-          "position": 28,
-          "racePoints": 3.0
+          "position": 27,
+          "racePoints": 4.0
         },
         {
           "kind": "race",
@@ -163153,9 +163172,9 @@ window.RDA_DATA = {
           "kind": "race",
           "g": 16,
           "date": "2026-12-23",
-          "rating": 145.21,
+          "rating": 146.88,
           "previous": 85.21,
-          "delta": 60.0,
+          "delta": 61.67,
           "qualified": true,
           "contributions": 3,
           "eventId": 145,
@@ -163166,7 +163185,7 @@ window.RDA_DATA = {
         }
       ],
       "races": 16,
-      "best": 145.21
+      "best": 146.88
     },
     {
       "name": "ghostman_79",
@@ -163421,8 +163440,8 @@ window.RDA_DATA = {
           "eventId": 143,
           "championship": "RDA Torneo di Natale",
           "round": 1,
-          "position": 29,
-          "racePoints": 2.0
+          "position": 28,
+          "racePoints": 3.0
         },
         {
           "kind": "race",
@@ -163656,7 +163675,7 @@ window.RDA_DATA = {
           "eventId": 143,
           "championship": "RDA Torneo di Natale",
           "round": 1,
-          "position": 38,
+          "position": 37,
           "racePoints": 0
         }
       ],
@@ -163721,8 +163740,8 @@ window.RDA_DATA = {
     {
       "name": "Lisander_73",
       "pos": 50,
-      "rating": 103.33,
-      "delta": 103.33,
+      "rating": 105.0,
+      "delta": 105.0,
       "points": [
         {
           "kind": "race",
@@ -163736,8 +163755,8 @@ window.RDA_DATA = {
           "eventId": 143,
           "championship": "RDA Torneo di Natale",
           "round": 1,
-          "position": 24,
-          "racePoints": 7.0
+          "position": 23,
+          "racePoints": 8.0
         },
         {
           "kind": "race",
@@ -163758,9 +163777,9 @@ window.RDA_DATA = {
           "kind": "race",
           "g": 3,
           "date": "2026-12-23",
-          "rating": 103.33,
+          "rating": 105.0,
           "previous": 0.0,
-          "delta": 103.33,
+          "delta": 105.0,
           "qualified": true,
           "contributions": 1,
           "eventId": 145,
@@ -163771,7 +163790,7 @@ window.RDA_DATA = {
         }
       ],
       "races": 3,
-      "best": 103.33
+      "best": 105.0
     },
     {
       "name": "danilomarika89",
@@ -164691,7 +164710,7 @@ window.RDA_DATA = {
           "eventId": 143,
           "championship": "RDA Torneo di Natale",
           "round": 1,
-          "position": 35,
+          "position": 34,
           "racePoints": 0
         },
         {
@@ -165136,7 +165155,7 @@ window.RDA_DATA = {
           "eventId": 143,
           "championship": "RDA Torneo di Natale",
           "round": 1,
-          "position": 36,
+          "position": 35,
           "racePoints": 0
         },
         {
@@ -165311,7 +165330,7 @@ window.RDA_DATA = {
           "eventId": 143,
           "championship": "RDA Torneo di Natale",
           "round": 1,
-          "position": 33,
+          "position": 32,
           "racePoints": 0
         },
         {
@@ -165671,8 +165690,8 @@ window.RDA_DATA = {
           "eventId": 143,
           "championship": "RDA Torneo di Natale",
           "round": 1,
-          "position": 26,
-          "racePoints": 5.0
+          "position": 25,
+          "racePoints": 6.0
         }
       ],
       "races": 6,
@@ -165856,8 +165875,8 @@ window.RDA_DATA = {
     {
       "name": "Tikitaka8422",
       "pos": 64,
-      "rating": 6.67,
-      "delta": 6.67,
+      "rating": 8.33,
+      "delta": 8.33,
       "points": [
         {
           "kind": "race",
@@ -165871,8 +165890,8 @@ window.RDA_DATA = {
           "eventId": 143,
           "championship": "RDA Torneo di Natale",
           "round": 1,
-          "position": 27,
-          "racePoints": 4.0
+          "position": 26,
+          "racePoints": 5.0
         },
         {
           "kind": "race",
@@ -165893,9 +165912,9 @@ window.RDA_DATA = {
           "kind": "race",
           "g": 3,
           "date": "2026-12-23",
-          "rating": 6.67,
+          "rating": 8.33,
           "previous": 0.0,
-          "delta": 6.67,
+          "delta": 8.33,
           "qualified": true,
           "contributions": 1,
           "eventId": 145,
@@ -165906,7 +165925,7 @@ window.RDA_DATA = {
         }
       ],
       "races": 3,
-      "best": 6.67
+      "best": 8.33
     },
     {
       "name": "il_fabiet",
@@ -165926,7 +165945,7 @@ window.RDA_DATA = {
           "eventId": 143,
           "championship": "RDA Torneo di Natale",
           "round": 1,
-          "position": 39,
+          "position": 38,
           "racePoints": 0
         },
         {
