@@ -1,652 +1,652 @@
-<!doctype html>
-<html lang="it">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="theme-color" content="#050816">
-  <meta name="description" content="RDA Race Manager Web Mobile">
-  <title>RDA Race Manager</title>
-  <link rel="manifest" href="manifest.webmanifest">
-  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png?v=rda-logo-v38">
-  <link rel="icon" type="image/png" sizes="192x192" href="assets/rda-icon-192.png?v=rda-logo-v38">
-  <link rel="stylesheet" href="styles.css?v=rda-reminder-v5">
-  <link rel="stylesheet" href="car-card.css?v=podium-layout-fix-20261006">
-<style>.rda-claims{max-width:850px;margin:auto}.rda-claims-hero{position:relative;overflow:hidden;padding:35px 24px;border:1px solid #3ac8ed;border-radius:24px;background:radial-gradient(circle at 95% 0,#7c29b54d,transparent 55%),linear-gradient(130deg,#0a233b,#141a36);margin-bottom:24px;box-shadow:0 0 24px #16c8ef18}.rda-claims-symbol{font-size:55px;color:#61dafa}.rda-claims-hero h2{font-size:clamp(32px,7vw,48px);margin:12px 0}.rda-claims-hero p{line-height:1.7;color:#bacfe2}.rda-claims-panel{padding:26px!important}.rda-claims-steps p{padding:16px 0;border-bottom:1px solid #4b66834d;line-height:1.65}.rda-claims-steps b{color:#79dfef}.rda-claims-submit{display:block;text-align:center;margin-top:24px;padding:19px;border-radius:14px;background:linear-gradient(110deg,#0086ad,#7228b5);color:white;font-size:19px;font-weight:800;text-decoration:none;border:1px solid #5de5ef}.rda-claims-help{color:#a7bdd2;font-size:14px;line-height:1.7}#rdaRankingModes{background:#0c172a;border:1px solid #284660;border-radius:14px;padding:5px}
-#rdaRankingModes button{flex:1 1 135px;margin:0}
-#rdaRankingModes [aria-pressed="true"]{background:linear-gradient(110deg,#174575,#6332a4);border-color:#7b72ea;color:#fff}
-#rdaRankingPoints{padding:clamp(9px,3vw,22px)}
-#rdaRankingPoints .race-points-heading{margin:0 0 12px;font-size:1.1rem;color:#7be7f4}
-#rdaRankingPoints table{width:100%;border-collapse:separate;border-spacing:0 5px;min-width:0}
-#rdaRankingPoints th{font-size:.75rem;color:#8bdcea;text-align:left;padding:7px 9px}
-#rdaRankingPoints th:last-child,#rdaRankingPoints td:last-child{text-align:right}
-#rdaRankingPoints td{background:#132641;padding:9px;border:0}
-#rdaRankingPoints td:first-child{border-radius:8px 0 0 8px;width:2.3rem;font-weight:800;color:#86e4f2}
-#rdaRankingPoints td:nth-child(2){overflow-wrap:anywhere;font-weight:650}
-#rdaRankingPoints td:last-child{border-radius:0 8px 8px 0;white-space:nowrap}
-#rdaRankingPoints .race-points-leader td{background:#312a35}
-#rdaRankingPoints .race-points-leader td:first-child{color:#ffd376}
-#rdaRankingPoints .race-points-score{display:inline-block;background:#0b384b;color:#98f1ff;padding:4px 9px;border-radius:20px;font-weight:800;font-variant-numeric:tabular-nums}
-#rdaRankingPoints .race-points-leader .race-points-score{background:#584222;color:#ffe6a4}
-#rdaPrivateShell:has(.view[data-view="race-news"].active){align-content:start}
-</style><style id="rda-claims-required-v55">.rda-claims-steps .rda-claims-required{margin:22px 0;padding:20px;border:2px solid #f6c45b;border-left:7px solid #f6c45b;border-radius:16px;background:linear-gradient(125deg,#382b19,#18243a);box-shadow:0 0 18px #f6c45b18;color:#fff4da}.rda-claims-required-title{display:block;color:#ffda85;font-size:clamp(20px,4.8vw,26px);line-height:1.3;letter-spacing:.025em}.rda-claims-steps .rda-claims-required p{margin:14px 0 0;padding:0;border:0;line-height:1.6}.rda-claims-required strong{font-weight:800}.rda-claims-required-camera{font-size:.95em;color:#e4ecf7}</style><style>
-#rdaRaceResultModes{background:#0c172a;border:1px solid #284660;border-radius:14px;padding:5px}
-#rdaRaceResultModes button{flex:1 1 135px;margin:0}
-#rdaRaceResultModes [aria-pressed="true"]{background:linear-gradient(110deg,#174575,#6332a4);border-color:#7b72ea;color:#fff}
-#rdaRacePoints{padding:clamp(9px,3vw,22px)}
-#rdaRacePoints .race-points-heading{margin:0 0 12px;font-size:1.1rem;color:#7be7f4}
-#rdaRacePoints table{width:100%;border-collapse:separate;border-spacing:0 5px;min-width:0}
-#rdaRacePoints th{font-size:.75rem;color:#8bdcea;text-align:left;padding:7px 9px}
-#rdaRacePoints th:last-child,#rdaRacePoints td:last-child{text-align:right}
-#rdaRacePoints td{background:#132641;padding:9px;border:0}
-#rdaRacePoints td:first-child{border-radius:8px 0 0 8px;width:2.3rem;font-weight:800;color:#86e4f2}
-#rdaRacePoints td:nth-child(2){overflow-wrap:anywhere;font-weight:650}
-#rdaRacePoints td:last-child{border-radius:0 8px 8px 0;white-space:nowrap}
-#rdaRacePoints .race-points-leader td{background:#312a35}
-#rdaRacePoints .race-points-leader td:first-child{color:#ffd376}
-#rdaRacePoints .race-points-score{display:inline-block;background:#0b384b;color:#98f1ff;padding:4px 9px;border-radius:20px;font-weight:800;font-variant-numeric:tabular-nums}
-#rdaRacePoints .race-points-leader .race-points-score{background:#584222;color:#ffe6a4}
-</style>
-<link rel="stylesheet" href="rda-calendar-jolly.css?v=2">
-<link rel="stylesheet" href="rda-podium.css?v=2">
-<link rel="stylesheet" href="pilot-card.css?v=showcase-1"></head>
-<body>
-<section id="rdaAuthGate" class="rda-auth-gate" aria-labelledby="rdaAuthTitle">
-  <header class="rda-auth-brand">
-    <img src="assets/rda-mark.png?v=rda-logo-v38" alt="RDA" width="80" height="80">
-    <div><strong>RDA RACE MANAGER</strong><span>RACING DRIVERS ACADEMY</span></div>
-  </header>
-  <div class="rda-auth-card">
-    <div class="rda-auth-eyebrow"><span aria-hidden="true">◆</span> RDA MOBILE · AREA RISERVATA</div>
-    <h1 id="rdaAuthTitle">RICHIESTA <span>ACCESSO</span></h1>
-    <p id="rdaAuthIntro" class="rda-auth-intro">Compila i seguenti dati per richiedere l’accesso a RDA Mobile. Dopo l’invio, la tua richiesta sarà verificata dal team RDA.</p>
-    <p id="rdaAuthStatus" class="rda-auth-status" role="status" aria-live="polite">Preparazione dell’accesso sicuro…</p>
-    <form id="rdaAuthRequestForm" class="rda-auth-form">
-      <fieldset id="rdaAuthRequestFields" disabled>
-        <label class="rda-auth-field" for="rdaAuthEmail">Indirizzo Email
-          <input id="rdaAuthEmail" name="email" type="email" autocomplete="email" inputmode="email" autocapitalize="none" spellcheck="false" required maxlength="254" placeholder="nome@esempio.it">
-        </label>
-        <label class="rda-auth-field" for="rdaAuthPsn">PSN / ID
-          <input id="rdaAuthPsn" name="psn_id" type="text" autocomplete="username" autocapitalize="none" spellcheck="false" required maxlength="100" placeholder="Il tuo PSN / ID">
-        </label>
-        <label class="rda-auth-field" for="rdaAuthNickname">Nickname secondario
-          <input id="rdaAuthNickname" name="nickname_secondary" type="text" autocomplete="nickname" required maxlength="100" placeholder="Il tuo nickname secondario">
-        </label>
-        <label class="rda-auth-privacy" for="rdaAuthPrivacy">
-          <input id="rdaAuthPrivacy" type="checkbox" required>
-          <span>Ho letto l’Informativa Privacy RDA e prendo atto del trattamento dei dati personali necessario alla gestione del mio account e dell’accesso a RDA Mobile.</span>
-        </label>
-        <span id="rdaAuthPrivacyText" class="rda-auth-note">Informativa Privacy RDA</span>
-        <button class="rda-auth-submit" type="submit">INVIA RICHIESTA <span aria-hidden="true">→</span></button>
-        <p class="rda-auth-note">La tua richiesta sarà verificata dal team RDA.</p>
-      </fieldset>
-    </form>
-    <form id="rdaAuthLoginForm" class="rda-auth-form" hidden>
-      <fieldset id="rdaAuthLoginFields" disabled>
-        <label class="rda-auth-field" for="rdaAuthLoginEmail">Indirizzo Email
-          <input id="rdaAuthLoginEmail" name="email" type="email" autocomplete="email" inputmode="email" autocapitalize="none" spellcheck="false" required maxlength="254" placeholder="nome@esempio.it">
-        </label>
-        <button id="rdaAuthLoginSubmit" class="rda-auth-submit" type="submit">INVIA LINK DI ACCESSO <span aria-hidden="true">→</span></button>
-        <p class="rda-auth-note">Accedi con il link ricevuto via email. Nessuna password.</p>
-      </fieldset>
-    </form>
-    <div id="rdaAuthPending" class="rda-auth-pending" hidden>
-      <span class="rda-auth-pending-icon" aria-hidden="true">◷</span>
-      <p>Richiesta in attesa di approvazione RDA.</p>
-    </div>
-    <div class="rda-auth-actions">
-      <button id="rdaAuthMode" class="rda-auth-link" type="button" disabled>Hai già un’autorizzazione RDA? Accedi</button>
-      <button id="rdaAuthRefresh" class="rda-auth-link" type="button" hidden>Verifica di nuovo</button>
-      <button id="rdaAuthSignOut" class="rda-auth-link" type="button" hidden>Esci dall’account</button>
-    </div>
-    <noscript><p class="rda-auth-status">Attiva JavaScript per utilizzare l’accesso a RDA Mobile.</p></noscript>
-  </div>
-  <footer class="rda-auth-footer">PASSIONE · PERSONE · GARE</footer>
-</section>
-<div id="rdaPrivateShell" class="app-shell" hidden inert aria-hidden="true" style="display:none">
-  <header class="topbar">
-    <div class="brand">
-      <img src="assets/rda-mark.png?v=rda-logo-v38" alt="RDA" class="brand-mark">
-      <div><div class="brand-title">RDA RACE MANAGER</div><div class="brand-subtitle">RACING DRIVERS ACADEMY</div></div>
-    </div>
-    <div class="online-badge"><i></i> ONLINE</div>
-  </header>
-
-  <div id="rdaChristmasLights" hidden aria-hidden="true"></div>
-  <div id="rdaChristmasSnow" hidden aria-hidden="true"></div>
-  <div class="rda-auth-session"><button id="rdaAuthSessionExit" type="button">Esci dall’account</button></div>
-  <main class="content">
-    <section class="view active" data-view="home">
-      <div class="home-welcome home-welcome-photo panel" role="img" aria-label="Racing Drivers Academy - More Than Racing"></div>
-      <div class="home-live panel"><div><small>ULTIMA GARA UFFICIALE</small><strong id="homeRaceTitle">In attesa</strong><span id="homeRaceTrack">—</span></div><div><b id="homeRaceDate">—</b><em id="homeRaceMaster">RDA</em></div><div class="rda-snowman" id="rdaChristmasHome" role="img" aria-label="Pupazzo di neve con il cartello RDA" hidden><span aria-hidden="true">⛄</span><img src="assets/rda-mark.png?v=rda-logo-v38" alt="" width="48" height="48"></div></div>
-      <div class="home-menu">
-       <button data-go="race-news"><b><svg width="32" height="32" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-<rect x="1" y="1" width="62" height="62" rx="14" fill="#101b36" stroke="#72daf5" stroke-width="2"/>
-<path d="M13 15h34v33H17a4 4 0 0 1-4-4z" fill="#f8dce5"/>
-<path d="M47 24h5v20a4 4 0 0 1-4 4h-1z" fill="#c9759d"/>
-<text x="17" y="29" font-family="sans-serif" font-weight="900" font-size="12" fill="#80113e">RDA</text>
-<path d="M18 34h24m-24 5h10m4 0h10m-24 5h10m4 0h10" stroke="#80113e" stroke-width="2"/>
-</svg></b><strong>RDA Race News</strong><span>Sfoglia l’edizione corrente</span></button>
-       <button id="rdaBriefingEntry" class="rda-brief-home" data-go="race-briefing"><b>📋</b><strong id="rdaBriefingEntryTitle">Briefing gara</strong><span id="rdaBriefingEntryDetail">Auto, gomme e impostazioni della giornata</span></button>
-       <button data-go="rda-regulations"><b>▣</b><strong>Regolamenti RDA</strong><span>Regolamenti Gara e Generali RDA · Documenti ufficiali</span></button>
-       <button data-go="records"><b>🏁</b><strong>Best Lap</strong><span>Il miglior giro gara della giornata</span></button>
-       <button data-go="calendar"><b>📅</b><strong>Calendario</strong><span>Gare disputate e prossimi appuntamenti</span></button>
-       <button data-go="results"><b>🏁</b><strong>Risultati</strong><span>Apri ogni gara e la sua classifica</span></button>
-       <button data-go="championship"><b>🏆</b><strong>Campionati</strong><span>Classifiche generali e regolamenti</span></button>
-       <button data-go="podiums"><b>🥇</b><strong>Podi</strong><span>I protagonisti delle gare RDA</span></button>
-       <button data-go="elo"><b>⚡</b><strong>Ranking RDA</strong><span>La graduatoria ufficiale piloti</span></button>
-       <button data-go="drivers"><b>◉</b><strong>Piloti</strong><span>Archivio dei piloti pubblicati</span></button>
-       <button data-go="teams"><b>◆</b><strong>Team</strong><span>Scopri i team RDA</span></button>
-       <button data-go="flyers"><b>▤</b><strong>Volantini</strong><span>Locandine ed eventi ufficiali</span></button>
-       <button data-go="rda-news"><b>📣</b><strong>Comunicati RDA</strong><span>Notizie e comunicazioni ufficiali</span></button>
-
-<button data-go="hall-of-fame"><b>🏆</b><strong>Albo d’oro RDA</strong><span>Campioni, gare e classifiche storiche</span></button>
-       <button data-go="claims"><b>⚑</b><strong>Reclami di gara</strong><span>Segnala un episodio alla direzione gara</span></button>
-<button data-go="history"><b>ℹ</b><strong>Storia RDA</strong><span>Le origini, Francesco Pini e la community</span></button>
-      </div>
-    <div class="home-compat" hidden><span id="homeRaceDay"></span><span id="homeRaceMonth"></span><span id="homeRaceYear"></span><span id="homeRaceChamp"></span><span id="leaderChampName"></span><span id="leaderChampSub"></span><span id="leaderEloName"></span><span id="leaderEloSub"></span><span id="publishedDriverCount"></span><span id="homeOfficialRounds"></span><div id="homeResults"></div></div></section>
-
-    <section class="view rda-briefing-page" data-view="race-briefing">
-      <button type="button" class="back-btn" data-go="home">← Home</button>
-      <div class="rda-briefing-heading"><div class="eyebrow" id="rdaBriefingDay">OGGI IN PISTA</div><h2>📋 Briefing gara</h2><p>Auto e impostazioni dal regolamento della gara.</p></div>
-      <label class="rda-brief-picker">Consulta una gara <select id="rdaBriefingDate" aria-label="Data della gara"><option value="">Oggi / prossima gara</option></select></label>
-      <div id="rdaBriefingContent"></div>
-    </section>
-    <section class="view rda-rules" data-view="rda-regulations">
-      <div class="panel rda-rules-heading"><div class="eyebrow">DIREZIONE GARA · DOCUMENTI UFFICIALI</div><h2>Regolamenti RDA</h2><p>Le regole della pista e della community. Consulta la versione pubblicata prima di gareggiare.</p></div>
-      <div class="rda-rules-tabs"><button type="button" data-reg-category="Gara" aria-pressed="true">Regolamenti Gara</button><button type="button" data-reg-category="Generali RDA" aria-pressed="false">Regolamenti Generali RDA</button></div>
-      <div id="rdaRegulationsList"></div>
-    </section>
-    <section class="view" data-view="calendar">
-      <div class="section-head calendar-title"><div><div class="eyebrow">STORICO UFFICIALE RDA</div><h2>Calendario Gare</h2><p>X verde: gara disputata e ufficiale. Pallino rosso: prossimo appuntamento già programmato nel Manager.</p></div><span class="live-pill" id="calendarYearPill">2026</span></div>
-      <div class="calendar-layout">
-        <article class="calendar-panel panel">
-          <div id="rdaCalendarArtwork" hidden><img id="rdaCalendarImage" alt="" decoding="async"></div>
-          <div class="month-head"><button id="prevMonth" aria-label="Mese precedente">‹</button><strong id="monthTitle">—</strong><button id="nextMonth" aria-label="Mese successivo">›</button></div>
-          <div class="week-head"><span>LUN</span><span>MAR</span><span>MER</span><span>GIO</span><span>VEN</span><span>SAB</span><span>DOM</span></div>
-          <div class="month-grid" id="monthGrid"></div>
-          <div class="calendar-legend"><span><span class="rda-done-legend" aria-hidden="true">×</span> Gara disputata</span><span><i class="dot future"></i> Gara futura</span><span><i class="dot none"></i> Nessun evento</span></div>
-        </article>
-
-        <article class="race-detail panel" id="raceDetail">
-          <div class="detail-empty">Seleziona una data con la X verde o il pallino rosso.</div>
-        </article>
-      </div>
-      <div class="section-head"><div><div class="eyebrow">ARCHIVIO STAGIONE</div><h2>Gare disputate</h2></div></div>
-      <div class="completed-list panel" id="completedList"></div>
-    </section>
-
-    <section class="view" data-view="results">
-      <div class="section-head"><div><div class="eyebrow">🏁 RISULTATI UFFICIALI</div><h2>Archivio gare</h2><p>Scegli una gara disputata e consulta la classifica completa.</p></div><span class="status-lock" id="resultsStatus">IN ATTESA</span></div>
-      <div class="results-picker"><select id="raceResultSelect" class="race-select"></select></div>
-      <article class="panel race-context"><div><small>CAMPIONATO</small><strong id="resultChamp">—</strong></div><div><small>GARA</small><strong id="resultRace">—</strong></div><div><small>DATA</small><strong id="resultDate">—</strong></div><div><small>CIRCUITO</small><strong id="resultTrack">—</strong></div><div><small>MASTER</small><strong id="resultMaster">—</strong></div></article>
-      <div id="rdaRaceResultModes" role="group" aria-label="Vista risultati" style="display:flex;gap:8px;flex-wrap:wrap;margin:12px 0">
-        <button type="button" class="back-btn" data-race-mode="results" aria-pressed="true">Classifica giornata</button>
-        <button type="button" class="back-btn" data-race-mode="points" aria-pressed="false">Punti presi in gara</button>
-      </div>
-      <div id="rdaRaceDayResults"><div class="podium" id="podium"></div><div class="panel table-card" id="resultsTable"></div></div>
-      <div class="panel table-card" id="rdaRacePoints" hidden style="display:none"></div>
-    </section>
-
-    <section class="view" data-view="championship">
-      <div class="section-head"><div><div class="eyebrow">STAGIONI RDA</div><h2>Campionati</h2><p>Scegli un campionato per vedere la sua classifica generale.</p></div><span class="live-pill">RDA</span></div>
-      <div class="champ-selector" id="championshipSelector"></div>
-      <div class="panel champ-summary">
-        <div><span>CAMPIONATO</span><strong id="selectedChampName">—</strong></div>
-        <div><span>MASTER</span><strong id="selectedChampMaster">—</strong></div>
-        <div><span>ROUND UFFICIALI</span><strong id="officialRoundCount">0</strong></div>
-        <div><span>STATO</span><strong id="selectedChampStatus">—</strong></div>
-      </div>
-      <div class="panel progress-card"><div><span>Round ufficiali pubblicati</span><strong id="officialRoundCountMirror">0</strong></div><div class="progress"><i id="officialRoundProgress"></i></div></div>
-      <div class="champ-regulation" id="championshipRegulation"></div>
-      <div class="panel champ-races-panel"><div class="eyebrow">🏁 GARE DEL CAMPIONATO</div><div id="championshipRaces" class="champ-race-list"></div></div>
-      <div class="panel table-card" id="championshipTable"></div>
-    </section>
-
-    <section class="view" data-view="podiums">
-      <div class="sport-head"><div><div class="eyebrow">🏆 RDA PODI</div><h2>Podi ufficiali</h2><p>Ultima gara ufficiale di ogni campionato e podi finali dei campionati conclusi.</p></div><span class="live-pill">RDA</span></div>
-      <div class="pod-section-title"><div><div class="eyebrow">ULTIME GARE UFFICIALI</div><h3>Scegli il campionato</h3></div></div>
-      <div class="champ-selector" id="racePodiumSelector"></div>
-      <article class="podium-arena panel race-arena" id="racePodiumArena">
-        <div class="podium-copy"><div class="eyebrow">ULTIMA GARA UFFICIALE</div><h3 id="podiumDayTitle">Podio Gara</h3><p id="podiumDayMeta"></p></div>
-        <div class="sport-slogan">RACING<br>PASSION<br>COMMUNITY</div><div class="podium-stage" id="podiumDayFull"></div>
-      </article>
-      <div class="pod-section-title final-title"><div><div class="eyebrow">🏁 PODI CAMPIONATI</div><h3>Campionati conclusi</h3><p>I primi tre compaiono soltanto dopo CHIUDI CAMPIONATO.</p></div></div>
-      <div class="champ-selector" id="finalPodiumSelector"></div>
-      <article class="podium-arena panel champ-arena" id="finalPodiumArena">
-        <div class="podium-copy"><div class="eyebrow">🏁 CAMPIONATO CONCLUSO</div><h3 id="podiumChampTitle">Podio Campionato</h3><p id="podiumChampMeta"></p></div>
-        <div class="sport-slogan">MORE<br>THAN<br>A GAME</div><div class="podium-stage" id="podiumChampFull"></div>
-      </article>
-    </section>
-
-    <section class="view" data-view="elo">
-      <div class="section-head"><div><div class="eyebrow">RANKING PILOTI</div><h2>Ranking RDA</h2></div><span class="live-pill">LIVE</span></div>
-      <div class="panel elo-hero"><span id="eloHeroRank">—</span><div><small>Leader Ranking RDA</small><strong id="eloHeroName">In attesa</strong><p id="eloHeroText">Nessun ranking ufficiale pubblicato.</p></div></div>
-      <div id="rdaRankingModes" role="group" aria-label="Vista ranking" style="display:flex;gap:8px;flex-wrap:wrap;margin:12px 0">
-        <button type="button" class="back-btn" aria-pressed="true">Classifica Ranking</button>
-        <button type="button" class="back-btn" aria-pressed="false">Ranking preso in gara</button>
-      </div>
-      <div id="rdaRankingRace" hidden style="display:none">
-        <label for="rdaRankingRaceSelect">Scegli la gara</label>
-        <select id="rdaRankingRaceSelect"></select>
-        <div class="panel table-card" id="rdaRankingPoints"></div>
-      </div>
-      <div class="panel table-card" id="eloTable"></div>
-    </section>
-
-    <section class="view" data-view="drivers">
-      <div class="section-head"><div><div class="eyebrow">COMMUNITY</div><h2>Piloti & statistiche</h2></div></div>
-      <label class="searchbox">⌕ <input id="driverSearch" type="search" placeholder="Cerca pilota..."></label>
-      <div id="driverCards" class="driver-grid"></div>
-    </section>
-
-    <section class="view" data-view="drivercard">
-      <button class="back-btn" type="button" data-go="drivers">← Torna ai piloti</button>
-      <div id="driverIdentityCard" class="panel identity-card"></div>
-    </section>
-
-    <section class="view" data-view="teams">
-      <div class="section-head"><div><div class="eyebrow">CLASSIFICHE</div><h2>Team & costruttori</h2></div></div>
-      <div class="two-col"><div><h3>Team</h3><div id="teamTable" class="panel table-card"></div></div><div><h3>Costruttori</h3><div id="constructorTable" class="panel table-card"></div></div></div>
-    </section>
-
-    <section class="view" data-view="flyers">
-      <div class="section-head"><div><div class="eyebrow">PROGRAMMAZIONE RDA</div><h2>Volantini Ufficiali</h2><p>Archivio delle locandine ufficiali con le date dei campionati RDA.</p></div><span class="live-pill">ARCHIVIO</span></div>
-      <div id="flyerGallery" class="flyer-gallery"></div>
-    </section>
-
-    <section class="view race-best-lap-page" data-view="records">
-      <div class="section-head"><div><h2>🏁 BEST LAP GARA</h2><div class="race-best-lap-section-title">DELLA GIORNATA</div></div></div>
-      <div id="raceBestLapCards" class="race-best-lap-list"></div>
-    </section>
-
-    <section class="view" data-view="history">
-      <div class="sport-head history-title"><div><div class="eyebrow">📖 STORIA RDA</div><h2>Passione · Persone · Gare · Una grande famiglia</h2></div><span class="live-pill">MORE THAN A GAME</span></div>
-      <div class="history-cinema">
-        <aside class="panel history-road">
-          <div class="history-origin"><b>🌱 Le origini</b><small>L'idea di RDA</small></div>
-          <div class="road-item"><i></i><strong>2017–2020</strong><span>Le esperienze che precedono RDA</span></div>
-          <div class="road-item"><i></i><strong>2020</strong><span>Nasce Racetime Drivers Academy</span></div>
-          <div class="road-item"><i></i><strong>Marzo 2022</strong><span>Da GT Sport a Gran Turismo 7</span></div>
-          <div class="road-item"><i></i><strong>Oggi</strong><span>Una community sempre in pista</span></div>
-          <blockquote>“Le grandi cose nascono sempre da una passione vera.”</blockquote>
-        </aside>
-        <main class="panel history-story">
-          <div class="eyebrow gold">LE ORIGINI</div><h2>L'IDEA DI RDA</h2><h4>TUTTO È INIZIATO DA UNA PASSIONE</h4>
-          <p>Dopo precedenti esperienze come Admin in altre community di giocatori, Francesco Pini — nickname <b>icehands1968_</b> — decide di dare vita a un proprio gruppo.</p>
-          <p>Nel 2020, in pieno lockdown, nasce RDA con l’obiettivo di creare divertimento per il maggior numero possibile di giocatori, metterli in contatto e favorire nuove amicizie attraverso la passione per il motorsport e Gran Turismo.</p>
-          <div class="history-quote">“RDA non è solo un campionato. È una community costruita intorno alla stessa passione.”</div>
-          <div class="history-feature-grid"><article><b>👥</b><strong>LA COMMUNITY</strong><small>Tutto parte dalle persone</small></article><article><b>🏆</b><strong>I CAMPIONATI</strong><small>Competizione e divertimento</small></article><article><b>📈</b><strong>IL FUTURO</strong><small>Sempre più lontano</small></article></div>
-        </main>
-        <aside class="panel founder-card">
-          <div class="eyebrow gold">IL FONDATORE</div>
-          <div class="helmet-glow"><img src="assets/helmet-founder-front.jpg" alt="Casco di Francesco Pini, icehands1968_"></div>
-          <h2>FRANCESCO PINI</h2><div class="founder-nick">NICKNAME <b>icehands1968_</b></div>
-          <div class="tricolor"></div>
-          <p>Fondatore di Racetime Drivers Academy.</p>
-          <p class="helmet-note">Il suo casco personale rende omaggio alla storia del motorsport e ai suoi campioni.</p>
-          <div class="helmet-angles"><img src="assets/helmet-founder-lauda.jpg" alt="Dettaglio lato casco"><img src="assets/helmet-founder-hill.jpg" alt="Dettaglio lato casco"></div>
-          <div class="signature">Francesco Pini</div>
-        </aside>
-      </div>
-    </section>
-  <section class="view rda-claims" data-view="claims"><div class="rda-claims-hero"><div class="eyebrow">DIREZIONE GARA · RDA</div><div class="rda-claims-symbol" aria-hidden="true">⚑</div><h2>Reclami di gara</h2><p>Il rispetto in pista merita attenzione.<br>Segnala l’episodio e affidalo alla valutazione dello staff.</p></div><article class="panel rda-claims-panel"><h3>Presenta il tuo reclamo</h3><p>Indica piloti, campionato, circuito, data, sessione e giro. Descrivi con precisione l’accaduto.</p><div class="rda-claims-steps"><p><b>01 · L’episodio</b><br>Scrivi i fatti e il minuto da esaminare nel video.</p><div class="rda-claims-required" role="note" aria-label="Due video obbligatori"><strong class="rda-claims-required-title">OBBLIGATORIO · DUE VIDEO</strong><p>Per inviare il reclamo devi allegare <strong>entrambi i video dello stesso episodio</strong>.</p><p><strong>VIDEO 1</strong> — La tua vettura.<br><strong>VIDEO 2</strong> — La vettura del pilota segnalato.</p><p class="rda-claims-required-camera">Per entrambi: <strong>visuale esterna</strong> e <strong>tutti i dati della telemetria attivi</strong>.</p></div><p><b>03 · L’invio</b><br>Il sistema assegna il codice del reclamo e riunisce i video nella sua cartella dedicata.</p></div><a class="rda-claims-submit" href="https://docs.google.com/forms/d/e/1FAIpQLScAXvYo_RIgL-H_Nh_PToHpk9JHNizkzwou_j1I9YOf6vWzhg/viewform" target="_blank" rel="noopener noreferrer">Invia un reclamo →</a><p class="rda-claims-help">Il modulo si apre in una nuova scheda. Per allegare i video accedi con il tuo account Google personale. Le valutazioni sono riservate allo staff.</p></article><button data-go="home" type="button">← Torna alla Home</button></section>
-<section class="view" data-view="hall-of-fame">
-<div class="section-head"><div><div class="eyebrow">PALMARES STORICO</div><h2>Albo d’oro RDA</h2><p>Campioni, circuiti e classifiche degli eventi conclusi.</p></div></div>
-<label for="rdaHallSearch">Cerca campionato, anno o pilota</label><input id="rdaHallSearch" class="rda-hall-search" type="search" placeholder="Cerca campionato o pilota…">
-<div id="rdaHallList" class="rda-hall-list"></div><article id="rdaHallDetail" class="panel rda-hall-detail" hidden></article>
-</section>
-<section class="view" data-view="race-news"><button type="button" class="back-btn" data-go="home">← Home</button> <button id="rdaNewsMyPilot" type="button" class="back-btn" hidden>Vai alla mia scheda pilota →</button><details id="rdaNewsArchive">
-<summary>Archivio giornali · <span data-archive-count>0</span> edizioni</summary>
-<div class="rda-archive-body"><p>Le edizioni precedenti di RDA Race News, da rileggere quando vuoi.</p>
-<p>Le copie indicate come ricostruite provengono dalle bozze recuperate: classifiche e impaginazione possono differire dalle versioni pubblicate allora.</p>
-<label for="rdaNewsArchiveSearch">Cerca per data o campionato</label><input id="rdaNewsArchiveSearch" type="search" placeholder="Es. 27.11.2026 oppure ESET">
-<p data-archive-status role="status" aria-live="polite"></p><div data-archive-list></div></div></details><div id="rda-race-news">
-<style>
-#rda-race-news {color:#26141a;background:#f8dce5;font:16px/1.45 Georgia,serif;padding:clamp(14px,4vw,36px);overflow-wrap:anywhere}
-#rda-race-news [hidden]{display:none}
-#rda-race-news header,#rda-race-news footer{border-block:3px double #8b1745;padding:10px 0}
-#rda-race-news small,#rda-race-news nav,#rda-race-news label{font-family:system-ui,sans-serif}
-#rda-race-news header strong{display:block;font-size:clamp(34px,8vw,72px);line-height:1.1;letter-spacing:-.05em}
-#rda-race-news h1{font:900 italic clamp(30px,6vw,57px)/1.02 system-ui;margin:.35em 0}
-#rda-race-news h2,#rda-race-news h3{color:#80113e;margin:.7em 0 .35em}
-#rda-race-news p{margin:.4em 0 .8em}
-#rda-race-news nav{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
-#rda-race-news button{font:inherit;padding:8px 12px;border:1px solid #80113e;background:#fff0f4;color:#701036;border-radius:4px}
-#rda-race-news button[aria-pressed=true],#rda-race-news form button{background:#80113e;color:#fff}
-#rda-race-news .columns{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:22px}
-#rda-race-news .ribbon{background:#80113e;color:#fff;padding:8px 12px;font:700 13px system-ui;letter-spacing:.06em}
-#rda-race-news .podium{padding:16px;background:#3a1529;color:#ffe9f0}
-#rda-race-news table{width:100%;border-collapse:collapse;text-align:left;font-variant-numeric:tabular-nums}
-#rda-race-news td,#rda-race-news th{padding:5px;border-bottom:1px solid #bd8299}
-#rda-race-news td:last-child,#rda-race-news th:last-child{text-align:right;white-space:nowrap}
-#rda-race-news form{display:grid;gap:8px;margin:12px 0}
-#rda-race-news input,#rda-race-news textarea{display:block;width:100%;box-sizing:border-box;font:inherit;color:#26141a;background:#fff4f7;border:1px solid #a35875;border-radius:4px;padding:8px}
-#rda-race-news blockquote{margin:10px 0;padding-left:12px;border-left:3px solid #80113e;white-space:pre-wrap}
-#rda-race-news header{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
-#rda-race-news .logo{width:clamp(90px,19vw,170px);mix-blend-mode:multiply}
-#rda-race-news figure{margin:12px 0}
-#rda-race-news .photo{overflow:hidden;position:relative;border:1px solid #80113e}
-#rda-race-news .photo img{position:absolute;max-width:none;height:auto;display:block}
-#rda-race-news .track{aspect-ratio:790/260}
-#rda-race-news .track img{width:152%;left:-2.4%;top:-206%}
-#rda-race-news .winners{aspect-ratio:420/275}
-#rda-race-news .winners img{width:285%;left:-102%;top:-302%}
-#rda-race-news .decision{margin:20px 0;padding:14px;border-block:2px solid #80113e;background:#f2c5d4}
-#rda-race-news .decision{padding:0;background:#fbe9ef;border:1px solid #a55372;border-bottom:4px solid #80113e}
-#rda-race-news .decision-copy{padding:clamp(14px,3vw,24px)}
-#rda-race-news .decision h2{margin:.3em 0;font:800 clamp(23px,5vw,39px)/1.1 system-ui,sans-serif}
-#rda-race-news .decision-meta{color:#6d2944;border-bottom:1px solid #bd8299;padding-bottom:9px}
-#rda-race-news select{max-width:100%;font:inherit;margin-top:8px}
-#rda-race-news .news-results td,#rda-race-news .news-results th{padding:3px 5px}
-#rda-race-news .news-results tbody tr:nth-child(odd){background:#f3cbd8}
-#rda-race-news .news-next{align-self:start;margin-top:14px;background:#fbe9ef;border-bottom:3px solid #80113e}
-#rda-race-news .news-next-copy{padding:14px}
-#rda-race-news #news-track-overlay{position:absolute;top:12px;left:12px;max-width:75%;padding:6px 10px;background:transparent;color:#fff;font:800 16px system-ui;white-space:pre-wrap;text-shadow:0 1px 3px #000,0 0 6px #000}
-#rda-race-news #news-track-overlay.right{left:auto;right:12px;text-align:right}
-#rda-race-news #news-track-overlay:empty{display:none}
-#rda-race-news details label{display:block;margin-top:8px}
-#rda-race-news nav {display:none}
-#rda-race-news {perspective:1400px}
-#rda-race-news section {backface-visibility:hidden}
-
-#rda-race-news .news-page-end{display:flex;justify-content:flex-end;padding-top:18px}
-#rda-race-news #race-news-detail .news-page-end{justify-content:flex-start}
-#rda-race-news #race-news-front,#rda-race-news #race-news-detail,#rda-race-news #race-news-feature{background:#f8dce5;backface-visibility:hidden}
-
-#rda-race-news #race-news-front,#rda-race-news #race-news-detail,#rda-race-news #race-news-feature{position:relative}
-#rda-race-news [data-news-turn]{touch-action:none;cursor:grab;user-select:none}
-#rda-race-news [data-news-turn]:active{cursor:grabbing}
-#rda-race-news .news-flex-sheet{position:absolute;inset:0;pointer-events:none;z-index:4}
-#rda-race-news .news-flexing > :not(.news-flex-sheet){opacity:0}
-
-#rda-race-news .track{background:#80113e}
-#rda-race-news .track img{inset:0;width:100%;height:100%;object-fit:cover}
-#rda-race-news .news-results tbody tr:first-child{background:#ffdc62;font-weight:800}
-#rda-race-news .news-standings tr:first-child{background:inherit}
-</style>
-<section id="race-news-front" hidden></section>
-<section id="race-news-detail" hidden></section>
-</div></section>
-<section class="view" data-view="rda-news"><div class="section-head"><div><div class="eyebrow">LA VOCE UFFICIALE RDA</div><h2>📣 Comunicati RDA</h2></div></div><label for="rdaNewsSearch">Cerca comunicato, pilota o campionato</label><input id="rdaNewsSearch" class="rda-news-search" type="search"><div id="rdaNewsList" class="rda-news-list"></div></section>
-</main>
-
-  <nav class="bottom-nav" aria-label="Navigazione principale">
-    <button class="nav-btn active" data-view-target="home"><span>⌂</span><small>Home</small></button>
-    <button class="nav-btn" data-view-target="rda-regulations"><span>▣</span><small>Regolamenti</small></button>
-    <button class="nav-btn" data-view-target="calendar"><span>📅</span><small>Calendario</small></button>
-    <button class="nav-btn" data-view-target="results"><span>🏁</span><small>Risultati</small></button>
-    <button class="nav-btn" data-view-target="championship"><span>🏆</span><small>Campionato</small></button>
-    <button class="nav-btn" data-view-target="podiums"><span>🥇</span><small>Podi</small></button>
-    <button class="nav-btn" data-view-target="elo"><span>⚡</span><small>Ranking</small></button>
-    <button class="nav-btn" data-view-target="drivers"><span>◉</span><small>Piloti</small></button>
-    <button class="nav-btn" data-view-target="teams"><span>◆</span><small>Team</small></button>
-    <button class="nav-btn" data-view-target="flyers"><span>▤</span><small>Volantini</small></button>
-    <button class="nav-btn" data-view-target="records"><span>🏁</span><small>Best Lap</small></button>
-    <button class="nav-btn" data-view-target="rda-news"><span>📣</span><small>Comunicati</small></button>
-<button class="nav-btn" data-view-target="hall-of-fame"><span>🏆</span><small>Albo d’oro</small></button>
-    <button class="nav-btn" data-view-target="claims"><span>⚑</span><small>Reclami</small></button>
-<button class="nav-btn" data-view-target="history"><span>ℹ</span><small>Storia RDA</small></button>
-  </nav>
-  <button class="nav-reveal" id="navReveal" type="button">▲ MENU</button>
-</div>
-<dialog id="rdaRegulationViewer" aria-labelledby="rdaRegulationTitle">
-  <div class="rda-regulation-toolbar">
-    <strong id="rdaRegulationTitle">Regolamento Ufficiale</strong>
-    <button id="rdaRegulationClose" type="button" aria-label="Chiudi il regolamento e torna alla schermata precedente" autofocus><span aria-hidden="true">←</span> Indietro</button>
-  </div>
-  <div id="rdaRegulationPdf" role="region" aria-label="Pagine del Regolamento Ufficiale" tabindex="0"></div>
-</dialog>
-<script src="data.js?v=449"></script>
-
-
-<script src="rda-push.js?v=6"></script>
-<link rel="stylesheet" href="pilot-showcase.css?v=1">
-<script src="pilot-showcase.js?v=1"></script>
-<script src="pilot-card.js?v=showcase-1"></script>
-<script src="app.js?v=rda-reminder-v5"></script>
-<script src="car-card.js?v=gt7-1"></script>
-<script>
-
-(() => {
-  const root = document.getElementById('rda-race-news');
-  const data = window.RDA_DATA || {};
-  const races = (data.raceArchive || []).filter(race => race.results?.length && race.isoDate);
-  const race = races.reduce((latest, item) => !latest || item.isoDate > latest.isoDate ||
-    (item.isoDate === latest.isoDate && Number(item.eventId) > Number(latest.eventId)) ? item : latest, null);
-  const edition = data.raceNewsEdition;
-  const available = typeof edition?.eventId === 'string' && /^\d+$/.test(edition.eventId) &&
-    Array.isArray(edition.pages) && edition.pages.length >= 2 &&
-    edition.pages.every(page => typeof page === 'string' && /^[A-Za-z0-9+/]+={0,2}$/.test(page));
-  root.dataset.newsAvailable = String(available);
-  root.hidden = !available;
-  if (!available) {
-    root.replaceChildren();
-    document.querySelectorAll('[data-go="race-news"]').forEach(entry => {
-      const description=entry.querySelector(':scope > span:not(.rda-festive-decoration)');
-      if(description)description.textContent='Consulta l’archivio dei giornali';
-    });
-    return;
-  }
-  const pages = {
-    front: root.querySelector('#race-news-front'),
-    detail: root.querySelector('#race-news-detail')
-  };
-  document.querySelectorAll('[data-go="race-news"]').forEach(entry => entry.addEventListener('click', () => {
-    Object.values(pages).forEach(section => { section.hidden = section !== pages.front; });
-  }));
-    const order = [];
-    const keys = [];
-    edition.pages.forEach((encoded,index) => {
-      const key = index === 0 ? 'front' : edition.pages.length === 2 || index === 2 ? 'detail' : index === 1 ? 'feature' : index === 3 ? 'extra' : index === 4 ? 'voice' : 'edition_' + index;
-      let section = pages[key];
-      if (!section) {
-        section = document.createElement('section');
-        section.id = 'race-news-' + key;
-        pages[key] = section;
-        if (index === 1) pages.detail.before(section); else order[index-1].after(section);
-      }
-      section.hidden = index !== 0;
-      section.dataset.newsIndex = String(index);
-      const controls = document.createElement('div');controls.className = 'news-page-end';
-      const image = new Image();image.src = 'data:image/jpeg;base64,' + encoded;
-      const title = Array.isArray(edition.pageTitles) ? edition.pageTitles[index] : '';
-      image.alt = 'RDA Race News, pagina ' + (index + 1) + (typeof title === 'string' ? ': ' + title : '');
-      image.style.cssText = 'display:block;width:100%;height:auto';
-      section.replaceChildren(image,controls);order.push(section);keys.push(key);
-    });
-    order.forEach((section,index) => {
-      const controls = section.querySelector('.news-page-end');
-      for (const destination of [index-1,index+1]) {
-        if (destination < 0 || destination >= order.length) continue;
-        const button = document.createElement('button');button.type = 'button';button.dataset.newsTurn = keys[destination];controls.append(button);
-      }
-    });
-  
-  function showPage(current, next) {
-    current.hidden = true;
-    next.hidden = false;
-    next.scrollIntoView({block:'start'});
-    next.querySelector('h1, h2')?.setAttribute('tabindex','-1');
-    next.querySelector('h1, h2')?.focus({preventScroll:true});
-  }
-  root.querySelectorAll('[data-news-turn]').forEach(button => {
-    const current = button.closest('section');
-    const next = pages[button.dataset.newsTurn];
-    const forward = current.dataset.newsIndex !== undefined && next.dataset.newsIndex !== undefined ? Number(next.dataset.newsIndex) > Number(current.dataset.newsIndex) : current === pages.front || current === pages.feature && next === pages.detail;
-    button.textContent = forward ? 'Afferra e tira ←' : '→ Afferra per tornare';
-    let drag = null;
-    let ignoreClick = false;
-    const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-    const strips = 16;
-    let layers = [];
-    let settling = false;
-    function startSheet() {
-      if (layers.length || reduced.matches) return;
-      const width = current.clientWidth;
-      const height = current.clientHeight;
-      if (!width || !height) return;
-      const template = current.cloneNode(true);
-      template.removeAttribute('id');
-      template.querySelectorAll('[id]').forEach(node => node.removeAttribute('id'));
-      template.style.cssText = 'display:block;position:absolute;inset:0 auto auto 0;width:' + width + 'px;margin:0;background:#f8dce5';
-      const sheet = document.createElement('div');
-      sheet.className = 'news-flex-sheet';
-      sheet.setAttribute('aria-hidden','true');
-      sheet.inert = true;
-      for (let index = 0; index < strips; index++) {
-        const strip = document.createElement('div');
-        const left = index * width / strips;
-        strip.style.cssText = 'position:absolute;overflow:hidden;top:0;left:' + left +
-          'px;width:' + (width / strips + 1) + 'px;height:' + height +
-          'px;transform-origin:left bottom';
-        const copy = template.cloneNode(true);
-        copy.style.left = -left + 'px';
-        strip.append(copy);
-        sheet.append(strip);
-        layers.push(strip);
-      }
-      current.append(sheet);
-      current.classList.add('news-flexing');
-    }
-    function bend(progress) {
-      const width = current.clientWidth;
-      const step = width / strips;
-      const direction = forward ? 1 : -1;
-      let x = forward ? 0 : width;
-      for (let offset = 0; offset < strips; offset++) {
-        const index = forward ? offset : strips - offset - 1;
-        const fraction = (offset + .5) / strips;
-        const angle = progress * 1.55 + Math.sin(Math.PI * progress) * fraction ** 2 * .93;
-        const scale = Math.max(.025, Math.cos(angle));
-        const left = forward ? x : x - step * scale;
-        const lift = -Math.sin(angle) * fraction ** 1.5 * 72;
-        const strip = layers[index];
-        if (strip) {
-          strip.style.transform = 'translate(' + (left - index * step) + 'px,' + lift + 'px) skewY(' +
-            (-direction * Math.sin(angle) * fraction * 12) + 'deg) scaleX(' + scale + ')';
-          strip.style.filter = 'brightness(' + (1 - Math.sin(angle) * fraction * .22) + ')';
-        }
-        x += direction * step * scale;
-      }
-    }
-    function finish(progress, commit) {
-      settling = true;
-      const destination = commit ? 1 : 0;
-      if (commit && !reduced.matches) startSheet();
-      function complete() {
-        current.querySelector('.news-flex-sheet')?.remove();
-        current.classList.remove('news-flexing');
-        layers = [];
-        if (commit) showPage(current,next);
-        settling = false;
-      }
-      if (!layers.length) { complete(); return; }
-      const started = performance.now();
-      function frame(now) {
-        const t = Math.min(1,(now-started)/(commit ? 390 : 230));
-        bend(progress + (destination-progress)*(1-(1-t)**2));
-        if (t < 1) requestAnimationFrame(frame);
-        else complete();
-      }
-      requestAnimationFrame(frame);
-    }
-    button.addEventListener('pointerdown', event => {
-      if (reduced.matches || event.button !== 0 || drag || settling) return;
-      ignoreClick = false;
-      drag = {x:event.clientX, y:event.clientY, progress:0, id:event.pointerId};
-      button.setPointerCapture(event.pointerId);
-    });
-    button.addEventListener('pointermove', event => {
-      if (!drag || drag.id !== event.pointerId) return;
-      const pull = (drag.x-event.clientX) * (forward ? 1 : -1);
-      const up = Math.max(0, drag.y-event.clientY);
-      drag.progress = Math.min(1,Math.max(0,(pull + up*.35)/Math.max(120,current.clientWidth*.55)));
-      if (drag.progress > .025) ignoreClick = true;
-      if (ignoreClick) {
-        startSheet();
-        bend(drag.progress);
-      }
-    });
-    function release(event) {
-      if (!drag || drag.id !== event.pointerId) return;
-      const {progress} = drag;
-      drag = null;
-      ignoreClick = ignoreClick || event.type !== 'pointerup';
-      if (ignoreClick) finish(progress, event.type === 'pointerup' && progress >= .42);
-
-    }
-    button.addEventListener('pointerup',release);
-    button.addEventListener('pointercancel',release);
-    button.addEventListener('lostpointercapture',release);
-    button.addEventListener('click', event => {
-      if (!settling && (!ignoreClick || event.detail === 0)) {
-        finish(0,true);
-      }
-      ignoreClick = false;
-    });
-  });
-})();
-
-</script>
-<style>body.rda-public-voice #rdaAuthGate,body.rda-public-voice #rdaPrivateShell{display:none!important}#raceVoicePublic[hidden],#raceVoicePublic form[hidden]{display:none}</style><section id="raceVoicePublic" hidden aria-labelledby="raceVoiceHeading" style="max-width:580px;margin:30px auto;padding:22px;background:#101f36;color:#eff6ff;border-radius:16px">
-  <h1 id="raceVoiceHeading">La voce dei piloti</h1>
-  <p id="raceVoiceEvent"></p>
-  <form hidden>
-    <label for="raceVoicePilot">Nickname o PSN ID</label>
-    <input id="raceVoicePilot" required minlength="2" maxlength="60" style="display:block;width:100%;margin:5px 0 16px">
-    <label for="raceVoiceText">Com’è andata la tua gara?</label>
-    <textarea id="raceVoiceText" required minlength="10" maxlength="1600" rows="7" style="display:block;width:100%;margin:5px 0 16px"></textarea>
-    <label><input type="checkbox" required> Autorizzo RDA Race News a pubblicare il mio contributo con il nickname indicato.</label>
-    <button type="submit" class="back-btn" style="display:block;margin-top:16px">Invia contributo</button>
-  </form>
-  <p role="status" aria-live="polite"></p>
-</section>
-<script type="module">
-const token = new URLSearchParams(location.search).get('voce');
-if (token !== null) {
-  const section = document.getElementById('raceVoicePublic');
-  document.body.classList.add('rda-public-voice');
-  section.hidden = false;
-  const status = section.querySelector('[role=status]');
-  const form = section.querySelector('form');
-  status.textContent = 'Caricamento della gara…';
-  try {
-    if (!/^[a-f0-9]{40}$/.test(token)) throw new Error('Link non valido.');
-    const A = await import('https://www.gstatic.com/firebasejs/12.19.0/firebase-app.js');
-    const F = await import('https://www.gstatic.com/firebasejs/12.19.0/firebase-firestore.js');
-    const db = F.getFirestore(A.initializeApp({"apiKey": "AIzaSyAb6OQDclhfEkbJKAUWDpT8MhwqEp9EioI", "authDomain": "rda-race-manager-c8138.firebaseapp.com", "projectId": "rda-race-manager-c8138", "storageBucket": "rda-race-manager-c8138.firebasestorage.app", "messagingSenderId": "628775504971", "appId": "1:628775504971:web:e9e8b2a0d2c0e670c1d1ce"}, 'rda-race-voice'));
-    const invite = await F.getDocFromServer(F.doc(db, 'rda_race_news_invites', token));
-    if (!invite.exists()) throw new Error('Link non disponibile.');
-    const race = invite.data();
-    document.getElementById('raceVoiceEvent').textContent = [race.championship, race.track, race.date].filter(Boolean).join(' · ');
-    status.textContent = '';
-    form.hidden = false;
-    const ref = F.doc(F.collection(db, 'rda_race_news_contributions'));
-    form.onsubmit = async event => {
-      event.preventDefault();
-      const button = form.querySelector('button');
-      if (button.disabled) return;
-      const pilot = document.getElementById('raceVoicePilot').value.trim();
-      const text = document.getElementById('raceVoiceText').value.trim();
-      if (pilot.length < 2 || text.length < 10) {
-        status.textContent = 'Inserisci il nickname e almeno 10 caratteri di racconto.';
-        return;
-      }
-      button.disabled = true;
-      status.textContent = 'Invio in corso…';
-      try {
-        await F.setDoc(ref, {token, eventId:race.eventId, pilot, text, consent:true, createdAt:F.serverTimestamp()});
-        form.hidden = true;
-        status.textContent = 'Contributo ricevuto. Grazie!';
-      } catch {
-        status.textContent = 'Invio non confermato. Verifica la connessione e il link, poi riprova.';
-        button.disabled = false;
-      }
-    };
-  } catch {
-    status.textContent = 'Il link è scaduto o non è disponibile. Chiedi un nuovo link alla redazione RDA.';
-  }
-}
-</script>
-
-</body></html>
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#050816">
+  <meta name="description" content="RDA Race Manager Web Mobile">
+  <title>RDA Race Manager</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png?v=rda-logo-v38">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/rda-icon-192.png?v=rda-logo-v38">
+  <link rel="stylesheet" href="styles.css?v=rda-career-v1">
+  <link rel="stylesheet" href="car-card.css?v=podium-layout-fix-20261006">
+<style>.rda-claims{max-width:850px;margin:auto}.rda-claims-hero{position:relative;overflow:hidden;padding:35px 24px;border:1px solid #3ac8ed;border-radius:24px;background:radial-gradient(circle at 95% 0,#7c29b54d,transparent 55%),linear-gradient(130deg,#0a233b,#141a36);margin-bottom:24px;box-shadow:0 0 24px #16c8ef18}.rda-claims-symbol{font-size:55px;color:#61dafa}.rda-claims-hero h2{font-size:clamp(32px,7vw,48px);margin:12px 0}.rda-claims-hero p{line-height:1.7;color:#bacfe2}.rda-claims-panel{padding:26px!important}.rda-claims-steps p{padding:16px 0;border-bottom:1px solid #4b66834d;line-height:1.65}.rda-claims-steps b{color:#79dfef}.rda-claims-submit{display:block;text-align:center;margin-top:24px;padding:19px;border-radius:14px;background:linear-gradient(110deg,#0086ad,#7228b5);color:white;font-size:19px;font-weight:800;text-decoration:none;border:1px solid #5de5ef}.rda-claims-help{color:#a7bdd2;font-size:14px;line-height:1.7}#rdaRankingModes{background:#0c172a;border:1px solid #284660;border-radius:14px;padding:5px}
+#rdaRankingModes button{flex:1 1 135px;margin:0}
+#rdaRankingModes [aria-pressed="true"]{background:linear-gradient(110deg,#174575,#6332a4);border-color:#7b72ea;color:#fff}
+#rdaRankingPoints{padding:clamp(9px,3vw,22px)}
+#rdaRankingPoints .race-points-heading{margin:0 0 12px;font-size:1.1rem;color:#7be7f4}
+#rdaRankingPoints table{width:100%;border-collapse:separate;border-spacing:0 5px;min-width:0}
+#rdaRankingPoints th{font-size:.75rem;color:#8bdcea;text-align:left;padding:7px 9px}
+#rdaRankingPoints th:last-child,#rdaRankingPoints td:last-child{text-align:right}
+#rdaRankingPoints td{background:#132641;padding:9px;border:0}
+#rdaRankingPoints td:first-child{border-radius:8px 0 0 8px;width:2.3rem;font-weight:800;color:#86e4f2}
+#rdaRankingPoints td:nth-child(2){overflow-wrap:anywhere;font-weight:650}
+#rdaRankingPoints td:last-child{border-radius:0 8px 8px 0;white-space:nowrap}
+#rdaRankingPoints .race-points-leader td{background:#312a35}
+#rdaRankingPoints .race-points-leader td:first-child{color:#ffd376}
+#rdaRankingPoints .race-points-score{display:inline-block;background:#0b384b;color:#98f1ff;padding:4px 9px;border-radius:20px;font-weight:800;font-variant-numeric:tabular-nums}
+#rdaRankingPoints .race-points-leader .race-points-score{background:#584222;color:#ffe6a4}
+#rdaPrivateShell:has(.view[data-view="race-news"].active){align-content:start}
+</style><style id="rda-claims-required-v55">.rda-claims-steps .rda-claims-required{margin:22px 0;padding:20px;border:2px solid #f6c45b;border-left:7px solid #f6c45b;border-radius:16px;background:linear-gradient(125deg,#382b19,#18243a);box-shadow:0 0 18px #f6c45b18;color:#fff4da}.rda-claims-required-title{display:block;color:#ffda85;font-size:clamp(20px,4.8vw,26px);line-height:1.3;letter-spacing:.025em}.rda-claims-steps .rda-claims-required p{margin:14px 0 0;padding:0;border:0;line-height:1.6}.rda-claims-required strong{font-weight:800}.rda-claims-required-camera{font-size:.95em;color:#e4ecf7}</style><style>
+#rdaRaceResultModes{background:#0c172a;border:1px solid #284660;border-radius:14px;padding:5px}
+#rdaRaceResultModes button{flex:1 1 135px;margin:0}
+#rdaRaceResultModes [aria-pressed="true"]{background:linear-gradient(110deg,#174575,#6332a4);border-color:#7b72ea;color:#fff}
+#rdaRacePoints{padding:clamp(9px,3vw,22px)}
+#rdaRacePoints .race-points-heading{margin:0 0 12px;font-size:1.1rem;color:#7be7f4}
+#rdaRacePoints table{width:100%;border-collapse:separate;border-spacing:0 5px;min-width:0}
+#rdaRacePoints th{font-size:.75rem;color:#8bdcea;text-align:left;padding:7px 9px}
+#rdaRacePoints th:last-child,#rdaRacePoints td:last-child{text-align:right}
+#rdaRacePoints td{background:#132641;padding:9px;border:0}
+#rdaRacePoints td:first-child{border-radius:8px 0 0 8px;width:2.3rem;font-weight:800;color:#86e4f2}
+#rdaRacePoints td:nth-child(2){overflow-wrap:anywhere;font-weight:650}
+#rdaRacePoints td:last-child{border-radius:0 8px 8px 0;white-space:nowrap}
+#rdaRacePoints .race-points-leader td{background:#312a35}
+#rdaRacePoints .race-points-leader td:first-child{color:#ffd376}
+#rdaRacePoints .race-points-score{display:inline-block;background:#0b384b;color:#98f1ff;padding:4px 9px;border-radius:20px;font-weight:800;font-variant-numeric:tabular-nums}
+#rdaRacePoints .race-points-leader .race-points-score{background:#584222;color:#ffe6a4}
+</style>
+<link rel="stylesheet" href="rda-calendar-jolly.css?v=2">
+<link rel="stylesheet" href="rda-podium.css?v=2">
+<link rel="stylesheet" href="pilot-card.css?v=showcase-1"></head>
+<body>
+<section id="rdaAuthGate" class="rda-auth-gate" aria-labelledby="rdaAuthTitle">
+  <header class="rda-auth-brand">
+    <img src="assets/rda-mark.png?v=rda-logo-v38" alt="RDA" width="80" height="80">
+    <div><strong>RDA RACE MANAGER</strong><span>RACING DRIVERS ACADEMY</span></div>
+  </header>
+  <div class="rda-auth-card">
+    <div class="rda-auth-eyebrow"><span aria-hidden="true">◆</span> RDA MOBILE · AREA RISERVATA</div>
+    <h1 id="rdaAuthTitle">RICHIESTA <span>ACCESSO</span></h1>
+    <p id="rdaAuthIntro" class="rda-auth-intro">Compila i seguenti dati per richiedere l’accesso a RDA Mobile. Dopo l’invio, la tua richiesta sarà verificata dal team RDA.</p>
+    <p id="rdaAuthStatus" class="rda-auth-status" role="status" aria-live="polite">Preparazione dell’accesso sicuro…</p>
+    <form id="rdaAuthRequestForm" class="rda-auth-form">
+      <fieldset id="rdaAuthRequestFields" disabled>
+        <label class="rda-auth-field" for="rdaAuthEmail">Indirizzo Email
+          <input id="rdaAuthEmail" name="email" type="email" autocomplete="email" inputmode="email" autocapitalize="none" spellcheck="false" required maxlength="254" placeholder="nome@esempio.it">
+        </label>
+        <label class="rda-auth-field" for="rdaAuthPsn">PSN / ID
+          <input id="rdaAuthPsn" name="psn_id" type="text" autocomplete="username" autocapitalize="none" spellcheck="false" required maxlength="100" placeholder="Il tuo PSN / ID">
+        </label>
+        <label class="rda-auth-field" for="rdaAuthNickname">Nickname secondario
+          <input id="rdaAuthNickname" name="nickname_secondary" type="text" autocomplete="nickname" required maxlength="100" placeholder="Il tuo nickname secondario">
+        </label>
+        <label class="rda-auth-privacy" for="rdaAuthPrivacy">
+          <input id="rdaAuthPrivacy" type="checkbox" required>
+          <span>Ho letto l’Informativa Privacy RDA e prendo atto del trattamento dei dati personali necessario alla gestione del mio account e dell’accesso a RDA Mobile.</span>
+        </label>
+        <span id="rdaAuthPrivacyText" class="rda-auth-note">Informativa Privacy RDA</span>
+        <button class="rda-auth-submit" type="submit">INVIA RICHIESTA <span aria-hidden="true">→</span></button>
+        <p class="rda-auth-note">La tua richiesta sarà verificata dal team RDA.</p>
+      </fieldset>
+    </form>
+    <form id="rdaAuthLoginForm" class="rda-auth-form" hidden>
+      <fieldset id="rdaAuthLoginFields" disabled>
+        <label class="rda-auth-field" for="rdaAuthLoginEmail">Indirizzo Email
+          <input id="rdaAuthLoginEmail" name="email" type="email" autocomplete="email" inputmode="email" autocapitalize="none" spellcheck="false" required maxlength="254" placeholder="nome@esempio.it">
+        </label>
+        <button id="rdaAuthLoginSubmit" class="rda-auth-submit" type="submit">INVIA LINK DI ACCESSO <span aria-hidden="true">→</span></button>
+        <p class="rda-auth-note">Accedi con il link ricevuto via email. Nessuna password.</p>
+      </fieldset>
+    </form>
+    <div id="rdaAuthPending" class="rda-auth-pending" hidden>
+      <span class="rda-auth-pending-icon" aria-hidden="true">◷</span>
+      <p>Richiesta in attesa di approvazione RDA.</p>
+    </div>
+    <div class="rda-auth-actions">
+      <button id="rdaAuthMode" class="rda-auth-link" type="button" disabled>Hai già un’autorizzazione RDA? Accedi</button>
+      <button id="rdaAuthRefresh" class="rda-auth-link" type="button" hidden>Verifica di nuovo</button>
+      <button id="rdaAuthSignOut" class="rda-auth-link" type="button" hidden>Esci dall’account</button>
+    </div>
+    <noscript><p class="rda-auth-status">Attiva JavaScript per utilizzare l’accesso a RDA Mobile.</p></noscript>
+  </div>
+  <footer class="rda-auth-footer">PASSIONE · PERSONE · GARE</footer>
+</section>
+<div id="rdaPrivateShell" class="app-shell" hidden inert aria-hidden="true" style="display:none">
+  <header class="topbar">
+    <div class="brand">
+      <img src="assets/rda-mark.png?v=rda-logo-v38" alt="RDA" class="brand-mark">
+      <div><div class="brand-title">RDA RACE MANAGER</div><div class="brand-subtitle">RACING DRIVERS ACADEMY</div></div>
+    </div>
+    <div class="online-badge"><i></i> ONLINE</div>
+  </header>
+
+  <div id="rdaChristmasLights" hidden aria-hidden="true"></div>
+  <div id="rdaChristmasSnow" hidden aria-hidden="true"></div>
+  <div class="rda-auth-session"><button id="rdaAuthSessionExit" type="button">Esci dall’account</button></div>
+  <main class="content">
+    <section class="view active" data-view="home">
+      <div class="home-welcome home-welcome-photo panel" role="img" aria-label="Racing Drivers Academy - More Than Racing"></div>
+      <div class="home-live panel"><div><small>ULTIMA GARA UFFICIALE</small><strong id="homeRaceTitle">In attesa</strong><span id="homeRaceTrack">—</span></div><div><b id="homeRaceDate">—</b><em id="homeRaceMaster">RDA</em></div><div class="rda-snowman" id="rdaChristmasHome" role="img" aria-label="Pupazzo di neve con il cartello RDA" hidden><span aria-hidden="true">⛄</span><img src="assets/rda-mark.png?v=rda-logo-v38" alt="" width="48" height="48"></div></div>
+      <div class="home-menu">
+       <button data-go="race-news"><b><svg width="32" height="32" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<rect x="1" y="1" width="62" height="62" rx="14" fill="#101b36" stroke="#72daf5" stroke-width="2"/>
+<path d="M13 15h34v33H17a4 4 0 0 1-4-4z" fill="#f8dce5"/>
+<path d="M47 24h5v20a4 4 0 0 1-4 4h-1z" fill="#c9759d"/>
+<text x="17" y="29" font-family="sans-serif" font-weight="900" font-size="12" fill="#80113e">RDA</text>
+<path d="M18 34h24m-24 5h10m4 0h10m-24 5h10m4 0h10" stroke="#80113e" stroke-width="2"/>
+</svg></b><strong>RDA Race News</strong><span>Sfoglia l’edizione corrente</span></button>
+       <button id="rdaBriefingEntry" class="rda-brief-home" data-go="race-briefing"><b>📋</b><strong id="rdaBriefingEntryTitle">Briefing gara</strong><span id="rdaBriefingEntryDetail">Auto, gomme e impostazioni della giornata</span></button>
+       <button data-go="rda-regulations"><b>▣</b><strong>Regolamenti RDA</strong><span>Regolamenti Gara e Generali RDA · Documenti ufficiali</span></button>
+       <button data-go="records"><b>🏁</b><strong>Best Lap</strong><span>Il miglior giro gara della giornata</span></button>
+       <button data-go="calendar"><b>📅</b><strong>Calendario</strong><span>Gare disputate e prossimi appuntamenti</span></button>
+       <button data-go="results"><b>🏁</b><strong>Risultati</strong><span>Apri ogni gara e la sua classifica</span></button>
+       <button data-go="championship"><b>🏆</b><strong>Campionati</strong><span>Classifiche generali e regolamenti</span></button>
+       <button data-go="podiums"><b>🥇</b><strong>Podi</strong><span>I protagonisti delle gare RDA</span></button>
+       <button data-go="elo"><b>⚡</b><strong>Ranking RDA</strong><span>La graduatoria ufficiale piloti</span></button>
+       <button data-go="drivers"><b>◉</b><strong>Piloti</strong><span>Archivio dei piloti pubblicati</span></button>
+       <button data-go="teams"><b>◆</b><strong>Team</strong><span>Scopri i team RDA</span></button>
+       <button data-go="flyers"><b>▤</b><strong>Volantini</strong><span>Locandine ed eventi ufficiali</span></button>
+       <button data-go="rda-news"><b>📣</b><strong>Comunicati RDA</strong><span>Notizie e comunicazioni ufficiali</span></button>
+
+<button data-go="hall-of-fame"><b>🏆</b><strong>Albo d’oro RDA</strong><span>Campioni, gare e classifiche storiche</span></button>
+       <button data-go="claims"><b>⚑</b><strong>Reclami di gara</strong><span>Segnala un episodio alla direzione gara</span></button>
+<button data-go="history"><b>ℹ</b><strong>Storia RDA</strong><span>Le origini, Francesco Pini e la community</span></button>
+      </div>
+    <div class="home-compat" hidden><span id="homeRaceDay"></span><span id="homeRaceMonth"></span><span id="homeRaceYear"></span><span id="homeRaceChamp"></span><span id="leaderChampName"></span><span id="leaderChampSub"></span><span id="leaderEloName"></span><span id="leaderEloSub"></span><span id="publishedDriverCount"></span><span id="homeOfficialRounds"></span><div id="homeResults"></div></div></section>
+
+    <section class="view rda-briefing-page" data-view="race-briefing">
+      <button type="button" class="back-btn" data-go="home">← Home</button>
+      <div class="rda-briefing-heading"><div class="eyebrow" id="rdaBriefingDay">OGGI IN PISTA</div><h2>📋 Briefing gara</h2><p>Auto e impostazioni dal regolamento della gara.</p></div>
+      <label class="rda-brief-picker">Consulta una gara <select id="rdaBriefingDate" aria-label="Data della gara"><option value="">Oggi / prossima gara</option></select></label>
+      <div id="rdaBriefingContent"></div>
+    </section>
+    <section class="view rda-rules" data-view="rda-regulations">
+      <div class="panel rda-rules-heading"><div class="eyebrow">DIREZIONE GARA · DOCUMENTI UFFICIALI</div><h2>Regolamenti RDA</h2><p>Le regole della pista e della community. Consulta la versione pubblicata prima di gareggiare.</p></div>
+      <div class="rda-rules-tabs"><button type="button" data-reg-category="Gara" aria-pressed="true">Regolamenti Gara</button><button type="button" data-reg-category="Generali RDA" aria-pressed="false">Regolamenti Generali RDA</button></div>
+      <div id="rdaRegulationsList"></div>
+    </section>
+    <section class="view" data-view="calendar">
+      <div class="section-head calendar-title"><div><div class="eyebrow">STORICO UFFICIALE RDA</div><h2>Calendario Gare</h2><p>X verde: gara disputata e ufficiale. Pallino rosso: prossimo appuntamento già programmato nel Manager.</p></div><span class="live-pill" id="calendarYearPill">2026</span></div>
+      <div class="calendar-layout">
+        <article class="calendar-panel panel">
+          <div id="rdaCalendarArtwork" hidden><img id="rdaCalendarImage" alt="" decoding="async"></div>
+          <div class="month-head"><button id="prevMonth" aria-label="Mese precedente">‹</button><strong id="monthTitle">—</strong><button id="nextMonth" aria-label="Mese successivo">›</button></div>
+          <div class="week-head"><span>LUN</span><span>MAR</span><span>MER</span><span>GIO</span><span>VEN</span><span>SAB</span><span>DOM</span></div>
+          <div class="month-grid" id="monthGrid"></div>
+          <div class="calendar-legend"><span><span class="rda-done-legend" aria-hidden="true">×</span> Gara disputata</span><span><i class="dot future"></i> Gara futura</span><span><i class="dot none"></i> Nessun evento</span></div>
+        </article>
+
+        <article class="race-detail panel" id="raceDetail">
+          <div class="detail-empty">Seleziona una data con la X verde o il pallino rosso.</div>
+        </article>
+      </div>
+      <div class="section-head"><div><div class="eyebrow">ARCHIVIO STAGIONE</div><h2>Gare disputate</h2></div></div>
+      <div class="completed-list panel" id="completedList"></div>
+    </section>
+
+    <section class="view" data-view="results">
+      <div class="section-head"><div><div class="eyebrow">🏁 RISULTATI UFFICIALI</div><h2>Archivio gare</h2><p>Scegli una gara disputata e consulta la classifica completa.</p></div><span class="status-lock" id="resultsStatus">IN ATTESA</span></div>
+      <div class="results-picker"><select id="raceResultSelect" class="race-select"></select></div>
+      <article class="panel race-context"><div><small>CAMPIONATO</small><strong id="resultChamp">—</strong></div><div><small>GARA</small><strong id="resultRace">—</strong></div><div><small>DATA</small><strong id="resultDate">—</strong></div><div><small>CIRCUITO</small><strong id="resultTrack">—</strong></div><div><small>MASTER</small><strong id="resultMaster">—</strong></div></article>
+      <div id="rdaRaceResultModes" role="group" aria-label="Vista risultati" style="display:flex;gap:8px;flex-wrap:wrap;margin:12px 0">
+        <button type="button" class="back-btn" data-race-mode="results" aria-pressed="true">Classifica giornata</button>
+        <button type="button" class="back-btn" data-race-mode="points" aria-pressed="false">Punti presi in gara</button>
+      </div>
+      <div id="rdaRaceDayResults"><div class="podium" id="podium"></div><div class="panel table-card" id="resultsTable"></div></div>
+      <div class="panel table-card" id="rdaRacePoints" hidden style="display:none"></div>
+    </section>
+
+    <section class="view" data-view="championship">
+      <div class="section-head"><div><div class="eyebrow">STAGIONI RDA</div><h2>Campionati</h2><p>Scegli un campionato per vedere la sua classifica generale.</p></div><span class="live-pill">RDA</span></div>
+      <div class="champ-selector" id="championshipSelector"></div>
+      <div class="panel champ-summary">
+        <div><span>CAMPIONATO</span><strong id="selectedChampName">—</strong></div>
+        <div><span>MASTER</span><strong id="selectedChampMaster">—</strong></div>
+        <div><span>ROUND UFFICIALI</span><strong id="officialRoundCount">0</strong></div>
+        <div><span>STATO</span><strong id="selectedChampStatus">—</strong></div>
+      </div>
+      <div class="panel progress-card"><div><span>Round ufficiali pubblicati</span><strong id="officialRoundCountMirror">0</strong></div><div class="progress"><i id="officialRoundProgress"></i></div></div>
+      <div class="champ-regulation" id="championshipRegulation"></div>
+      <div class="panel champ-races-panel"><div class="eyebrow">🏁 GARE DEL CAMPIONATO</div><div id="championshipRaces" class="champ-race-list"></div></div>
+      <div class="panel table-card" id="championshipTable"></div>
+    </section>
+
+    <section class="view" data-view="podiums">
+      <div class="sport-head"><div><div class="eyebrow">🏆 RDA PODI</div><h2>Podi ufficiali</h2><p>Ultima gara ufficiale di ogni campionato e podi finali dei campionati conclusi.</p></div><span class="live-pill">RDA</span></div>
+      <div class="pod-section-title"><div><div class="eyebrow">ULTIME GARE UFFICIALI</div><h3>Scegli il campionato</h3></div></div>
+      <div class="champ-selector" id="racePodiumSelector"></div>
+      <article class="podium-arena panel race-arena" id="racePodiumArena">
+        <div class="podium-copy"><div class="eyebrow">ULTIMA GARA UFFICIALE</div><h3 id="podiumDayTitle">Podio Gara</h3><p id="podiumDayMeta"></p></div>
+        <div class="sport-slogan">RACING<br>PASSION<br>COMMUNITY</div><div class="podium-stage" id="podiumDayFull"></div>
+      </article>
+      <div class="pod-section-title final-title"><div><div class="eyebrow">🏁 PODI CAMPIONATI</div><h3>Campionati conclusi</h3><p>I primi tre compaiono soltanto dopo CHIUDI CAMPIONATO.</p></div></div>
+      <div class="champ-selector" id="finalPodiumSelector"></div>
+      <article class="podium-arena panel champ-arena" id="finalPodiumArena">
+        <div class="podium-copy"><div class="eyebrow">🏁 CAMPIONATO CONCLUSO</div><h3 id="podiumChampTitle">Podio Campionato</h3><p id="podiumChampMeta"></p></div>
+        <div class="sport-slogan">MORE<br>THAN<br>A GAME</div><div class="podium-stage" id="podiumChampFull"></div>
+      </article>
+    </section>
+
+    <section class="view" data-view="elo">
+      <div class="section-head"><div><div class="eyebrow">RANKING PILOTI</div><h2>Ranking RDA</h2></div><span class="live-pill">LIVE</span></div>
+      <div class="panel elo-hero"><span id="eloHeroRank">—</span><div><small>Leader Ranking RDA</small><strong id="eloHeroName">In attesa</strong><p id="eloHeroText">Nessun ranking ufficiale pubblicato.</p></div></div>
+      <div id="rdaRankingModes" role="group" aria-label="Vista ranking" style="display:flex;gap:8px;flex-wrap:wrap;margin:12px 0">
+        <button type="button" class="back-btn" aria-pressed="true">Classifica Ranking</button>
+        <button type="button" class="back-btn" aria-pressed="false">Ranking preso in gara</button>
+      </div>
+      <div id="rdaRankingRace" hidden style="display:none">
+        <label for="rdaRankingRaceSelect">Scegli la gara</label>
+        <select id="rdaRankingRaceSelect"></select>
+        <div class="panel table-card" id="rdaRankingPoints"></div>
+      </div>
+      <div class="panel table-card" id="eloTable"></div>
+    </section>
+
+    <section class="view" data-view="drivers">
+      <div class="section-head"><div><div class="eyebrow">COMMUNITY</div><h2>Piloti & statistiche</h2></div></div>
+      <label class="searchbox">⌕ <input id="driverSearch" type="search" placeholder="Cerca pilota..."></label>
+      <div id="driverCards" class="driver-grid"></div>
+    </section>
+
+    <section class="view" data-view="drivercard">
+      <button class="back-btn" type="button" data-go="drivers">← Torna ai piloti</button>
+      <div id="driverIdentityCard" class="panel identity-card"></div>
+    </section>
+
+    <section class="view" data-view="teams">
+      <div class="section-head"><div><div class="eyebrow">CLASSIFICHE</div><h2>Team & costruttori</h2></div></div>
+      <div class="two-col"><div><h3>Team</h3><div id="teamTable" class="panel table-card"></div></div><div><h3>Costruttori</h3><div id="constructorTable" class="panel table-card"></div></div></div>
+    </section>
+
+    <section class="view" data-view="flyers">
+      <div class="section-head"><div><div class="eyebrow">PROGRAMMAZIONE RDA</div><h2>Volantini Ufficiali</h2><p>Archivio delle locandine ufficiali con le date dei campionati RDA.</p></div><span class="live-pill">ARCHIVIO</span></div>
+      <div id="flyerGallery" class="flyer-gallery"></div>
+    </section>
+
+    <section class="view race-best-lap-page" data-view="records">
+      <div class="section-head"><div><h2>🏁 BEST LAP GARA</h2><div class="race-best-lap-section-title">DELLA GIORNATA</div></div></div>
+      <div id="raceBestLapCards" class="race-best-lap-list"></div>
+    </section>
+
+    <section class="view" data-view="history">
+      <div class="sport-head history-title"><div><div class="eyebrow">📖 STORIA RDA</div><h2>Passione · Persone · Gare · Una grande famiglia</h2></div><span class="live-pill">MORE THAN A GAME</span></div>
+      <div class="history-cinema">
+        <aside class="panel history-road">
+          <div class="history-origin"><b>🌱 Le origini</b><small>L'idea di RDA</small></div>
+          <div class="road-item"><i></i><strong>2017–2020</strong><span>Le esperienze che precedono RDA</span></div>
+          <div class="road-item"><i></i><strong>2020</strong><span>Nasce Racetime Drivers Academy</span></div>
+          <div class="road-item"><i></i><strong>Marzo 2022</strong><span>Da GT Sport a Gran Turismo 7</span></div>
+          <div class="road-item"><i></i><strong>Oggi</strong><span>Una community sempre in pista</span></div>
+          <blockquote>“Le grandi cose nascono sempre da una passione vera.”</blockquote>
+        </aside>
+        <main class="panel history-story">
+          <div class="eyebrow gold">LE ORIGINI</div><h2>L'IDEA DI RDA</h2><h4>TUTTO È INIZIATO DA UNA PASSIONE</h4>
+          <p>Dopo precedenti esperienze come Admin in altre community di giocatori, Francesco Pini — nickname <b>icehands1968_</b> — decide di dare vita a un proprio gruppo.</p>
+          <p>Nel 2020, in pieno lockdown, nasce RDA con l’obiettivo di creare divertimento per il maggior numero possibile di giocatori, metterli in contatto e favorire nuove amicizie attraverso la passione per il motorsport e Gran Turismo.</p>
+          <div class="history-quote">“RDA non è solo un campionato. È una community costruita intorno alla stessa passione.”</div>
+          <div class="history-feature-grid"><article><b>👥</b><strong>LA COMMUNITY</strong><small>Tutto parte dalle persone</small></article><article><b>🏆</b><strong>I CAMPIONATI</strong><small>Competizione e divertimento</small></article><article><b>📈</b><strong>IL FUTURO</strong><small>Sempre più lontano</small></article></div>
+        </main>
+        <aside class="panel founder-card">
+          <div class="eyebrow gold">IL FONDATORE</div>
+          <div class="helmet-glow"><img src="assets/helmet-founder-front.jpg" alt="Casco di Francesco Pini, icehands1968_"></div>
+          <h2>FRANCESCO PINI</h2><div class="founder-nick">NICKNAME <b>icehands1968_</b></div>
+          <div class="tricolor"></div>
+          <p>Fondatore di Racetime Drivers Academy.</p>
+          <p class="helmet-note">Il suo casco personale rende omaggio alla storia del motorsport e ai suoi campioni.</p>
+          <div class="helmet-angles"><img src="assets/helmet-founder-lauda.jpg" alt="Dettaglio lato casco"><img src="assets/helmet-founder-hill.jpg" alt="Dettaglio lato casco"></div>
+          <div class="signature">Francesco Pini</div>
+        </aside>
+      </div>
+    </section>
+  <section class="view rda-claims" data-view="claims"><div class="rda-claims-hero"><div class="eyebrow">DIREZIONE GARA · RDA</div><div class="rda-claims-symbol" aria-hidden="true">⚑</div><h2>Reclami di gara</h2><p>Il rispetto in pista merita attenzione.<br>Segnala l’episodio e affidalo alla valutazione dello staff.</p></div><article class="panel rda-claims-panel"><h3>Presenta il tuo reclamo</h3><p>Indica piloti, campionato, circuito, data, sessione e giro. Descrivi con precisione l’accaduto.</p><div class="rda-claims-steps"><p><b>01 · L’episodio</b><br>Scrivi i fatti e il minuto da esaminare nel video.</p><div class="rda-claims-required" role="note" aria-label="Due video obbligatori"><strong class="rda-claims-required-title">OBBLIGATORIO · DUE VIDEO</strong><p>Per inviare il reclamo devi allegare <strong>entrambi i video dello stesso episodio</strong>.</p><p><strong>VIDEO 1</strong> — La tua vettura.<br><strong>VIDEO 2</strong> — La vettura del pilota segnalato.</p><p class="rda-claims-required-camera">Per entrambi: <strong>visuale esterna</strong> e <strong>tutti i dati della telemetria attivi</strong>.</p></div><p><b>03 · L’invio</b><br>Il sistema assegna il codice del reclamo e riunisce i video nella sua cartella dedicata.</p></div><a class="rda-claims-submit" href="https://docs.google.com/forms/d/e/1FAIpQLScAXvYo_RIgL-H_Nh_PToHpk9JHNizkzwou_j1I9YOf6vWzhg/viewform" target="_blank" rel="noopener noreferrer">Invia un reclamo →</a><p class="rda-claims-help">Il modulo si apre in una nuova scheda. Per allegare i video accedi con il tuo account Google personale. Le valutazioni sono riservate allo staff.</p></article><button data-go="home" type="button">← Torna alla Home</button></section>
+<section class="view" data-view="hall-of-fame">
+<div class="section-head"><div><div class="eyebrow">PALMARES STORICO</div><h2>Albo d’oro RDA</h2><p>Campioni, circuiti e classifiche degli eventi conclusi.</p></div></div>
+<label for="rdaHallSearch">Cerca campionato, anno o pilota</label><input id="rdaHallSearch" class="rda-hall-search" type="search" placeholder="Cerca campionato o pilota…">
+<div id="rdaHallList" class="rda-hall-list"></div><article id="rdaHallDetail" class="panel rda-hall-detail" hidden></article>
+</section>
+<section class="view" data-view="race-news"><button type="button" class="back-btn" data-go="home">← Home</button> <button id="rdaNewsMyPilot" type="button" class="back-btn" hidden>Vai alla mia scheda pilota →</button><details id="rdaNewsArchive">
+<summary>Archivio giornali · <span data-archive-count>0</span> edizioni</summary>
+<div class="rda-archive-body"><p>Le edizioni precedenti di RDA Race News, da rileggere quando vuoi.</p>
+<p>Le copie indicate come ricostruite provengono dalle bozze recuperate: classifiche e impaginazione possono differire dalle versioni pubblicate allora.</p>
+<label for="rdaNewsArchiveSearch">Cerca per data o campionato</label><input id="rdaNewsArchiveSearch" type="search" placeholder="Es. 27.11.2026 oppure ESET">
+<p data-archive-status role="status" aria-live="polite"></p><div data-archive-list></div></div></details><div id="rda-race-news">
+<style>
+#rda-race-news {color:#26141a;background:#f8dce5;font:16px/1.45 Georgia,serif;padding:clamp(14px,4vw,36px);overflow-wrap:anywhere}
+#rda-race-news [hidden]{display:none}
+#rda-race-news header,#rda-race-news footer{border-block:3px double #8b1745;padding:10px 0}
+#rda-race-news small,#rda-race-news nav,#rda-race-news label{font-family:system-ui,sans-serif}
+#rda-race-news header strong{display:block;font-size:clamp(34px,8vw,72px);line-height:1.1;letter-spacing:-.05em}
+#rda-race-news h1{font:900 italic clamp(30px,6vw,57px)/1.02 system-ui;margin:.35em 0}
+#rda-race-news h2,#rda-race-news h3{color:#80113e;margin:.7em 0 .35em}
+#rda-race-news p{margin:.4em 0 .8em}
+#rda-race-news nav{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+#rda-race-news button{font:inherit;padding:8px 12px;border:1px solid #80113e;background:#fff0f4;color:#701036;border-radius:4px}
+#rda-race-news button[aria-pressed=true],#rda-race-news form button{background:#80113e;color:#fff}
+#rda-race-news .columns{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:22px}
+#rda-race-news .ribbon{background:#80113e;color:#fff;padding:8px 12px;font:700 13px system-ui;letter-spacing:.06em}
+#rda-race-news .podium{padding:16px;background:#3a1529;color:#ffe9f0}
+#rda-race-news table{width:100%;border-collapse:collapse;text-align:left;font-variant-numeric:tabular-nums}
+#rda-race-news td,#rda-race-news th{padding:5px;border-bottom:1px solid #bd8299}
+#rda-race-news td:last-child,#rda-race-news th:last-child{text-align:right;white-space:nowrap}
+#rda-race-news form{display:grid;gap:8px;margin:12px 0}
+#rda-race-news input,#rda-race-news textarea{display:block;width:100%;box-sizing:border-box;font:inherit;color:#26141a;background:#fff4f7;border:1px solid #a35875;border-radius:4px;padding:8px}
+#rda-race-news blockquote{margin:10px 0;padding-left:12px;border-left:3px solid #80113e;white-space:pre-wrap}
+#rda-race-news header{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+#rda-race-news .logo{width:clamp(90px,19vw,170px);mix-blend-mode:multiply}
+#rda-race-news figure{margin:12px 0}
+#rda-race-news .photo{overflow:hidden;position:relative;border:1px solid #80113e}
+#rda-race-news .photo img{position:absolute;max-width:none;height:auto;display:block}
+#rda-race-news .track{aspect-ratio:790/260}
+#rda-race-news .track img{width:152%;left:-2.4%;top:-206%}
+#rda-race-news .winners{aspect-ratio:420/275}
+#rda-race-news .winners img{width:285%;left:-102%;top:-302%}
+#rda-race-news .decision{margin:20px 0;padding:14px;border-block:2px solid #80113e;background:#f2c5d4}
+#rda-race-news .decision{padding:0;background:#fbe9ef;border:1px solid #a55372;border-bottom:4px solid #80113e}
+#rda-race-news .decision-copy{padding:clamp(14px,3vw,24px)}
+#rda-race-news .decision h2{margin:.3em 0;font:800 clamp(23px,5vw,39px)/1.1 system-ui,sans-serif}
+#rda-race-news .decision-meta{color:#6d2944;border-bottom:1px solid #bd8299;padding-bottom:9px}
+#rda-race-news select{max-width:100%;font:inherit;margin-top:8px}
+#rda-race-news .news-results td,#rda-race-news .news-results th{padding:3px 5px}
+#rda-race-news .news-results tbody tr:nth-child(odd){background:#f3cbd8}
+#rda-race-news .news-next{align-self:start;margin-top:14px;background:#fbe9ef;border-bottom:3px solid #80113e}
+#rda-race-news .news-next-copy{padding:14px}
+#rda-race-news #news-track-overlay{position:absolute;top:12px;left:12px;max-width:75%;padding:6px 10px;background:transparent;color:#fff;font:800 16px system-ui;white-space:pre-wrap;text-shadow:0 1px 3px #000,0 0 6px #000}
+#rda-race-news #news-track-overlay.right{left:auto;right:12px;text-align:right}
+#rda-race-news #news-track-overlay:empty{display:none}
+#rda-race-news details label{display:block;margin-top:8px}
+#rda-race-news nav {display:none}
+#rda-race-news {perspective:1400px}
+#rda-race-news section {backface-visibility:hidden}
+
+#rda-race-news .news-page-end{display:flex;justify-content:flex-end;padding-top:18px}
+#rda-race-news #race-news-detail .news-page-end{justify-content:flex-start}
+#rda-race-news #race-news-front,#rda-race-news #race-news-detail,#rda-race-news #race-news-feature{background:#f8dce5;backface-visibility:hidden}
+
+#rda-race-news #race-news-front,#rda-race-news #race-news-detail,#rda-race-news #race-news-feature{position:relative}
+#rda-race-news [data-news-turn]{touch-action:none;cursor:grab;user-select:none}
+#rda-race-news [data-news-turn]:active{cursor:grabbing}
+#rda-race-news .news-flex-sheet{position:absolute;inset:0;pointer-events:none;z-index:4}
+#rda-race-news .news-flexing > :not(.news-flex-sheet){opacity:0}
+
+#rda-race-news .track{background:#80113e}
+#rda-race-news .track img{inset:0;width:100%;height:100%;object-fit:cover}
+#rda-race-news .news-results tbody tr:first-child{background:#ffdc62;font-weight:800}
+#rda-race-news .news-standings tr:first-child{background:inherit}
+</style>
+<section id="race-news-front" hidden></section>
+<section id="race-news-detail" hidden></section>
+</div></section>
+<section class="view" data-view="rda-news"><div class="section-head"><div><div class="eyebrow">LA VOCE UFFICIALE RDA</div><h2>📣 Comunicati RDA</h2></div></div><label for="rdaNewsSearch">Cerca comunicato, pilota o campionato</label><input id="rdaNewsSearch" class="rda-news-search" type="search"><div id="rdaNewsList" class="rda-news-list"></div></section>
+</main>
+
+  <nav class="bottom-nav" aria-label="Navigazione principale">
+    <button class="nav-btn active" data-view-target="home"><span>⌂</span><small>Home</small></button>
+    <button class="nav-btn" data-view-target="rda-regulations"><span>▣</span><small>Regolamenti</small></button>
+    <button class="nav-btn" data-view-target="calendar"><span>📅</span><small>Calendario</small></button>
+    <button class="nav-btn" data-view-target="results"><span>🏁</span><small>Risultati</small></button>
+    <button class="nav-btn" data-view-target="championship"><span>🏆</span><small>Campionato</small></button>
+    <button class="nav-btn" data-view-target="podiums"><span>🥇</span><small>Podi</small></button>
+    <button class="nav-btn" data-view-target="elo"><span>⚡</span><small>Ranking</small></button>
+    <button class="nav-btn" data-view-target="drivers"><span>◉</span><small>Piloti</small></button>
+    <button class="nav-btn" data-view-target="teams"><span>◆</span><small>Team</small></button>
+    <button class="nav-btn" data-view-target="flyers"><span>▤</span><small>Volantini</small></button>
+    <button class="nav-btn" data-view-target="records"><span>🏁</span><small>Best Lap</small></button>
+    <button class="nav-btn" data-view-target="rda-news"><span>📣</span><small>Comunicati</small></button>
+<button class="nav-btn" data-view-target="hall-of-fame"><span>🏆</span><small>Albo d’oro</small></button>
+    <button class="nav-btn" data-view-target="claims"><span>⚑</span><small>Reclami</small></button>
+<button class="nav-btn" data-view-target="history"><span>ℹ</span><small>Storia RDA</small></button>
+  </nav>
+  <button class="nav-reveal" id="navReveal" type="button">▲ MENU</button>
+</div>
+<dialog id="rdaRegulationViewer" aria-labelledby="rdaRegulationTitle">
+  <div class="rda-regulation-toolbar">
+    <strong id="rdaRegulationTitle">Regolamento Ufficiale</strong>
+    <button id="rdaRegulationClose" type="button" aria-label="Chiudi il regolamento e torna alla schermata precedente" autofocus><span aria-hidden="true">←</span> Indietro</button>
+  </div>
+  <div id="rdaRegulationPdf" role="region" aria-label="Pagine del Regolamento Ufficiale" tabindex="0"></div>
+</dialog>
+<script src="data.js?v=449"></script>
+
+
+<script src="rda-push.js?v=6"></script>
+<link rel="stylesheet" href="pilot-showcase.css?v=1">
+<script src="pilot-showcase.js?v=1"></script>
+<script src="pilot-card.js?v=showcase-1"></script>
+<script src="app.js?v=rda-career-v1"></script>
+<script src="car-card.js?v=gt7-1"></script>
+<script>
+
+(() => {
+  const root = document.getElementById('rda-race-news');
+  const data = window.RDA_DATA || {};
+  const races = (data.raceArchive || []).filter(race => race.results?.length && race.isoDate);
+  const race = races.reduce((latest, item) => !latest || item.isoDate > latest.isoDate ||
+    (item.isoDate === latest.isoDate && Number(item.eventId) > Number(latest.eventId)) ? item : latest, null);
+  const edition = data.raceNewsEdition;
+  const available = typeof edition?.eventId === 'string' && /^\d+$/.test(edition.eventId) &&
+    Array.isArray(edition.pages) && edition.pages.length >= 2 &&
+    edition.pages.every(page => typeof page === 'string' && /^[A-Za-z0-9+/]+={0,2}$/.test(page));
+  root.dataset.newsAvailable = String(available);
+  root.hidden = !available;
+  if (!available) {
+    root.replaceChildren();
+    document.querySelectorAll('[data-go="race-news"]').forEach(entry => {
+      const description=entry.querySelector(':scope > span:not(.rda-festive-decoration)');
+      if(description)description.textContent='Consulta l’archivio dei giornali';
+    });
+    return;
+  }
+  const pages = {
+    front: root.querySelector('#race-news-front'),
+    detail: root.querySelector('#race-news-detail')
+  };
+  document.querySelectorAll('[data-go="race-news"]').forEach(entry => entry.addEventListener('click', () => {
+    Object.values(pages).forEach(section => { section.hidden = section !== pages.front; });
+  }));
+    const order = [];
+    const keys = [];
+    edition.pages.forEach((encoded,index) => {
+      const key = index === 0 ? 'front' : edition.pages.length === 2 || index === 2 ? 'detail' : index === 1 ? 'feature' : index === 3 ? 'extra' : index === 4 ? 'voice' : 'edition_' + index;
+      let section = pages[key];
+      if (!section) {
+        section = document.createElement('section');
+        section.id = 'race-news-' + key;
+        pages[key] = section;
+        if (index === 1) pages.detail.before(section); else order[index-1].after(section);
+      }
+      section.hidden = index !== 0;
+      section.dataset.newsIndex = String(index);
+      const controls = document.createElement('div');controls.className = 'news-page-end';
+      const image = new Image();image.src = 'data:image/jpeg;base64,' + encoded;
+      const title = Array.isArray(edition.pageTitles) ? edition.pageTitles[index] : '';
+      image.alt = 'RDA Race News, pagina ' + (index + 1) + (typeof title === 'string' ? ': ' + title : '');
+      image.style.cssText = 'display:block;width:100%;height:auto';
+      section.replaceChildren(image,controls);order.push(section);keys.push(key);
+    });
+    order.forEach((section,index) => {
+      const controls = section.querySelector('.news-page-end');
+      for (const destination of [index-1,index+1]) {
+        if (destination < 0 || destination >= order.length) continue;
+        const button = document.createElement('button');button.type = 'button';button.dataset.newsTurn = keys[destination];controls.append(button);
+      }
+    });
+  
+  function showPage(current, next) {
+    current.hidden = true;
+    next.hidden = false;
+    next.scrollIntoView({block:'start'});
+    next.querySelector('h1, h2')?.setAttribute('tabindex','-1');
+    next.querySelector('h1, h2')?.focus({preventScroll:true});
+  }
+  root.querySelectorAll('[data-news-turn]').forEach(button => {
+    const current = button.closest('section');
+    const next = pages[button.dataset.newsTurn];
+    const forward = current.dataset.newsIndex !== undefined && next.dataset.newsIndex !== undefined ? Number(next.dataset.newsIndex) > Number(current.dataset.newsIndex) : current === pages.front || current === pages.feature && next === pages.detail;
+    button.textContent = forward ? 'Afferra e tira ←' : '→ Afferra per tornare';
+    let drag = null;
+    let ignoreClick = false;
+    const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+    const strips = 16;
+    let layers = [];
+    let settling = false;
+    function startSheet() {
+      if (layers.length || reduced.matches) return;
+      const width = current.clientWidth;
+      const height = current.clientHeight;
+      if (!width || !height) return;
+      const template = current.cloneNode(true);
+      template.removeAttribute('id');
+      template.querySelectorAll('[id]').forEach(node => node.removeAttribute('id'));
+      template.style.cssText = 'display:block;position:absolute;inset:0 auto auto 0;width:' + width + 'px;margin:0;background:#f8dce5';
+      const sheet = document.createElement('div');
+      sheet.className = 'news-flex-sheet';
+      sheet.setAttribute('aria-hidden','true');
+      sheet.inert = true;
+      for (let index = 0; index < strips; index++) {
+        const strip = document.createElement('div');
+        const left = index * width / strips;
+        strip.style.cssText = 'position:absolute;overflow:hidden;top:0;left:' + left +
+          'px;width:' + (width / strips + 1) + 'px;height:' + height +
+          'px;transform-origin:left bottom';
+        const copy = template.cloneNode(true);
+        copy.style.left = -left + 'px';
+        strip.append(copy);
+        sheet.append(strip);
+        layers.push(strip);
+      }
+      current.append(sheet);
+      current.classList.add('news-flexing');
+    }
+    function bend(progress) {
+      const width = current.clientWidth;
+      const step = width / strips;
+      const direction = forward ? 1 : -1;
+      let x = forward ? 0 : width;
+      for (let offset = 0; offset < strips; offset++) {
+        const index = forward ? offset : strips - offset - 1;
+        const fraction = (offset + .5) / strips;
+        const angle = progress * 1.55 + Math.sin(Math.PI * progress) * fraction ** 2 * .93;
+        const scale = Math.max(.025, Math.cos(angle));
+        const left = forward ? x : x - step * scale;
+        const lift = -Math.sin(angle) * fraction ** 1.5 * 72;
+        const strip = layers[index];
+        if (strip) {
+          strip.style.transform = 'translate(' + (left - index * step) + 'px,' + lift + 'px) skewY(' +
+            (-direction * Math.sin(angle) * fraction * 12) + 'deg) scaleX(' + scale + ')';
+          strip.style.filter = 'brightness(' + (1 - Math.sin(angle) * fraction * .22) + ')';
+        }
+        x += direction * step * scale;
+      }
+    }
+    function finish(progress, commit) {
+      settling = true;
+      const destination = commit ? 1 : 0;
+      if (commit && !reduced.matches) startSheet();
+      function complete() {
+        current.querySelector('.news-flex-sheet')?.remove();
+        current.classList.remove('news-flexing');
+        layers = [];
+        if (commit) showPage(current,next);
+        settling = false;
+      }
+      if (!layers.length) { complete(); return; }
+      const started = performance.now();
+      function frame(now) {
+        const t = Math.min(1,(now-started)/(commit ? 390 : 230));
+        bend(progress + (destination-progress)*(1-(1-t)**2));
+        if (t < 1) requestAnimationFrame(frame);
+        else complete();
+      }
+      requestAnimationFrame(frame);
+    }
+    button.addEventListener('pointerdown', event => {
+      if (reduced.matches || event.button !== 0 || drag || settling) return;
+      ignoreClick = false;
+      drag = {x:event.clientX, y:event.clientY, progress:0, id:event.pointerId};
+      button.setPointerCapture(event.pointerId);
+    });
+    button.addEventListener('pointermove', event => {
+      if (!drag || drag.id !== event.pointerId) return;
+      const pull = (drag.x-event.clientX) * (forward ? 1 : -1);
+      const up = Math.max(0, drag.y-event.clientY);
+      drag.progress = Math.min(1,Math.max(0,(pull + up*.35)/Math.max(120,current.clientWidth*.55)));
+      if (drag.progress > .025) ignoreClick = true;
+      if (ignoreClick) {
+        startSheet();
+        bend(drag.progress);
+      }
+    });
+    function release(event) {
+      if (!drag || drag.id !== event.pointerId) return;
+      const {progress} = drag;
+      drag = null;
+      ignoreClick = ignoreClick || event.type !== 'pointerup';
+      if (ignoreClick) finish(progress, event.type === 'pointerup' && progress >= .42);
+
+    }
+    button.addEventListener('pointerup',release);
+    button.addEventListener('pointercancel',release);
+    button.addEventListener('lostpointercapture',release);
+    button.addEventListener('click', event => {
+      if (!settling && (!ignoreClick || event.detail === 0)) {
+        finish(0,true);
+      }
+      ignoreClick = false;
+    });
+  });
+})();
+
+</script>
+<style>body.rda-public-voice #rdaAuthGate,body.rda-public-voice #rdaPrivateShell{display:none!important}#raceVoicePublic[hidden],#raceVoicePublic form[hidden]{display:none}</style><section id="raceVoicePublic" hidden aria-labelledby="raceVoiceHeading" style="max-width:580px;margin:30px auto;padding:22px;background:#101f36;color:#eff6ff;border-radius:16px">
+  <h1 id="raceVoiceHeading">La voce dei piloti</h1>
+  <p id="raceVoiceEvent"></p>
+  <form hidden>
+    <label for="raceVoicePilot">Nickname o PSN ID</label>
+    <input id="raceVoicePilot" required minlength="2" maxlength="60" style="display:block;width:100%;margin:5px 0 16px">
+    <label for="raceVoiceText">Com’è andata la tua gara?</label>
+    <textarea id="raceVoiceText" required minlength="10" maxlength="1600" rows="7" style="display:block;width:100%;margin:5px 0 16px"></textarea>
+    <label><input type="checkbox" required> Autorizzo RDA Race News a pubblicare il mio contributo con il nickname indicato.</label>
+    <button type="submit" class="back-btn" style="display:block;margin-top:16px">Invia contributo</button>
+  </form>
+  <p role="status" aria-live="polite"></p>
+</section>
+<script type="module">
+const token = new URLSearchParams(location.search).get('voce');
+if (token !== null) {
+  const section = document.getElementById('raceVoicePublic');
+  document.body.classList.add('rda-public-voice');
+  section.hidden = false;
+  const status = section.querySelector('[role=status]');
+  const form = section.querySelector('form');
+  status.textContent = 'Caricamento della gara…';
+  try {
+    if (!/^[a-f0-9]{40}$/.test(token)) throw new Error('Link non valido.');
+    const A = await import('https://www.gstatic.com/firebasejs/12.19.0/firebase-app.js');
+    const F = await import('https://www.gstatic.com/firebasejs/12.19.0/firebase-firestore.js');
+    const db = F.getFirestore(A.initializeApp({"apiKey": "AIzaSyAb6OQDclhfEkbJKAUWDpT8MhwqEp9EioI", "authDomain": "rda-race-manager-c8138.firebaseapp.com", "projectId": "rda-race-manager-c8138", "storageBucket": "rda-race-manager-c8138.firebasestorage.app", "messagingSenderId": "628775504971", "appId": "1:628775504971:web:e9e8b2a0d2c0e670c1d1ce"}, 'rda-race-voice'));
+    const invite = await F.getDocFromServer(F.doc(db, 'rda_race_news_invites', token));
+    if (!invite.exists()) throw new Error('Link non disponibile.');
+    const race = invite.data();
+    document.getElementById('raceVoiceEvent').textContent = [race.championship, race.track, race.date].filter(Boolean).join(' · ');
+    status.textContent = '';
+    form.hidden = false;
+    const ref = F.doc(F.collection(db, 'rda_race_news_contributions'));
+    form.onsubmit = async event => {
+      event.preventDefault();
+      const button = form.querySelector('button');
+      if (button.disabled) return;
+      const pilot = document.getElementById('raceVoicePilot').value.trim();
+      const text = document.getElementById('raceVoiceText').value.trim();
+      if (pilot.length < 2 || text.length < 10) {
+        status.textContent = 'Inserisci il nickname e almeno 10 caratteri di racconto.';
+        return;
+      }
+      button.disabled = true;
+      status.textContent = 'Invio in corso…';
+      try {
+        await F.setDoc(ref, {token, eventId:race.eventId, pilot, text, consent:true, createdAt:F.serverTimestamp()});
+        form.hidden = true;
+        status.textContent = 'Contributo ricevuto. Grazie!';
+      } catch {
+        status.textContent = 'Invio non confermato. Verifica la connessione e il link, poi riprova.';
+        button.disabled = false;
+      }
+    };
+  } catch {
+    status.textContent = 'Il link è scaduto o non è disponibile. Chiedi un nuovo link alla redazione RDA.';
+  }
+}
+</script>
+
+</body></html>
