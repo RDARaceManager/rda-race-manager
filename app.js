@@ -766,7 +766,7 @@ function rdaLicenceCard(d){
     ?`<button type="button" id="rdaPenaltyToday">${total}<small>Penalità di oggi · Vedi comunicati →</small></button>`
     :`<span>${total}</span>`;
   const jolly=rdaJollyCard(d);
-  return `<h3>Patente RDA</h3><div class="identity-stats"><span>Punti Patente RDA: <b>${points} / 10</b></span>${tile}</div>${jolly}`;
+  return `<h3>Patente RDA</h3><div class="identity-stats"><span>Punti Patente RDA: <b>${points} / 10</b></span>${tile}</div>${window.RDAPilotWarnings?.render(d)||''}${jolly}`;
 }
 
 function rdaPenaltyDate(value){
@@ -1480,4 +1480,28 @@ window.RDAOpenReminderBriefing=date=>{const host=document.getElementById("rdaBri
  }
  function mount(driver,data){const host=document.getElementById('driverIdentityCard');if(!host)return;host.querySelector('#rdaPilotCareer')?.remove();const anchor=host.querySelector('.rda-my-championships');if(anchor)anchor.after(build(driver,data));}
  window.RDAPilotCareer=Object.freeze({analyse,build,mount});
+})();
+
+/* RDA_PILOT_WARNINGS_V1: display only; sanctions and licence stay authoritative. */
+(()=>{'use strict';
+ const make=(tag,text,cls)=>{const e=document.createElement(tag);if(text!=null)e.textContent=String(text);if(cls)e.className=cls;return e;};
+ const date=value=>{const d=new Date(value);return Number.isFinite(d.getTime())?new Intl.DateTimeFormat('it-IT',{timeZone:'Europe/Rome',day:'2-digit',month:'2-digit',year:'numeric'}).format(d):'Data non disponibile';};
+ function render(driver){
+  const known=Array.isArray(driver.rdaWarnings),seen=new Set();
+  const records=known?driver.rdaWarnings.filter(row=>{if(!row||!Number.isSafeInteger(row.id)||row.id<=0||typeof row.active!=='boolean'||seen.has(row.id))return false;seen.add(row.id);return true;}):[];
+  records.sort((a,b)=>String(b.createdAt||'').localeCompare(String(a.createdAt||''))||b.id-a.id);
+  const active=records.filter(r=>r.active),revoked=records.filter(r=>!r.active);
+  const box=make('details',null,'rda-pilot-warnings'+(active.length?' has-warnings':''));box.id='rdaPilotWarnings';
+  const summary=make('summary'),text=make('span');text.append(make('strong',known?'⚠ Warning registrati: '+active.length:'⚠ Warning'),make('small',known?(active.length?'Apri lo storico dei richiami':'Nessun richiamo attivo registrato'):'Disponibili dopo la prossima pubblicazione del Manager'));summary.append(text);box.append(summary);
+  const body=make('div',null,'rda-warning-body');box.append(body);
+  if(!known){body.append(make('p','Lo storico warning non è incluso in questa pubblicazione. Aggiorna i dati dal Manager.'));return box.outerHTML;}
+  const rule=make('p',null,'rda-warning-rule');rule.append(document.createTextNode('Regola RDA: '),make('strong','tre warning comportano −2 punti patente.'));body.append(rule);
+  const item=row=>{const article=make('article',null,'rda-warning-record');article.append(make('strong','Warning del '+date(row.createdAt)));const meta=[String(row.championship||''),String(row.track||'')].filter(Boolean).join(' · ');if(meta)article.append(make('p',meta));if(/^\d{4}-\d{2}-\d{2}$/.test(row.raceDate||''))article.append(make('p','Gara del '+row.raceDate.split('-').reverse().join('/')));article.append(make('p',String(row.reason||'Richiamo ufficiale RDA.')),make('small','Decisione RDA #'+row.id+(row.active?' · Attiva':' · Revocata, esclusa dal conteggio')));return article;};
+  if(active.length)for(const row of active)body.append(item(row));
+  else body.append(make('p','Nessun warning attivo risulta nel registro pubblicato per questo pilota.'));
+  if(revoked.length){const old=make('details',null,'rda-warning-revoked');old.append(make('summary','Richiami revocati ('+revoked.length+')'));for(const row of revoked)old.append(item(row));body.append(old);}
+  body.append(make('p','Il totale mostra i richiami attivi registrati. I warning revocati sono esclusi. Le decurtazioni sono gestite nel Manager; questo riquadro non sottrae punti.','rda-warning-note'));
+  return box.outerHTML;
+ }
+ window.RDAPilotWarnings=Object.freeze({render});
 })();
