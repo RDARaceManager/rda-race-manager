@@ -687,3 +687,21 @@ button.rda-my-champs-row{width:100%;min-height:54px;text-align:left;background:t
 
 /* RDA_PILOT_WARNINGS_V1 */
 .rda-pilot-warnings{margin:18px 0;border:1px solid #3b7582;border-radius:15px;background:#102b36;color:#edf6ff;overflow:hidden}.rda-pilot-warnings.has-warnings{border-color:#b78a42;background:#202332}.rda-pilot-warnings>summary{padding:18px;min-height:44px;cursor:pointer}.rda-pilot-warnings>summary>span{display:inline;overflow-wrap:anywhere}.rda-pilot-warnings>summary strong{font-size:1rem;color:#a6e6e9}.rda-pilot-warnings.has-warnings>summary strong{color:#ffe1a0}.rda-pilot-warnings>summary small{display:block;margin:7px 0 0 18px;font-size:.81rem;line-height:1.5;color:#bbd1df}.rda-warning-body{padding:0 18px 18px;overflow-wrap:anywhere}.rda-warning-body p{font-size:.85rem;color:#c3d4df;line-height:1.65;margin:8px 0}.rda-warning-rule{padding-bottom:13px;border-bottom:1px solid #55616a}.rda-warning-rule strong{color:#f7d99e}.rda-warning-record{padding:13px 0;border-bottom:1px solid #49515d}.rda-warning-record>strong{display:block;font-size:.9rem;line-height:1.6}.rda-warning-record>small{font-size:.74rem;line-height:1.5;color:#b9c9d6;display:block;margin-top:8px}.rda-warning-body .rda-warning-note{font-size:.74rem;margin-top:15px;color:#b9cad8}.rda-warning-revoked{margin-top:14px}.rda-warning-revoked>summary{padding:12px 0;font-size:.85rem;cursor:pointer;min-height:44px}
+
+/* RDA_AFTER_RACE_V1 */
+.rda-after-race{margin:12px 0;padding:0;overflow:hidden}
+.rda-after-race summary{padding:15px 16px;cursor:pointer;font-weight:750;color:#c5f6ff;list-style-position:inside}
+.rda-after-race summary span{float:right;font-size:.8em;font-weight:500}
+.rda-after-race[open] summary{border-bottom:1px solid #33536b}
+.rda-after-race .after-content{padding:0 16px 16px}
+.rda-after-race label{display:block;margin:14px 0 8px}
+.rda-after-race input:not([type=checkbox]),.rda-after-race select,.rda-after-race textarea{display:block;box-sizing:border-box;width:100%;margin-top:7px;max-width:100%;padding:11px;background:#102239;color:#f2f7ff;border:1px solid #426176;border-radius:9px;font:inherit}
+.rda-after-race .after-consent{display:flex;align-items:flex-start;gap:8px;font-size:.9em}
+.rda-after-race [hidden]{display:none!important}
+.rda-after-race .after-status{color:#bceff5}
+.rda-after-race .after-race{padding:12px;border-left:3px solid #5ae0eb;background:#102239;overflow-wrap:anywhere}
+.rda-after-race button{margin-top:10px;max-width:100%;border:1px solid #4f8597;background:#132d40;color:#bbf6fc;padding:11px 16px;border-radius:10px;font:inherit;font-weight:650;cursor:pointer}
+.rda-after-race button[type=submit]{width:100%;background:#237b91;color:#f3fcff}
+.rda-after-race button:disabled{opacity:.55;cursor:default}
+.rda-after-race button:focus-visible,.rda-after-race summary:focus-visible{outline:2px solid #76e7ed;outline-offset:3px}
+@media(max-width:380px){.rda-after-race summary span{float:none;display:block;margin-top:3px}}
