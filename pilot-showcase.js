@@ -20,16 +20,48 @@
   stage.append(identity);return stage;
  }
  function button(label,fn,cls){const b=make('button',label,cls);b.type='button';b.onclick=fn;return b;}
+ let spotlight=null,spotlightTimer=null;
+ const fallbackPlans=new WeakMap();
+ function halfday(){
+  const parts=new Intl.DateTimeFormat('it-IT',{timeZone:'Europe/Rome',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',hourCycle:'h23'}).formatToParts(new Date());
+  const values=Object.fromEntries(parts.map(p=>[p.type,p.value]));
+  return Math.floor(Date.UTC(Number(values.year),Number(values.month)-1,Number(values.day))/86400000)*2+(Number(values.hour)>=12?1:0);
+ }
+ function rotation(data,pilots){
+  const v=data.pilotShowcase?.rotation;
+  if(v?.schema===1&&v.hours===12&&v.timeZone==='Europe/Rome'&&Number.isSafeInteger(v.anchorSlot)&&Array.isArray(v.driverIds)&&v.driverIds.length&&v.driverIds.length<=10000&&v.driverIds.every(i=>Number.isSafeInteger(i)&&i>0))return v;
+  // Cached legacy exports still rotate locally; no requests or tracking are needed.
+  if(!fallbackPlans.has(data)){
+   const ids=pilots.map(d=>Number(d.driver_id)),index=Math.floor(Date.now()/86400000)%ids.length;
+   fallbackPlans.set(data,{anchorSlot:halfday(),driverIds:ids.slice(index).concat(ids.slice(0,index))});
+  }
+  return fallbackPlans.get(data);
+ }
+ function stopSpotlightTimer(){clearTimeout(spotlightTimer);spotlightTimer=null;}
+ function refreshSpotlight(){
+  stopSpotlightTimer();
+  const state=spotlight;if(!state||!state.section.isConnected||document.visibilityState==='hidden')return;
+  const slot=halfday(),plan=rotation(state.data,state.pilots),byId=new Map(state.pilots.map(d=>[Number(d.driver_id),d]));
+  const start=((slot-plan.anchorSlot)%plan.driverIds.length+plan.driverIds.length)%plan.driverIds.length;
+  let d=null;
+  for(let offset=0;offset<plan.driverIds.length;offset++){d=byId.get(plan.driverIds[(start+offset)%plan.driverIds.length]);if(d)break;}
+  d=d||state.pilots[0];
+  const key=slot+':'+d.driver_id;
+  if(state.drawn!==key){
+   state.section.replaceChildren(make('div','PILOTA SOTTO I RIFLETTORI','rda-showcase-eyebrow'),art(d,state.data));
+   state.section.append(button('Conosci il pilota',()=>state.open(d.driver_id),'rda-showcase-primary'),make('small','Un nuovo volto alle 00:00 e alle 12:00, ora italiana.'));
+   state.drawn=key;
+  }
+  // Check on minute boundaries; refresh immediately after background suspension.
+  spotlightTimer=setTimeout(refreshSpotlight,60000-(Date.now()%60000)+10);
+ }
  function home(data,open){
-  document.getElementById('rdaPilotSpotlight')?.remove();
+  stopSpotlightTimer();spotlight=null;document.getElementById('rdaPilotSpotlight')?.remove();
   if(!enabled(data,'spotlight'))return;
   const pilots=(data.drivers||[]).filter(d=>card(d)).sort((a,b)=>Number(a.driver_id)-Number(b.driver_id));
   const host=document.querySelector('[data-view="home"] .home-live');if(!host||!pilots.length)return;
-  // Same UTC calendar day, same pilot for everyone; no timers or tracking.
-  const d=pilots[Math.floor(Date.now()/86400000)%pilots.length],section=make('section',null,'rda-showcase-spotlight');section.id='rdaPilotSpotlight';
-  section.append(make('div','PILOTA SOTTO I RIFLETTORI','rda-showcase-eyebrow'),art(d,data));
-  section.append(button('Conosci il pilota',()=>open(d.driver_id),'rda-showcase-primary'),make('small','Ogni giorno un volto della community.'));
-  host.after(section);
+  const section=make('section',null,'rda-showcase-spotlight');section.id='rdaPilotSpotlight';host.after(section);
+  spotlight={data,open,pilots,section,drawn:null};refreshSpotlight();
  }
  function participants(champ,data){
   const canonical=id=>{let n=Number(id);const seen=new Set();while(data.canonicalDriverIds?.[n]!=null&&!seen.has(n)){seen.add(n);n=Number(data.canonicalDriverIds[n]);}return n;};
@@ -71,6 +103,8 @@
   const host=document.getElementById('championshipRegulation');if(!host)return;
   const entry=make('div');entry.id='rdaShowcaseGridEntry';entry.append(button('Scopri i protagonisti',()=>showGrid(champ,data,open),'rda-showcase-primary'));host.after(entry);
  }
- window.addEventListener('pagehide',close);
+ window.addEventListener('pagehide',()=>{close();stopSpotlightTimer();});
+ window.addEventListener('pageshow',refreshSpotlight);
+ document.addEventListener('visibilitychange',refreshSpotlight);
  window.RDAPilotShowcase=Object.freeze({home,championship,participants,clearGrid,close});
 })();
