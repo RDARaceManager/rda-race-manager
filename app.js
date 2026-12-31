@@ -1510,47 +1510,54 @@ window.RDAOpenReminderBriefing=date=>{const host=document.getElementById("rdaBri
 
 /* RDA_AFTER_RACE_V1: private editorial submissions, no automatic newspaper publication. */
 (()=>{'use strict';let generation=0,box=null,timer=null,visibility=null;
-const day=()=>new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Rome',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+const day=(at=new Date())=>{
+ const parts=new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Rome',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',hourCycle:'h23'}).formatToParts(at);
+ const p=Object.fromEntries(parts.map(x=>[x.type,x.value]));
+ const d=new Date(Date.UTC(Number(p.year),Number(p.month)-1,Number(p.day)));
+ if(Number(p.hour)<6)d.setUTCDate(d.getUTCDate()-1);
+ return d.toISOString().slice(0,10);
+};
 function clear(){generation++;clearInterval(timer);timer=null;if(visibility)document.removeEventListener('visibilitychange',visibility);visibility=null;box?.remove();box=null;}
 function mount({F,db,user}){
  clear();const current=generation,host=document.querySelector('[data-view="home"] .home-menu');if(!host)return;
  const section=document.createElement('details');box=section;section.className='rda-after-race panel';section.id='rdaAfterRace';
- section.innerHTML='<summary>💬 Racconta la tua gara <span>Apri ▾</span></summary><div class="after-content"><p>Il tuo commento arriva alla redazione per il giornale. Un invio al giorno.</p><p role="status" class="after-status"></p><button type="button" class="after-retry">Aggiorna</button><form hidden><label>Il tuo PSN<input class="after-pilot" readonly></label><label>Campionato<select class="after-champ" required></select></label><p class="after-race"></p><label>Il tuo commento<textarea required minlength="10" maxlength="1600" rows="5" placeholder="Racconta la gara che hai disputato oggi"></textarea></label><label class="after-consent"><input type="checkbox" required> Autorizzo la pubblicazione del commento nel giornale RDA.</label><button type="submit">Invia alla redazione</button></form></div>';
+ section.innerHTML='<summary>💬 Racconta la tua gara <span>Apri ▾</span></summary><div class="after-content"><p>Il tuo commento arriva alla redazione per il giornale. Un invio per giornata di gara, fino alle 06:00 del mattino successivo.</p><p role="status" class="after-status"></p><button type="button" class="after-retry">Aggiorna</button><form hidden><label>Il tuo PSN<input class="after-pilot" readonly></label><label>Campionato<select class="after-champ" required></select></label><p class="after-race"></p><label>Il tuo commento<textarea required minlength="10" maxlength="1600" rows="5" placeholder="Racconta la gara indicata qui sopra"></textarea></label><label class="after-consent"><input type="checkbox" required> Autorizzo la pubblicazione del commento nel giornale RDA.</label><button type="submit">Invia alla redazione</button></form></div>';
  host.before(section);const q=s=>section.querySelector(s),status=q('.after-status'),form=q('form'),select=q('select'),submit=q('[type=submit]');
  const token=new URLSearchParams(location.search).get('voce');let profile=null,manifest=null,races=[],loadedDay=null,loading=false,sending=false,linkRace=null,loadRevision=0;
  const active=()=>current===generation&&section.isConnected;
  const say=t=>{if(active())status.textContent=t;};
  const chosen=()=>races.find(r=>r.championshipId===select.value);
- function displayRace(){const r=chosen();q('.after-race').textContent=r?`${r.date} · ${r.track}`:'';}
+ function displayRace(){const r=chosen();const close=r?new Date(r.isoDate+'T12:00:00Z'):null;if(close)close.setUTCDate(close.getUTCDate()+1);const closing=close?new Intl.DateTimeFormat('it-IT',{timeZone:'UTC',day:'2-digit',month:'2-digit'}).format(close):'';q('.after-race').textContent=r?`Gara del ${r.date} · ${r.track} · Commenti fino alle 06:00 del ${closing}`:'';}
  function receiptRef(d){return F.doc(db,'rda_race_news_daily_receipts',`${profile.driverId}_${d}`);}
  async function load(){
-  if(loading||sending||!active())return;loading=true;const rev=++loadRevision,today=day();form.hidden=true;q('.after-retry').disabled=true;say('Controllo della gara di oggi…');
+  if(loading||sending||!active())return;loading=true;const rev=++loadRevision,today=day();form.hidden=true;q('.after-retry').disabled=true;say('Controllo della gara da commentare…');
   try{
    const [p,m]=await Promise.all([F.getDocFromServer(F.doc(db,'rda_race_news_profiles',user.uid)),F.getDocFromServer(F.doc(db,'rda_race_news_days',today))]);
    if(!active()||rev!==loadRevision)return;
+   if(loadedDay&&loadedDay!==today)form.reset();
    loadedDay=today;
    if(!p.exists()){say('Il tuo account deve essere associato alla scheda pilota. Contatta la redazione RDA.');return;}
    profile=p.data();
    const receipt=await F.getDocFromServer(receiptRef(today));if(!active()||rev!==loadRevision)return;
-   if(receipt.exists()){say('Hai già inviato il tuo commento di oggi. Grazie! Lo troviamo nella raccolta della redazione.');return;}
-   if(!m.exists()){say('La gara di oggi non è ancora disponibile. Riprova dopo la pubblicazione del Manager.');return;}
+   if(receipt.exists()){say('Hai già inviato il commento per questa giornata di gara. Grazie! Lo troviamo nella raccolta della redazione.');return;}
+   if(!m.exists()){say('La gara da commentare non è ancora disponibile. Riprova dopo la pubblicazione del Manager.');return;}
    manifest=m.data();races=Object.values(manifest.races||{}).filter(r=>r.isoDate===today&&r.championshipId&&r.eventId).sort((a,b)=>a.championship.localeCompare(b.championship,'it'));
-   if(!races.length){say('Non ci sono gare programmate per oggi con data e circuito definiti.');return;}
+   if(!races.length){say('Non ci sono gare da commentare per questa giornata di gara con data e circuito definiti.');return;}
    if(token!==null){
     if(!/^[a-f0-9]{40}$/.test(token)){say('Link non valido. Richiedi un nuovo link alla redazione.');return;}
     const invite=await F.getDocFromServer(F.doc(db,'rda_race_news_invites',token));if(!active()||rev!==loadRevision)return;
     linkRace=invite.exists()?races.find(r=>r.eventId===invite.data().eventId):null;
-    if(!linkRace){say('Questo link non riguarda una gara di oggi. Apri RDA Mobile senza il link oppure chiedi quello aggiornato.');return;}
+    if(!linkRace){say('Questo link non riguarda la giornata di gara aperta. I commenti chiudono alle 06:00 del mattino successivo. Apri RDA Mobile senza il link oppure chiedi quello aggiornato.');return;}
    }
    select.replaceChildren();for(const r of races){const o=document.createElement('option');o.value=r.championshipId;o.textContent=r.championship;select.append(o);}
    if(linkRace){select.value=linkRace.championshipId;select.disabled=true;}else select.disabled=false;
-   q('.after-pilot').value=profile.pilot;displayRace();form.hidden=false;submit.disabled=false;say('La gara è assegnata automaticamente. Commenta dopo aver corso.');
+   q('.after-pilot').value=profile.pilot;displayRace();form.hidden=false;submit.disabled=false;say('La gara è assegnata automaticamente. Controlla data e circuito e commenta dopo aver corso.');
   }catch(e){if(active())say('Impossibile verificare la gara o il link. Controlla la connessione e premi Aggiorna.');}
   finally{loading=false;if(active())q('.after-retry').disabled=false;}
  }
  form.addEventListener('submit',async e=>{
   e.preventDefault();if(sending||!form.reportValidity()||!active())return;
-  if(loadedDay!==day()){say('È cambiato il giorno: aggiorna la gara prima di inviare.');form.hidden=true;return;}
+  if(loadedDay!==day()){say('Sono le 06:00 o è cambiata la giornata di gara: aggiorna prima di inviare.');form.hidden=true;return;}
   const race=chosen(),text=q('textarea').value.trim();if(!race||text.length<10){say('Scrivi almeno 10 caratteri.');return;}
   sending=true;submit.disabled=true;say('Invio in corso…');
   const date=loadedDay,messageId=`daily_${profile.driverId}_${date}`,ref=receiptRef(date);
@@ -1564,14 +1571,14 @@ function mount({F,db,user}){
    if(active()){form.reset();form.hidden=true;say('Commento ricevuto. Grazie! La redazione deciderà l’inserimento nel giornale.');}
   }catch(e){
    if(active()){
-    if(e.message==='ALREADY_SENT'){form.hidden=true;say('Hai già inviato il commento di oggi, anche da un altro dispositivo o link.');}
+    if(e.message==='ALREADY_SENT'){form.hidden=true;say('Hai già inviato il commento per questa giornata di gara, anche da un altro dispositivo o link.');}
     else {say('Invio non confermato. Premi Aggiorna per controllare prima di riprovare. Il testo resta qui.');submit.disabled=true;}
    }
   }finally{sending=false;}
  });
  select.addEventListener('change',displayRace);q('.after-retry').onclick=load;
  section.addEventListener('toggle',()=>{if(section.open&&loadedDay!==day())load();});
- visibility=()=>{if(document.visibilityState==='visible'&&loadedDay&&loadedDay!==day()){loadedDay=null;form.hidden=true;say('È cambiata la giornata. Aggiorna per vedere la nuova gara.');if(section.open)load();}};
+ visibility=()=>{if(document.visibilityState==='visible'&&loadedDay&&loadedDay!==day()){form.reset();loadedDay=null;form.hidden=true;say('La raccolta della gara precedente è chiusa alle 06:00. Aggiorna per vedere la nuova giornata di gara.');if(section.open)load();}};
  document.addEventListener('visibilitychange',visibility);timer=setInterval(visibility,30000);
  if(token!==null){if(typeof go==='function')go('home');section.open=true;load();section.scrollIntoView?.({block:'start'});}
  }
