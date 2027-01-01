@@ -38,7 +38,22 @@
   }else{ctx.fillStyle=v.color;ctx.fillText(v.number,x,y);}
   ctx.restore();
  }
- async function draw(canvas,driver,data,value){
+ function paintCategory(ctx,value){
+  if(!value)return;
+  const x=660,y=506,w=224,h=145,c=value.color;
+  ctx.save();ctx.shadowColor=c;ctx.shadowBlur=15;
+  polygon(ctx,[[x+12,y],[x+w-12,y],[x+w,y+12],[x+w,y+h-12],[x+w-12,y+h],[x+12,y+h],[x,y+h-12],[x,y+12]],gradient(ctx,y,h,[[0,'#1c3147'],[.47,'#091625'],[1,'#183048']]),c,3);
+  ctx.shadowBlur=0;ctx.globalAlpha=.6;round(ctx,x+12,y+10,w-24,3,1,c);ctx.globalAlpha=1;
+  text(ctx,'CATEGORIA',x+w/2,y+31,14,'#d6e8f5','center','bold');
+  text(ctx,value.category.toUpperCase(),x+w/2,y+80,42,gradient(ctx,y+42,45,[[0,'#ffffff'],[.32,'#ecf3fa'],[.55,c],[1,c]]),'center','italic 900',w-20);
+  const words=value.championship.split(/\s+/);let lines=[''];ctx.font='bold 14px Arial';
+  for(const word of words){const i=lines.length-1,trial=(lines[i]+' '+word).trim();if(ctx.measureText(trial).width>w-26&&lines[i])lines.push(word);else lines[i]=trial;}
+  const full=lines.length>2?lines.slice(0,1).concat(lines.slice(1).join(' ')):lines;
+  full.slice(0,2).forEach((line,i)=>text(ctx,line,x+w/2,y+105+i*17,14,'#d5e6f5','center','bold',w-20));
+  if(value.mode==='trial')text(ctx,'PROVA',x+w/2,y+137,11,c,'center','bold');
+  ctx.restore();
+ }
+ async function draw(canvas,driver,data,value,championshipId){
   const v=configuration(value,true);if(!v)throw Error('Figurina non valida');const avatar=await image(v.avatar),ctx=canvas.getContext('2d');canvas.width=960;canvas.height=1440;
   const accent=v.color,metal=gradient(ctx,0,1440,[[0,'#f1f5fa'],[.12,'#586777'],[.2,'#dce4ef'],[.5,'#465766'],[.8,'#e8edf5'],[1,'#8fa2b2']]);
   ctx.clearRect(0,0,960,1440);ctx.fillStyle='#061322';ctx.fillRect(0,0,960,1440);
@@ -53,6 +68,7 @@
   const area={x:72,y:230,w:650,h:680},scale=Math.min(area.w/avatar.width,area.h/avatar.height),w=avatar.width*scale,h=avatar.height*scale;
   ctx.drawImage(avatar,area.x+(area.w-w)/2,area.y+area.h-h,w,h);
   number(ctx,v,872,430,v.number.length>2?175:222);
+  paintCategory(ctx,window.RDACategories?.pilotCategory?.(driver,data,championshipId));
   round(ctx,64,938,832,160,20,gradient(ctx,938,160,[[0,'#122c43'],[.5,'#081421'],[1,'#15344a']]),accent,3);
   text(ctx,driver.name||'Pilota RDA',480,1044,78,silver,'center','900',790);
   round(ctx,64,1110,832,67,12,gradient(ctx,1110,67,[[0,'#c9d6e0'],[.5,'#536675'],[1,'#dce7ed']]),'#d5e0e9',2);text(ctx,data.pilotShowcase?.titles!==false&&v.title?v.title:'PILOTA RDA',480,1158,v.title?30:39,'#102232','center','italic 900',790);
@@ -68,13 +84,24 @@
   const header=document.createElement('div');header.className='rda-figurina-dialog-head';const h=document.createElement('h2');h.textContent='La mia figurina';h.id='rdaFigurinaTitle';dialog.setAttribute('aria-labelledby',h.id);
   const button=document.createElement('button');button.type='button';button.textContent='Chiudi';button.className='rda-figurina-close';button.onclick=close;header.append(h,button);
   const holder=document.createElement('div');holder.className='rda-figurina-art';const canvas=document.createElement('canvas');canvas.setAttribute('role','img');canvas.setAttribute('aria-label','Figurina personale RDA');holder.append(canvas);
-  const status=document.createElement('p');status.className='rda-figurina-status';status.setAttribute('role','status');dialog.append(header,holder,status);dialog.addEventListener('close',()=>{ticket++;status.textContent='';});dialog.addEventListener('click',event=>{if(event.target!==dialog)return;const r=dialog.getBoundingClientRect();if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)close();});document.body.append(dialog);active=dialog;
-  dialog.parts={canvas,status};return dialog;
+  const categoryControls=document.createElement('div');categoryControls.className='rda-figurina-category-controls';categoryControls.hidden=true;
+  const status=document.createElement('p');status.className='rda-figurina-status';status.setAttribute('role','status');dialog.append(header,categoryControls,holder,status);dialog.addEventListener('close',()=>{ticket++;status.textContent='';});dialog.addEventListener('click',event=>{if(event.target!==dialog)return;const r=dialog.getBoundingClientRect();if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)close();});document.body.append(dialog);active=dialog;
+  dialog.parts={canvas,status,categoryControls};return dialog;
  }
- async function open(driver,data,value){
-  const dialog=getDialog(),stamp=++ticket,{canvas,status}=dialog.parts;canvas.hidden=true;status.textContent='Preparazione figurina…';if(!dialog.open)dialog.showModal();
+ async function open(driver,data,value,championshipId){
+  const dialog=getDialog(),stamp=++ticket,{canvas,status,categoryControls}=dialog.parts;
+  const category=window.RDACategories?.pilotCategory?.(driver,data,championshipId);
+  categoryControls.replaceChildren();categoryControls.hidden=!category||category.choices.length<2;dialog.classList.toggle('has-category-choices',!categoryControls.hidden);
+  if(!categoryControls.hidden){
+   const label=document.createElement('label');label.textContent='Campionato della categoria';const select=document.createElement('select');select.setAttribute('aria-label','Categoria sulla figurina: scegli campionato');
+   for(const c of category.choices){const option=document.createElement('option');option.value=c.id;option.textContent=c.name+' · '+c.category;select.append(option);}
+   select.value=category.championshipId;select.onchange=()=>open(driver,data,value,select.value);label.append(select);categoryControls.append(label);
+  }
+  canvas.hidden=true;status.textContent='Preparazione figurina…';if(!dialog.open)dialog.showModal();
   try{
-   await draw(canvas,driver,data,value);if(stamp!==ticket||!dialog.open)return;canvas.hidden=false;canvas.setAttribute('aria-label','Figurina di '+driver.name+', numero '+value.number);status.textContent='Avatar e numero personalizzati · statistiche dell’ultima pubblicazione.';
+   const painted=document.createElement('canvas');await draw(painted,driver,data,value,category?.championshipId);if(stamp!==ticket||!dialog.open)return;
+   canvas.width=painted.width;canvas.height=painted.height;canvas.getContext('2d').drawImage(painted,0,0);canvas.hidden=false;
+   canvas.setAttribute('aria-label','Figurina di '+driver.name+', numero '+value.number+(category?', categoria '+category.category+', '+category.championship:''));status.textContent='Avatar e numero personalizzati · statistiche dell’ultima pubblicazione.';
   }catch(error){if(stamp===ticket)status.textContent='Avatar non disponibile. Riprova dopo aver verificato la connessione.';}
  }
  function mount(driver,data){
