@@ -1,7 +1,9 @@
-const CACHE='rda-commenti-06-v1';
+const CACHE='rda-distintivi-categoria-v1';
 // Added only a versioned app asset; existing push handlers are retained.
 const REGULATION_CACHE='rda-regulation-documents-v1';
-const ASSETS=['./styles.css?v=rda-commenti-home-v1','./app.js?v=rda-commenti-06-v1','./pilot-showcase.js?v=12h-v1','./pilot-showcase.css?v=1','./pilot-card.js?v=showcase-1','./pilot-card.css?v=showcase-1','./app.js?v=rda-showcase-20261217-v1','./app.js?v=rda-jolly-2027-v1','./','./index.html','./styles.css','./app.js','./manifest.webmanifest','./assets/rda-mark.png?v=rda-logo-v38','./assets/rda-icon-192.png?v=rda-logo-v38','./assets/rda-icon-512.png?v=rda-logo-v38','./assets/rda-icon-maskable-512.png?v=rda-logo-v38','./assets/apple-touch-icon.png?v=rda-logo-v38','./assets/calendario-settembre-2026.jpg','./assets/rda-home-hero-v460.png'];
+const RDA_CATEGORY_ASSETS=['./rda-categories.js?v=badge-v1','./rda-categories.css?v=badge-v1'];
+const ASSETS=['./styles.css?v=rda-commenti-home-v1','./app.js?v=rda-categorie-v1','./pilot-showcase.js?v=12h-v1','./pilot-showcase.css?v=1','./pilot-card.js?v=category-badge-v1','./pilot-card.css?v=showcase-1','./app.js?v=rda-showcase-20261217-v1','./app.js?v=rda-jolly-2027-v1','./','./index.html','./styles.css','./app.js','./manifest.webmanifest','./assets/rda-mark.png?v=rda-logo-v38','./assets/rda-icon-192.png?v=rda-logo-v38','./assets/rda-icon-512.png?v=rda-logo-v38','./assets/rda-icon-maskable-512.png?v=rda-logo-v38','./assets/apple-touch-icon.png?v=rda-logo-v38','./assets/calendario-settembre-2026.jpg','./assets/rda-home-hero-v460.png'];
+ASSETS.push(...RDA_CATEGORY_ASSETS);
 ASSETS.push("./app.js?v=rda-ranking-evolution-20261201","./styles.css");
 
 ASSETS.push("./app.js?v=rda-mobile-layout-20261201","./styles.css");
