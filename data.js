@@ -178218,9 +178218,8 @@ window.RDA_DATA = {
       "schema": 1,
       "hours": 12,
       "timeZone": "Europe/Rome",
-      "anchorSlot": 41639,
+      "anchorSlot": 41640,
       "driverIds": [
-        183,
         187,
         205,
         213,
@@ -178267,17 +178266,28 @@ window.RDA_DATA = {
         113,
         116,
         136,
-        170
+        170,
+        183
       ]
     }
   },
   "rdaAfterRace": {
     "schema": 1,
-    "date": "2027-01-01",
-    "races": {}
+    "date": "2027-01-02",
+    "races": {
+      "17": {
+        "championshipId": "17",
+        "championship": "RDA Torneo di Natale",
+        "track": "Mount Panorama Motor Racing Circuit",
+        "isoDate": "2027-01-02",
+        "date": "02.01.2027",
+        "eventId": "race-6c318ee31dae9f77ff6af322588af248c33c111919744506ed05288c6d83a5da"
+      }
+    }
   },
   "rdaCategories": {
     "schema": 1,
+    "enabled": true,
     "groups": [
       "Elite",
       "Pro",
