@@ -3,7 +3,7 @@
 const groups=['Generale','Elite','Pro','Sport','Rookie'],selected=new Map();
 const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n;};
 const escape=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-function config(data,cid){return data.rdaCategories?.championships?.[String(cid)];}
+function config(data,cid){if(data.rdaCategories?.enabled===false)return null;const c=data.rdaCategories?.championships?.[String(cid)];return c&&['trial','official'].includes(c.mode)?c:null;}
 function filters(id,anchor,key,cfg,refresh){
  let bar=document.getElementById(id);
  if(!cfg){bar?.remove();return 'Generale';}
@@ -33,7 +33,7 @@ function championship(ch,data){
 }
 function race(r,data){
  const host=document.getElementById('resultsTable'),modes=document.getElementById('rdaRaceResultModes');if(!host||!modes)return;
- const entries=Object.entries(data.rdaCategories?.championships||{}).filter(([cid,c])=>c.name===r.championship&&c.races.some(x=>Number(x.eventId)===Number(r.eventId)));
+ const entries=Object.entries(data.rdaCategories?.enabled===false?{}:(data.rdaCategories?.championships||{})).filter(([cid,c])=>config(data,cid)&&c.name===r.championship&&c.races.some(x=>Number(x.eventId)===Number(r.eventId)));
  const [cid,cfg]=entries.length===1?entries[0]:[null,null];
  let anchor=document.getElementById('rdaRaceCategoryAnchor');if(!anchor){anchor=el('div');anchor.id='rdaRaceCategoryAnchor';modes.after(anchor);}
  const group=filters('rdaRaceCategoryFilter',anchor,'race-'+cid,cfg,()=>renderSelectedRace(Number(document.getElementById('raceResultSelect')?.value||0)));
@@ -52,7 +52,7 @@ function race(r,data){
  const heading=document.querySelector('#rdaRacePoints .race-points-heading');if(heading)heading.textContent=`${group} · Punti di categoria${r.gara?' · Gara '+r.gara:''}`;
  const header=document.querySelectorAll('#rdaRacePoints th');if(header[2])header[2].textContent='Punti categoria';
 }
-const CATEGORY_COLORS=Object.freeze({Elite:'#edc567',Pro:'#67ddf2',Sport:'#c19aff',Rookie:'#79e6ad'});
+const CATEGORY_COLORS=Object.freeze({Elite:'#edc567',Pro:'#67ddf2',Sport:'#bc91f5',Rookie:'#79e6ad'});
 const pilotChoices=new Map();
 function categoryEntries(driver,data){
  return Object.entries(driver.rdaCategories||{}).map(([cid,category])=>({cid,category,ch:config(data,cid)}))
