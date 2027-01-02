@@ -2251,9 +2251,7 @@ window.RDA_DATA = {
         "avatar": "assets/pilot-cards/7911d64fdd202603df94ef5c66e707a59108d22601fb798f6a955cd962ddcd32.webp",
         "schema": 1
       },
-      "rdaCategories": {
-        "17": "Elite"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "brown_dsc",
@@ -2285,9 +2283,7 @@ window.RDA_DATA = {
       "rdaJollyUsedAt": null,
       "quarterBonus": 0,
       "rankingBase": 873.75,
-      "rdaCategories": {
-        "17": "Elite"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Caciotta_95",
@@ -2327,9 +2323,7 @@ window.RDA_DATA = {
         "avatar": "assets/pilot-cards/85687e638a16c0ad9e2bd991ef96e664fe7f3e8ec56106b01f7a7df6b334b683.webp",
         "schema": 1
       },
-      "rdaCategories": {
-        "17": "Elite"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "MaxMossa",
@@ -2373,9 +2367,7 @@ window.RDA_DATA = {
       "rdaJollyUsedAt": null,
       "quarterBonus": 0,
       "rankingBase": 713.34,
-      "rdaCategories": {
-        "17": "Elite"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "gancio-criptico",
@@ -2400,9 +2392,7 @@ window.RDA_DATA = {
       "rdaJollyUsedAt": null,
       "quarterBonus": 0,
       "rankingBase": 675.81,
-      "rdaCategories": {
-        "17": "Elite"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "gallo_opc_2",
@@ -2459,9 +2449,7 @@ window.RDA_DATA = {
       "rdaLatestPenaltyAt": "2026-12-27T08:48:22+00:00",
       "quarterBonus": 0,
       "rankingBase": 675.4,
-      "rdaCategories": {
-        "17": "Elite"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "MMRT_CERQUI83",
@@ -2495,9 +2483,7 @@ window.RDA_DATA = {
         "avatar": "assets/pilot-cards/393a46ca7899949b735760dbaaca326e8e646fc6e94a9e1a9072bde501b9b892.webp",
         "schema": 1
       },
-      "rdaCategories": {
-        "17": "Elite"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "SpeedSparco",
@@ -2541,9 +2527,7 @@ window.RDA_DATA = {
       "rdaJollyUsedAt": null,
       "quarterBonus": 0,
       "rankingBase": 638.33,
-      "rdaCategories": {
-        "17": "Elite"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "AT29Andrea",
@@ -2576,9 +2560,7 @@ window.RDA_DATA = {
       "rdaLatestPenaltyAt": "2026-09-22T15:57:41+00:00",
       "quarterBonus": 0,
       "rankingBase": 622.0,
-      "rdaCategories": {
-        "17": "Elite"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Twitc_Simomazz86",
@@ -2618,9 +2600,7 @@ window.RDA_DATA = {
         "avatar": "assets/pilot-cards/b741165bbf7c48bfca81c291b4ac4ed2bc31a4dfce5ae2b2389f3438ad3161b6.webp",
         "schema": 1
       },
-      "rdaCategories": {
-        "17": "Elite"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "NICOLACI1966",
@@ -2661,9 +2641,7 @@ window.RDA_DATA = {
         "avatar": "assets/pilot-cards/6cf264e6696ae6d1ab8883c5a32ab6e46a03908de85df6ad219b8c2bd733bcc2.webp",
         "schema": 1
       },
-      "rdaCategories": {
-        "17": "Elite"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "PYX69",
@@ -2703,9 +2681,7 @@ window.RDA_DATA = {
         "avatar": "assets/pilot-cards/b34b872970d80ca8f6719347b8d0259911e023a0fc75a7a68e9a3a040edaff03.webp",
         "schema": 1
       },
-      "rdaCategories": {
-        "17": "Elite"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "a88312alfa",
@@ -2730,9 +2706,7 @@ window.RDA_DATA = {
       "rdaJollyUsedAt": null,
       "quarterBonus": 0,
       "rankingBase": 465.21,
-      "rdaCategories": {
-        "17": "Elite"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "forte984riso",
@@ -2776,9 +2750,7 @@ window.RDA_DATA = {
       "rdaJollyUsedAt": null,
       "quarterBonus": 0,
       "rankingBase": 403.33,
-      "rdaCategories": {
-        "17": "Elite"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "luigigar89",
@@ -2811,9 +2783,7 @@ window.RDA_DATA = {
         "avatar": "assets/pilot-cards/dbf83f58e6cd2c48dec71be968956543ef103a8422bf217d5363bd765b54ce37.webp",
         "schema": 1
       },
-      "rdaCategories": {
-        "17": "Elite"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Onmanuel-Btw_09",
@@ -2838,9 +2808,7 @@ window.RDA_DATA = {
       "rdaJollyUsedAt": null,
       "quarterBonus": 0,
       "rankingBase": 371.65,
-      "rdaCategories": {
-        "17": "Elite"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "mezzo_tabacco",
@@ -2865,9 +2833,7 @@ window.RDA_DATA = {
       "rdaJollyUsedAt": null,
       "quarterBonus": 0,
       "rankingBase": 364.88,
-      "rdaCategories": {
-        "17": "Elite"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "familydidoschy",
@@ -2892,9 +2858,7 @@ window.RDA_DATA = {
       "rdaJollyUsedAt": null,
       "quarterBonus": 0,
       "rankingBase": 346.25,
-      "rdaCategories": {
-        "17": "Elite"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "stoccametuttu",
@@ -2927,9 +2891,7 @@ window.RDA_DATA = {
         "avatar": "assets/pilot-cards/e2e3caf5536d482579c1f8b2d4abe8d44837291916f4f261f094a011f349dfcc.webp",
         "schema": 1
       },
-      "rdaCategories": {
-        "17": "Elite"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Vimdav",
@@ -2962,9 +2924,7 @@ window.RDA_DATA = {
         "avatar": "assets/pilot-cards/efb16e6cd417bb0b32b016ad65c641258497fa7ccc69a7076245ebc9c548da59.webp",
         "schema": 1
       },
-      "rdaCategories": {
-        "17": "Pro"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "luglio88",
@@ -2998,9 +2958,7 @@ window.RDA_DATA = {
         "avatar": "assets/pilot-cards/19f82c7253d447517413765a2668eecad241d542d255786c2681a7bb17c3f9cb.webp",
         "schema": 1
       },
-      "rdaCategories": {
-        "17": "Pro"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "VanMike91",
@@ -3034,9 +2992,7 @@ window.RDA_DATA = {
         "avatar": "assets/pilot-cards/564447560c1582b9632b5cfe683874b651dad04f7d32eb4592b12814ef3c5146.webp",
         "schema": 1
       },
-      "rdaCategories": {
-        "17": "Pro"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "xxsiculo96xx",
@@ -3061,9 +3017,7 @@ window.RDA_DATA = {
       "rdaJollyUsedAt": null,
       "quarterBonus": 0,
       "rankingBase": 264.25,
-      "rdaCategories": {
-        "17": "Pro"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Squilybrio",
@@ -3096,9 +3050,7 @@ window.RDA_DATA = {
         "avatar": "assets/pilot-cards/60459fb2eeaecbb2376b51393e7c6edcc88c4453ff3c49f9da606499c454e8c8.webp",
         "schema": 1
       },
-      "rdaCategories": {
-        "17": "Pro"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Knowhere_7",
@@ -3123,9 +3075,7 @@ window.RDA_DATA = {
       "rdaJollyUsedAt": null,
       "quarterBonus": 0,
       "rankingBase": 263.33,
-      "rdaCategories": {
-        "17": "Pro"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "UBy20_97",
@@ -3158,9 +3108,7 @@ window.RDA_DATA = {
         "avatar": "assets/pilot-cards/047cc82697384991e6ad36d26a72a94a33b720b1c82d75e8b5325a2b23496fac.webp",
         "schema": 1
       },
-      "rdaCategories": {
-        "17": "Pro"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Cinciripini79",
@@ -3185,9 +3133,7 @@ window.RDA_DATA = {
       "rdaJollyUsedAt": null,
       "quarterBonus": 0,
       "rankingBase": 243.33,
-      "rdaCategories": {
-        "17": "Pro"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "blmta73",
@@ -3220,9 +3166,7 @@ window.RDA_DATA = {
         "avatar": "assets/pilot-cards/2e5bde252e59c3be41fbdf69d7b359182476ff5e5b9227b10777f2fffe12cd9f.webp",
         "schema": 1
       },
-      "rdaCategories": {
-        "17": "Pro"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "sorgialon",
@@ -3248,9 +3192,7 @@ window.RDA_DATA = {
       "rdaLatestPenaltyAt": "2026-12-03T07:09:30+00:00",
       "quarterBonus": 0,
       "rankingBase": 231.67,
-      "rdaCategories": {
-        "17": "Pro"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "G-BERNA",
@@ -3290,9 +3232,7 @@ window.RDA_DATA = {
         "avatar": "assets/pilot-cards/ccaa4371ee25da009d5f773cd9ffe396868fa4c043c530237cdd1e3b3bfa6d89.webp",
         "schema": 1
       },
-      "rdaCategories": {
-        "17": "Pro"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Svenom_21",
@@ -3357,9 +3297,7 @@ window.RDA_DATA = {
         "avatar": "assets/pilot-cards/000c860cdf688b6dc4d36fc775b720f8bfebd971fd9e73309b0f552b5daea768.webp",
         "schema": 1
       },
-      "rdaCategories": {
-        "17": "Pro"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "cambridgino92",
@@ -3392,9 +3330,7 @@ window.RDA_DATA = {
         "avatar": "assets/pilot-cards/5afc0ccef6cfd35e60cac4199df84628cf4c07e96be78aa2780566329db51879.webp",
         "schema": 1
       },
-      "rdaCategories": {
-        "17": "Pro"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "JONNYK7",
@@ -3427,9 +3363,7 @@ window.RDA_DATA = {
         "avatar": "assets/pilot-cards/31da3a73e7f55a9abd90fc0541271066c7f2070f7bbd16c905347b06f23e3904.webp",
         "schema": 1
       },
-      "rdaCategories": {
-        "17": "Pro"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Izras1990",
@@ -3455,9 +3389,7 @@ window.RDA_DATA = {
       "rdaLatestPenaltyAt": "2026-12-21T19:40:48+00:00",
       "quarterBonus": 0,
       "rankingBase": 203.75,
-      "rdaCategories": {
-        "17": "Pro"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "illibrosnavi",
@@ -3491,9 +3423,7 @@ window.RDA_DATA = {
         "avatar": "assets/pilot-cards/ee7e8ebc7b479ee0936034e3682f20fa4343fa77ee6216cd41ccbbde1e588f1a.webp",
         "schema": 1
       },
-      "rdaCategories": {
-        "17": "Pro"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "andrecalimero73",
@@ -3527,9 +3457,7 @@ window.RDA_DATA = {
         "avatar": "assets/pilot-cards/608984757f1d8105f46501cd03ea4ff9dcdf385573836ec1c2b0d128b869d64f.webp",
         "schema": 1
       },
-      "rdaCategories": {
-        "17": "Pro"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "kakovts",
@@ -3563,9 +3491,7 @@ window.RDA_DATA = {
         "avatar": "assets/pilot-cards/a859f42ccd2aa6bc337d4ee665edf465d55c75769e077af0cca70d86a91a43ba.webp",
         "schema": 1
       },
-      "rdaCategories": {
-        "17": "Pro"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Playaz-136",
@@ -3605,9 +3531,7 @@ window.RDA_DATA = {
         "avatar": "assets/pilot-cards/489f2301a5e04a847198159cb08103d701e503a106d05fcfa3b03f003552d464.webp",
         "schema": 1
       },
-      "rdaCategories": {
-        "17": "Pro"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "jnior_billokillo",
@@ -3641,9 +3565,7 @@ window.RDA_DATA = {
         "avatar": "assets/pilot-cards/de288cbef3f0af417d1006d1e8cbabd4ffd2b397bb3d5bf86d63c1de3f339e61.webp",
         "schema": 1
       },
-      "rdaCategories": {
-        "17": "Pro"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Ivlaisdead",
@@ -3669,9 +3591,7 @@ window.RDA_DATA = {
       "rdaLatestPenaltyAt": "2026-12-07T13:59:01+00:00",
       "quarterBonus": 0,
       "rankingBase": 167.92,
-      "rdaCategories": {
-        "17": "Pro"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "MikaelDubbio",
@@ -3696,9 +3616,7 @@ window.RDA_DATA = {
       "rdaJollyUsedAt": null,
       "quarterBonus": 0,
       "rankingBase": 165.83,
-      "rdaCategories": {
-        "17": "Pro"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "danwolk_68",
@@ -3724,9 +3642,7 @@ window.RDA_DATA = {
       "rdaLatestPenaltyAt": "2026-12-03T16:29:41+00:00",
       "quarterBonus": 0,
       "rankingBase": 161.25,
-      "rdaCategories": {
-        "17": "Pro"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "giorobert",
@@ -3751,9 +3667,7 @@ window.RDA_DATA = {
       "rdaJollyUsedAt": null,
       "quarterBonus": 0,
       "rankingBase": 157.5,
-      "rdaCategories": {
-        "17": "Pro"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Pasky_Alfa",
@@ -3786,9 +3700,7 @@ window.RDA_DATA = {
         "avatar": "assets/pilot-cards/eca767dca717da04c2cf1ee21ddf73168138a0c30564b6ecb06d3df2c980b34b.webp",
         "schema": 1
       },
-      "rdaCategories": {
-        "17": "Sport"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "ony89traccia",
@@ -3821,9 +3733,7 @@ window.RDA_DATA = {
         "avatar": "assets/pilot-cards/c31f64e800de04e853df49d301f52e30c866766e87bbd3ef41f49374c8da02ad.webp",
         "schema": 1
       },
-      "rdaCategories": {
-        "17": "Sport"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "ghostman_79",
@@ -3848,9 +3758,7 @@ window.RDA_DATA = {
       "rdaJollyUsedAt": null,
       "quarterBonus": 0,
       "rankingBase": 142.5,
-      "rdaCategories": {
-        "17": "Sport"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "As-uccio9",
@@ -3883,9 +3791,7 @@ window.RDA_DATA = {
         "avatar": "assets/pilot-cards/7ec1dfd8e5749e6ebeaea59a4033bd05f4e90217f45a456bab0d1934c672f14b.webp",
         "schema": 1
       },
-      "rdaCategories": {
-        "17": "Sport"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "manuz1109",
@@ -3910,9 +3816,7 @@ window.RDA_DATA = {
       "rdaJollyUsedAt": null,
       "quarterBonus": 0,
       "rankingBase": 130.71,
-      "rdaCategories": {
-        "17": "Sport"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "tony123230",
@@ -3946,9 +3850,7 @@ window.RDA_DATA = {
         "schema": 1,
         "title": "Cuore Sardo, Spirito Racing"
       },
-      "rdaCategories": {
-        "17": "Sport"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Ciano_harley",
@@ -3973,9 +3875,7 @@ window.RDA_DATA = {
       "rdaJollyUsedAt": null,
       "quarterBonus": 0,
       "rankingBase": 125.0,
-      "rdaCategories": {
-        "17": "Sport"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Dom_78_furious",
@@ -4008,9 +3908,7 @@ window.RDA_DATA = {
         "avatar": "assets/pilot-cards/001d380b14798d138af3915d48016d8a60b4f7b10d1464b70d7ad52140d6172f.webp",
         "schema": 1
       },
-      "rdaCategories": {
-        "17": "Sport"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "D_PICHI",
@@ -4035,9 +3933,7 @@ window.RDA_DATA = {
       "rdaJollyUsedAt": null,
       "quarterBonus": 0,
       "rankingBase": 106.67,
-      "rdaCategories": {
-        "17": "Sport"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Onofa_Chris05",
@@ -4070,9 +3966,7 @@ window.RDA_DATA = {
         "avatar": "assets/pilot-cards/d63acd5d32f29a179f2fa432a168efd47bf8fbb61d90e7f2bd60a20328f146ae.webp",
         "schema": 1
       },
-      "rdaCategories": {
-        "17": "Sport"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "marcoalparco",
@@ -4097,9 +3991,7 @@ window.RDA_DATA = {
       "rdaJollyUsedAt": null,
       "quarterBonus": 0,
       "rankingBase": 93.33,
-      "rdaCategories": {
-        "17": "Sport"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Lisander_73",
@@ -4132,9 +4024,7 @@ window.RDA_DATA = {
         "avatar": "assets/pilot-cards/efa219ac0ae9c15165b8f1284633151d20b8fb366cb7f811d25dcc99acce6a3a.webp",
         "schema": 1
       },
-      "rdaCategories": {
-        "17": "Sport"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "danilomarika89",
@@ -4167,9 +4057,7 @@ window.RDA_DATA = {
         "avatar": "assets/pilot-cards/a926e05d28d894d9910283664bde0c42488b5660afa636a5ab13a28eb6b54281.webp",
         "schema": 1
       },
-      "rdaCategories": {
-        "17": "Sport"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Mattiz92_14",
@@ -4194,9 +4082,7 @@ window.RDA_DATA = {
       "rdaJollyUsedAt": null,
       "quarterBonus": 0,
       "rankingBase": 80.0,
-      "rdaCategories": {
-        "17": "Sport"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "raffage1988",
@@ -4229,9 +4115,7 @@ window.RDA_DATA = {
         "avatar": "assets/pilot-cards/a061e46e12711de71ca1b7c43680d2a3a7da502be109724b4189a7799ebcf545.webp",
         "schema": 1
       },
-      "rdaCategories": {
-        "17": "Sport"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "ICIOmnt",
@@ -4264,9 +4148,7 @@ window.RDA_DATA = {
         "avatar": "assets/pilot-cards/86f2e442f0d9bbda63db27475f69fdb67ca4110cf7efe367590c11f9f778b74a.webp",
         "schema": 1
       },
-      "rdaCategories": {
-        "17": "Sport"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "BelleAbarth-FNX",
@@ -4291,9 +4173,7 @@ window.RDA_DATA = {
       "rdaJollyUsedAt": null,
       "quarterBonus": 0,
       "rankingBase": 61.25,
-      "rdaCategories": {
-        "17": "Sport"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "sibilo_eterno",
@@ -4326,9 +4206,7 @@ window.RDA_DATA = {
         "avatar": "assets/pilot-cards/1a37b7ec22738bdabb2a4991fff933226eb231df8a381eac256904afb6a37f7a.webp",
         "schema": 1
       },
-      "rdaCategories": {
-        "17": "Sport"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Aktarus1970",
@@ -4354,9 +4232,7 @@ window.RDA_DATA = {
       "rdaLatestPenaltyAt": "2026-12-05T14:59:23+00:00",
       "quarterBonus": 0,
       "rankingBase": 55.71,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "DOMIX90P",
@@ -4381,9 +4257,7 @@ window.RDA_DATA = {
       "rdaJollyUsedAt": null,
       "quarterBonus": 0,
       "rankingBase": 55.0,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "ninok_90",
@@ -4416,9 +4290,7 @@ window.RDA_DATA = {
         "avatar": "assets/pilot-cards/ea062b549a3cc7303dc251fc9f4630c28ed2f4ef5618e4b346443df3d8059726.webp",
         "schema": 1
       },
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "lucap1969",
@@ -4443,9 +4315,7 @@ window.RDA_DATA = {
       "rdaJollyUsedAt": null,
       "quarterBonus": 0,
       "rankingBase": 46.0,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "icehands1968_",
@@ -4478,9 +4348,7 @@ window.RDA_DATA = {
         "avatar": "assets/pilot-cards/6df7293f931413599e5711b1bbbdf95884f7903673f0733da2d042190d954555.webp",
         "schema": 1
       },
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "lamonaca72",
@@ -4505,9 +4373,7 @@ window.RDA_DATA = {
       "rdaJollyUsedAt": null,
       "quarterBonus": 0,
       "rankingBase": 39.17,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Donato-il-biondo",
@@ -4532,9 +4398,7 @@ window.RDA_DATA = {
       "rdaJollyUsedAt": null,
       "quarterBonus": 0,
       "rankingBase": 33.33,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Orsetto63",
@@ -4559,9 +4423,7 @@ window.RDA_DATA = {
       "rdaJollyUsedAt": null,
       "quarterBonus": 0,
       "rankingBase": 28.0,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "tessuto_ancorato",
@@ -4605,9 +4467,7 @@ window.RDA_DATA = {
         "avatar": "assets/pilot-cards/942175193c25fea4f67fa76950bb613643b15bcf4aaffb0f5f4f028ce1f42839.webp",
         "schema": 1
       },
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Fantasmino7794",
@@ -4640,9 +4500,7 @@ window.RDA_DATA = {
         "avatar": "assets/pilot-cards/c89122db48dd53f342305c8479c1c59e06ff9ac7a6b21bc544a0bca33b8877fd.webp",
         "schema": 1
       },
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "IGiangy_",
@@ -4675,9 +4533,7 @@ window.RDA_DATA = {
         "avatar": "assets/pilot-cards/0188cab8c622ad7fac61e4f9932ff64952a355daa76ebd66da1dab21c727527b.webp",
         "schema": 1
       },
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Luciosly",
@@ -4702,9 +4558,7 @@ window.RDA_DATA = {
       "rdaJollyUsedAt": null,
       "quarterBonus": 0,
       "rankingBase": 15.5,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Makuma0084",
@@ -4737,9 +4591,7 @@ window.RDA_DATA = {
         "avatar": "assets/pilot-cards/54bffc155f9d077e9f9e224751ef3c1bb12ee5cdeacb91c34da1d81a14117311.webp",
         "schema": 1
       },
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Tikitaka8422",
@@ -4764,9 +4616,7 @@ window.RDA_DATA = {
       "rdaJollyUsedAt": null,
       "quarterBonus": 0,
       "rankingBase": 6.25,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "freddo94",
@@ -4799,9 +4649,7 @@ window.RDA_DATA = {
         "avatar": "assets/pilot-cards/c85ba6e1ddaf73775130af472a88704b920f200b079a1b8433fd316117bd17b3.webp",
         "schema": 1
       },
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "il_fabiet",
@@ -4826,9 +4674,7 @@ window.RDA_DATA = {
       "rdaJollyUsedAt": null,
       "quarterBonus": 0,
       "rankingBase": 0.0,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "premanugito",
@@ -4853,9 +4699,7 @@ window.RDA_DATA = {
       "rdaJollyUsedAt": null,
       "quarterBonus": 0,
       "rankingBase": 0.0,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Gualaz",
@@ -4888,9 +4732,7 @@ window.RDA_DATA = {
         "avatar": "assets/pilot-cards/8cfb03cd914bd82d10dd744cbd60c1b6f17e1338e523d4d2687e4a9c06d63ac9.webp",
         "schema": 1
       },
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Paolosogosettos",
@@ -4915,9 +4757,7 @@ window.RDA_DATA = {
       "rdaJollyUsedAt": null,
       "quarterBonus": 0,
       "rankingBase": 0.0,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Super-Simo77",
@@ -4950,9 +4790,7 @@ window.RDA_DATA = {
         "avatar": "assets/pilot-cards/beffa2d1fd17b6e00ac4a9613743d29dbcabe2ce8adf288891ad2c0b13eaf1d0.webp",
         "schema": 1
       },
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "a395d71",
@@ -4975,9 +4813,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "ajejebrazovv",
@@ -5000,9 +4836,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "AL1EN__999",
@@ -5025,9 +4859,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Ale-m3-v8",
@@ -5050,9 +4882,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Aleandro9524",
@@ -5075,9 +4905,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "aleporto1986",
@@ -5100,9 +4928,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Alessin",
@@ -5133,9 +4959,7 @@ window.RDA_DATA = {
         "avatar": "assets/pilot-cards/8e9973e814eba3a7d4f2d9d82c761e809e2a25d037992e4246e25311c56d7537.webp",
         "schema": 1
       },
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "alexpec83",
@@ -5158,9 +4982,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Alus1978",
@@ -5183,9 +5005,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "AndrePuddu",
@@ -5208,9 +5028,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Anticlericale",
@@ -5233,9 +5051,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "antonio_str",
@@ -5258,9 +5074,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "anymousys",
@@ -5283,9 +5097,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "aquila-doro-",
@@ -5308,9 +5120,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "ARAL-500",
@@ -5333,9 +5143,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "ArrowFinder",
@@ -5358,9 +5166,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "artur__giuseppe",
@@ -5383,9 +5189,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Asdru127",
@@ -5408,9 +5212,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "asprinio77",
@@ -5433,9 +5235,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "asso_angolato",
@@ -5458,9 +5258,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "baambooloo",
@@ -5483,9 +5281,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "barbablu_28",
@@ -5508,9 +5304,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "BCS_Basella",
@@ -5533,9 +5327,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Beppe over 60",
@@ -5558,9 +5350,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "BigMartino78",
@@ -5583,9 +5373,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Blade78RSV1000",
@@ -5608,9 +5396,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Bomber_dragons",
@@ -5633,9 +5419,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Branded22",
@@ -5658,9 +5442,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "BRG_MarPat",
@@ -5683,9 +5465,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "BrownZed",
@@ -5708,9 +5488,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Brunetto87347",
@@ -5733,9 +5511,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "bwt_Banana33",
@@ -5758,9 +5534,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Caligola92",
@@ -5783,9 +5557,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "cancan_aspro",
@@ -5808,9 +5580,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "canter60dc",
@@ -5833,9 +5603,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "carolatheboss",
@@ -5858,9 +5626,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Chico_G_70",
@@ -5883,9 +5649,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Ciaco60",
@@ -5908,9 +5672,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "ciano7757",
@@ -5933,9 +5695,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Cicco_24_",
@@ -5958,9 +5718,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "CMS-CESA_81",
@@ -5983,9 +5741,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Colin",
@@ -6008,9 +5764,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "dado1381",
@@ -6033,9 +5787,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "DandiMT",
@@ -6058,9 +5810,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Daniel_Cesare81",
@@ -6083,9 +5833,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Danielecomito",
@@ -6108,9 +5856,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "danies1987-danie",
@@ -6133,9 +5879,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "DaniMarsi18",
@@ -6158,9 +5902,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Dema2024@.",
@@ -6183,9 +5925,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "diegocasti82",
@@ -6208,9 +5948,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "drago_1992",
@@ -6233,9 +5971,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "ElNinuz90",
@@ -6258,9 +5994,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "emiliano160181",
@@ -6283,9 +6017,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "enricoculotta73",
@@ -6308,9 +6040,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "enricoliotta",
@@ -6333,9 +6063,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "ERT_G_Ap83",
@@ -6358,9 +6086,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Fast_Gold90",
@@ -6383,9 +6109,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Fax-86-",
@@ -6408,9 +6132,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "fenice_00700",
@@ -6433,9 +6155,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "fia_nero",
@@ -6466,9 +6186,7 @@ window.RDA_DATA = {
         "avatar": "assets/pilot-cards/6ecc0bef787cc309cba03edfd9db4ab2c96ec2f286ca34721c877276be54e466.webp",
         "schema": 1
       },
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "FintoBomber",
@@ -6491,9 +6209,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Flavio_Nicolazzi",
@@ -6516,9 +6232,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Francesco-Lepera",
@@ -6541,9 +6255,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "FrenkMpower",
@@ -6566,9 +6278,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "gabbiano__10",
@@ -6591,9 +6301,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "gda079",
@@ -6616,9 +6324,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "gens78x",
@@ -6641,9 +6347,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Giaguaroevo10",
@@ -6666,9 +6370,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Gilimat98",
@@ -6691,9 +6393,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "GiNiUs_Man",
@@ -6716,9 +6416,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Granata_93",
@@ -6748,9 +6446,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "guidojr",
@@ -6773,9 +6469,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "HellBoy8408",
@@ -6798,9 +6492,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "HerrCipolla92",
@@ -6823,9 +6515,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "hook741",
@@ -6848,9 +6538,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Hrt_minotauro",
@@ -6873,9 +6561,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "ice_Fire_77",
@@ -6898,9 +6584,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "imbatt1980",
@@ -6923,9 +6607,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "infagon",
@@ -6948,9 +6630,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "ITA_SOLID_SNAKE",
@@ -6973,9 +6653,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "J_F_Walker",
@@ -6998,9 +6676,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "jack-wrangler",
@@ -7023,9 +6699,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "jacksirius",
@@ -7048,9 +6722,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "JackX19",
@@ -7073,9 +6745,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "JoeMan-17",
@@ -7098,9 +6768,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "lcecube_Dj",
@@ -7123,9 +6791,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "LELLE Serra",
@@ -7148,9 +6814,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "leonessa_verde",
@@ -7173,9 +6837,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Lioo92",
@@ -7198,9 +6860,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Liqu1dSn4k3",
@@ -7223,9 +6883,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "LordAki_88",
@@ -7248,9 +6906,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "LRT_HULK",
@@ -7274,9 +6930,7 @@ window.RDA_DATA = {
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
       "rdaLatestPenaltyAt": "2026-09-20T13:40:32+00:00",
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Luca_x90ct",
@@ -7299,9 +6953,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Lucapizzi23",
@@ -7324,9 +6976,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "LupoCarletti_",
@@ -7349,9 +6999,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "LYRAT-900",
@@ -7374,9 +7022,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "M_Barichello",
@@ -7399,9 +7045,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "MadGiulia98",
@@ -7424,9 +7068,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "magnitu",
@@ -7449,9 +7091,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Mapucci_56",
@@ -7474,9 +7114,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Mauri8156",
@@ -7499,9 +7137,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "MAURIZIOEXROCCIA",
@@ -7524,9 +7160,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "maverick370kmh",
@@ -7549,9 +7183,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "mbosi86",
@@ -7574,9 +7206,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "mggonowey77",
@@ -7599,9 +7229,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Micheliners",
@@ -7624,9 +7252,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "mikelitos",
@@ -7649,9 +7275,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "MikSnake21",
@@ -7674,9 +7298,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Mirkuzzeio",
@@ -7699,9 +7321,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Mulino85",
@@ -7724,9 +7344,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "nando_cf",
@@ -7749,9 +7367,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "NAPALM-NPL",
@@ -7774,9 +7390,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "napoli77",
@@ -7799,9 +7413,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "ndrazza46",
@@ -7824,9 +7436,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "NicolaCirotto",
@@ -7849,9 +7459,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "ninosalamone",
@@ -7874,9 +7482,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "NMT_ZioSalvo",
@@ -7899,9 +7505,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "ofemus",
@@ -7924,9 +7528,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Orzowei73",
@@ -7949,9 +7551,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Paulus-Primo",
@@ -7974,9 +7574,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "peppe83k",
@@ -7999,9 +7597,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Peppe_C00",
@@ -8024,9 +7620,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Picar87",
@@ -8049,9 +7643,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Pilu670",
@@ -8074,9 +7666,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Pirata_Nando",
@@ -8099,9 +7689,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "pizzasario",
@@ -8124,9 +7712,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Pmoli65",
@@ -8149,9 +7735,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "PRT_WAVE",
@@ -8174,9 +7758,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "r4r4r4r4r4r5",
@@ -8200,9 +7782,7 @@ window.RDA_DATA = {
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
       "rdaLatestPenaltyAt": "2026-09-20T13:41:00+00:00",
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "RacerbeOne",
@@ -8225,9 +7805,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "RCM_GtAlfa",
@@ -8250,9 +7828,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "RealKenzo94",
@@ -8283,9 +7859,7 @@ window.RDA_DATA = {
         "avatar": "assets/pilot-cards/c8e6745b161e6cffd8770ad091f6ceb6a7aee045a8232c32dced0ff93c84714e.webp",
         "schema": 1
       },
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "realquadraro",
@@ -8308,9 +7882,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "RIcciolo80",
@@ -8333,9 +7905,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Richy_1322",
@@ -8358,9 +7928,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "RMT_DeadPaul_87",
@@ -8383,9 +7951,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "ROCCOAMICO",
@@ -8408,9 +7974,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "RoSik-n-Sil3Nc3",
@@ -8433,9 +7997,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Rossoantonio75",
@@ -8458,9 +8020,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "RTH_Morry36",
@@ -8483,9 +8043,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "RTH_Yattaman373",
@@ -8508,9 +8066,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Sacks77",
@@ -8533,9 +8089,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "salva_puccio98",
@@ -8558,9 +8112,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Sand_ro83",
@@ -8583,9 +8135,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Saroc01",
@@ -8608,9 +8158,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "seteciapu",
@@ -8633,9 +8181,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Silent_Simo 23",
@@ -8658,9 +8204,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Siso-thebest85",
@@ -8691,9 +8235,7 @@ window.RDA_DATA = {
         "avatar": "assets/pilot-cards/159241822941218b6469dbcaf2d2e887089c6aa1ff13e7455b67348467d366db.webp",
         "schema": 1
       },
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Sovrano__gt",
@@ -8716,9 +8258,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Speed-Z06R",
@@ -8741,9 +8281,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "SpeedMaster-101",
@@ -8766,9 +8304,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Stalann io",
@@ -8791,9 +8327,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "stex_dndm",
@@ -8816,9 +8350,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "streetracer2701",
@@ -8841,9 +8373,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "sturm785",
@@ -8866,9 +8396,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "supercucca",
@@ -8891,9 +8419,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "syokaku80",
@@ -8916,9 +8442,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Takaia75",
@@ -8941,9 +8465,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "teamanuel",
@@ -8966,9 +8488,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "TeamGood_Nando",
@@ -8991,9 +8511,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "TENSKEY",
@@ -9016,9 +8534,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "testardo-cortese",
@@ -9041,9 +8557,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "ThecheeeeBBQ86",
@@ -9066,9 +8580,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "TheDriver",
@@ -9091,9 +8603,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "thegamer73",
@@ -9116,9 +8626,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "TheHeavenkaiser",
@@ -9141,9 +8649,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "TOCAS81",
@@ -9166,9 +8672,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Tommaso9777",
@@ -9191,9 +8695,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Tommy_2107_TS",
@@ -9224,9 +8726,7 @@ window.RDA_DATA = {
         "avatar": "assets/pilot-cards/af36c9900ca9acd42c4b0a52a94113177de862eb22cecfa8c3859481dab32bc0.webp",
         "schema": 1
       },
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Tony-85-08",
@@ -9249,9 +8749,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "torre-91",
@@ -9274,9 +8772,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "TRC-Barakino69",
@@ -9299,9 +8795,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "troppobello81",
@@ -9324,9 +8818,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "ukkioPinasco",
@@ -9349,9 +8841,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Ultimo_Bulldozer",
@@ -9374,9 +8864,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Umbs_tron",
@@ -9399,9 +8887,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "varvolina",
@@ -9424,9 +8910,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Ven0m_96-_",
@@ -9449,9 +8933,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "VoldeCrux",
@@ -9474,9 +8956,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "W1LL0_99",
@@ -9499,9 +8979,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Wo_dete_oW",
@@ -9524,9 +9002,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "XanderMich",
@@ -9549,9 +9025,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "xgiangiux",
@@ -9574,9 +9048,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "XxGGGIOCATORE23x",
@@ -9599,9 +9071,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "yusa_92",
@@ -9624,9 +9094,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Z_Mark005",
@@ -9649,9 +9117,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "Zaky9624",
@@ -9674,9 +9140,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "zio_zero7",
@@ -9699,9 +9163,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "zSrow",
@@ -9724,9 +9186,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     },
     {
       "name": "zyx_977",
@@ -9749,9 +9209,7 @@ window.RDA_DATA = {
       "rdaJollyActive": true,
       "rdaJollyAvailable": true,
       "rdaJollyUsedAt": null,
-      "rdaCategories": {
-        "17": "Rookie"
-      }
+      "rdaCategories": {}
     }
   ],
   "teams": [],
@@ -178287,7882 +177745,11 @@ window.RDA_DATA = {
   },
   "rdaCategories": {
     "schema": 1,
-    "enabled": true,
-    "groups": [
-      "Elite",
-      "Pro",
-      "Sport",
-      "Rookie"
-    ],
-    "points": [
-      25,
-      20,
-      16,
-      13,
-      11,
-      10,
-      9,
-      8,
-      7,
-      6,
-      5,
-      4,
-      3,
-      2,
-      1
-    ],
+    "enabled": false,
+    "groups": [],
+    "points": [],
     "officialFrom": "2027-01-09",
-    "championships": {
-      "17": {
-        "mode": "trial",
-        "standings": {
-          "Elite": [
-            {
-              "driverId": 1,
-              "name": "Spano19",
-              "category": "Elite",
-              "pts": 159,
-              "races": 8,
-              "counts": [
-                5,
-                0,
-                0,
-                1,
-                1,
-                1,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 336.0,
-              "pos": 1,
-              "zone": ""
-            },
-            {
-              "driverId": 33,
-              "name": "Twitc_Simomazz86",
-              "category": "Elite",
-              "pts": 117,
-              "races": 8,
-              "counts": [
-                1,
-                2,
-                1,
-                1,
-                0,
-                0,
-                1,
-                1,
-                0,
-                1,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 249.0,
-              "pos": 2,
-              "zone": ""
-            },
-            {
-              "driverId": 6,
-              "name": "Caciotta_95",
-              "category": "Elite",
-              "pts": 92,
-              "races": 6,
-              "counts": [
-                1,
-                2,
-                0,
-                0,
-                0,
-                1,
-                1,
-                1,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 200.0,
-              "pos": 3,
-              "zone": ""
-            },
-            {
-              "driverId": 29,
-              "name": "MMRT_CERQUI83",
-              "category": "Elite",
-              "pts": 67,
-              "races": 7,
-              "counts": [
-                0,
-                0,
-                1,
-                0,
-                1,
-                2,
-                1,
-                0,
-                0,
-                1,
-                1,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 159.0,
-              "pos": 4,
-              "zone": ""
-            },
-            {
-              "driverId": 10,
-              "name": "gallo_opc_2",
-              "category": "Elite",
-              "pts": 66,
-              "races": 8,
-              "counts": [
-                0,
-                0,
-                0,
-                1,
-                3,
-                0,
-                0,
-                0,
-                1,
-                0,
-                1,
-                2,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 117.0,
-              "pos": 5,
-              "zone": ""
-            },
-            {
-              "driverId": 14,
-              "name": "familydidoschy",
-              "category": "Elite",
-              "pts": 61,
-              "races": 4,
-              "counts": [
-                0,
-                0,
-                3,
-                1,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 146.0,
-              "pos": 6,
-              "zone": ""
-            },
-            {
-              "driverId": 5,
-              "name": "MaxMossa",
-              "category": "Elite",
-              "pts": 51,
-              "races": 5,
-              "counts": [
-                0,
-                2,
-                0,
-                0,
-                1,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 112.0,
-              "pos": 7,
-              "zone": ""
-            },
-            {
-              "driverId": 15,
-              "name": "NICOLACI1966",
-              "category": "Elite",
-              "pts": 50,
-              "races": 6,
-              "counts": [
-                0,
-                0,
-                0,
-                1,
-                0,
-                2,
-                1,
-                0,
-                1,
-                0,
-                0,
-                0,
-                0,
-                0,
-                1
-              ],
-              "generalPoints": 97.0,
-              "pos": 8,
-              "zone": ""
-            },
-            {
-              "driverId": 220,
-              "name": "mezzo_tabacco",
-              "category": "Elite",
-              "pts": 49,
-              "races": 5,
-              "counts": [
-                0,
-                0,
-                1,
-                1,
-                1,
-                0,
-                1,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 133.0,
-              "pos": 9,
-              "zone": ""
-            },
-            {
-              "driverId": 2,
-              "name": "forte984riso",
-              "category": "Elite",
-              "pts": 41,
-              "races": 2,
-              "counts": [
-                1,
-                0,
-                1,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 90.0,
-              "pos": 10,
-              "zone": ""
-            },
-            {
-              "driverId": 21,
-              "name": "gancio-criptico",
-              "category": "Elite",
-              "pts": 38,
-              "races": 4,
-              "counts": [
-                0,
-                0,
-                0,
-                0,
-                1,
-                1,
-                1,
-                1,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 87.0,
-              "pos": 11,
-              "zone": ""
-            },
-            {
-              "driverId": 16,
-              "name": "stoccametuttu",
-              "category": "Elite",
-              "pts": 36,
-              "races": 5,
-              "counts": [
-                0,
-                0,
-                0,
-                0,
-                0,
-                1,
-                0,
-                0,
-                2,
-                2,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 48.0,
-              "pos": 12,
-              "zone": ""
-            },
-            {
-              "driverId": 11,
-              "name": "a88312alfa",
-              "category": "Elite",
-              "pts": 35,
-              "races": 5,
-              "counts": [
-                0,
-                0,
-                0,
-                1,
-                0,
-                0,
-                0,
-                1,
-                1,
-                0,
-                1,
-                0,
-                0,
-                1,
-                0
-              ],
-              "generalPoints": 70.0,
-              "pos": 13,
-              "zone": ""
-            },
-            {
-              "driverId": 3,
-              "name": "SpeedSparco",
-              "category": "Elite",
-              "pts": 33,
-              "races": 2,
-              "counts": [
-                0,
-                1,
-                0,
-                1,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 81.0,
-              "pos": 14,
-              "zone": ""
-            },
-            {
-              "driverId": 34,
-              "name": "brown_dsc",
-              "category": "Elite",
-              "pts": 32,
-              "races": 4,
-              "counts": [
-                0,
-                0,
-                1,
-                0,
-                0,
-                0,
-                0,
-                1,
-                0,
-                0,
-                1,
-                0,
-                1,
-                0,
-                0
-              ],
-              "generalPoints": 71.0,
-              "pos": 15,
-              "zone": ""
-            },
-            {
-              "driverId": 22,
-              "name": "Onmanuel-Btw_09",
-              "category": "Elite",
-              "pts": 21,
-              "races": 7,
-              "counts": [
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                1,
-                0,
-                0,
-                0,
-                1,
-                1,
-                1,
-                0,
-                0
-              ],
-              "generalPoints": 1.0,
-              "pos": 16,
-              "zone": ""
-            },
-            {
-              "driverId": 9,
-              "name": "AT29Andrea",
-              "category": "Elite",
-              "pts": 20,
-              "races": 2,
-              "counts": [
-                0,
-                1,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 40.0,
-              "pos": 17,
-              "zone": ""
-            },
-            {
-              "driverId": 17,
-              "name": "PYX69",
-              "category": "Elite",
-              "pts": 6,
-              "races": 1,
-              "counts": [
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                1,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 13.0,
-              "pos": 18,
-              "zone": ""
-            }
-          ],
-          "Pro": [
-            {
-              "driverId": 137,
-              "name": "Izras1990",
-              "category": "Pro",
-              "pts": 190,
-              "races": 8,
-              "counts": [
-                6,
-                2,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 326.0,
-              "pos": 1,
-              "zone": ""
-            },
-            {
-              "driverId": 8,
-              "name": "danwolk_68",
-              "category": "Pro",
-              "pts": 156,
-              "races": 8,
-              "counts": [
-                2,
-                4,
-                1,
-                0,
-                0,
-                1,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 258.0,
-              "pos": 2,
-              "zone": ""
-            },
-            {
-              "driverId": 136,
-              "name": "VanMike91",
-              "category": "Pro",
-              "pts": 86,
-              "races": 8,
-              "counts": [
-                0,
-                0,
-                1,
-                2,
-                3,
-                0,
-                0,
-                0,
-                0,
-                1,
-                1,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 67.0,
-              "pos": 3,
-              "zone": ""
-            },
-            {
-              "driverId": 46,
-              "name": "Squilybrio",
-              "category": "Pro",
-              "pts": 71,
-              "races": 8,
-              "counts": [
-                0,
-                0,
-                0,
-                2,
-                2,
-                1,
-                0,
-                1,
-                0,
-                0,
-                1,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 49.0,
-              "pos": 4,
-              "zone": ""
-            },
-            {
-              "driverId": 30,
-              "name": "luglio88",
-              "category": "Pro",
-              "pts": 66,
-              "races": 6,
-              "counts": [
-                0,
-                0,
-                1,
-                1,
-                1,
-                1,
-                1,
-                0,
-                1,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 68.0,
-              "pos": 5,
-              "zone": ""
-            },
-            {
-              "driverId": 62,
-              "name": "Cinciripini79",
-              "category": "Pro",
-              "pts": 52,
-              "races": 3,
-              "counts": [
-                0,
-                1,
-                2,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 102.0,
-              "pos": 6,
-              "zone": ""
-            },
-            {
-              "driverId": 87,
-              "name": "MikaelDubbio",
-              "category": "Pro",
-              "pts": 50,
-              "races": 5,
-              "counts": [
-                0,
-                0,
-                1,
-                0,
-                0,
-                1,
-                1,
-                1,
-                1,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 40.0,
-              "pos": 7,
-              "zone": ""
-            },
-            {
-              "driverId": 12,
-              "name": "JONNYK7",
-              "category": "Pro",
-              "pts": 49,
-              "races": 4,
-              "counts": [
-                0,
-                0,
-                1,
-                1,
-                1,
-                0,
-                1,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 47.0,
-              "pos": 8,
-              "zone": ""
-            },
-            {
-              "driverId": 205,
-              "name": "kakovts",
-              "category": "Pro",
-              "pts": 44,
-              "races": 6,
-              "counts": [
-                0,
-                0,
-                0,
-                1,
-                0,
-                2,
-                0,
-                0,
-                0,
-                0,
-                1,
-                1,
-                0,
-                1,
-                0
-              ],
-              "generalPoints": 16.0,
-              "pos": 9,
-              "zone": ""
-            },
-            {
-              "driverId": 26,
-              "name": "jnior_billokillo",
-              "category": "Pro",
-              "pts": 41,
-              "races": 5,
-              "counts": [
-                0,
-                0,
-                0,
-                0,
-                1,
-                0,
-                1,
-                1,
-                1,
-                1,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 13.0,
-              "pos": 10,
-              "zone": ""
-            },
-            {
-              "driverId": 213,
-              "name": "Playaz-136",
-              "category": "Pro",
-              "pts": 36,
-              "races": 5,
-              "counts": [
-                0,
-                0,
-                0,
-                0,
-                0,
-                1,
-                1,
-                1,
-                0,
-                1,
-                0,
-                0,
-                1,
-                0,
-                0
-              ],
-              "generalPoints": 24.0,
-              "pos": 11,
-              "zone": ""
-            },
-            {
-              "driverId": 35,
-              "name": "sorgialon",
-              "category": "Pro",
-              "pts": 22,
-              "races": 3,
-              "counts": [
-                0,
-                0,
-                0,
-                1,
-                0,
-                0,
-                1,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 27.0,
-              "pos": 12,
-              "zone": ""
-            },
-            {
-              "driverId": 20,
-              "name": "Vimdav",
-              "category": "Pro",
-              "pts": 22,
-              "races": 3,
-              "counts": [
-                0,
-                0,
-                0,
-                0,
-                0,
-                1,
-                0,
-                1,
-                0,
-                0,
-                0,
-                1,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 6.0,
-              "pos": 13,
-              "zone": ""
-            },
-            {
-              "driverId": 4,
-              "name": "Knowhere_7",
-              "category": "Pro",
-              "pts": 20,
-              "races": 1,
-              "counts": [
-                0,
-                1,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 32.0,
-              "pos": 14,
-              "zone": ""
-            },
-            {
-              "driverId": 179,
-              "name": "Ivlaisdead",
-              "category": "Pro",
-              "pts": 17,
-              "races": 2,
-              "counts": [
-                0,
-                0,
-                1,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                1
-              ],
-              "generalPoints": 18.0,
-              "pos": 15,
-              "zone": ""
-            },
-            {
-              "driverId": 25,
-              "name": "andrecalimero73",
-              "category": "Pro",
-              "pts": 7,
-              "races": 1,
-              "counts": [
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                1,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 0.0,
-              "pos": 16,
-              "zone": ""
-            },
-            {
-              "driverId": 41,
-              "name": "illibrosnavi",
-              "category": "Pro",
-              "pts": 3,
-              "races": 1,
-              "counts": [
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                1,
-                0,
-                0
-              ],
-              "generalPoints": 0.0,
-              "pos": 17,
-              "zone": ""
-            },
-            {
-              "driverId": 38,
-              "name": "giorobert",
-              "category": "Pro",
-              "pts": 0,
-              "races": 1,
-              "counts": [
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 0.0,
-              "pos": 18,
-              "zone": ""
-            }
-          ],
-          "Sport": [
-            {
-              "driverId": 246,
-              "name": "manuz1109",
-              "category": "Sport",
-              "pts": 118,
-              "races": 7,
-              "counts": [
-                2,
-                2,
-                0,
-                0,
-                1,
-                0,
-                1,
-                1,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 183.0,
-              "pos": 1,
-              "zone": ""
-            },
-            {
-              "driverId": 237,
-              "name": "Lisander_73",
-              "category": "Sport",
-              "pts": 111,
-              "races": 8,
-              "counts": [
-                1,
-                1,
-                1,
-                2,
-                0,
-                0,
-                1,
-                1,
-                1,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 145.0,
-              "pos": 2,
-              "zone": ""
-            },
-            {
-              "driverId": 248,
-              "name": "Onofa_Chris05",
-              "category": "Sport",
-              "pts": 111,
-              "races": 8,
-              "counts": [
-                1,
-                0,
-                2,
-                1,
-                2,
-                1,
-                1,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 154.0,
-              "pos": 3,
-              "zone": ""
-            },
-            {
-              "driverId": 247,
-              "name": "raffage1988",
-              "category": "Sport",
-              "pts": 97,
-              "races": 8,
-              "counts": [
-                1,
-                0,
-                1,
-                0,
-                1,
-                2,
-                2,
-                0,
-                1,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 127.0,
-              "pos": 4,
-              "zone": ""
-            },
-            {
-              "driverId": 262,
-              "name": "D_PICHI",
-              "category": "Sport",
-              "pts": 76,
-              "races": 6,
-              "counts": [
-                0,
-                1,
-                2,
-                1,
-                1,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 128.0,
-              "pos": 5,
-              "zone": ""
-            },
-            {
-              "driverId": 268,
-              "name": "As-uccio9",
-              "category": "Sport",
-              "pts": 71,
-              "races": 4,
-              "counts": [
-                1,
-                1,
-                1,
-                0,
-                0,
-                1,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 110.0,
-              "pos": 6,
-              "zone": ""
-            },
-            {
-              "driverId": 43,
-              "name": "Pasky_Alfa",
-              "category": "Sport",
-              "pts": 60,
-              "races": 8,
-              "counts": [
-                0,
-                0,
-                1,
-                0,
-                0,
-                0,
-                0,
-                0,
-                3,
-                3,
-                1,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 27.0,
-              "pos": 7,
-              "zone": ""
-            },
-            {
-              "driverId": 259,
-              "name": "Mattiz92_14",
-              "category": "Sport",
-              "pts": 58,
-              "races": 6,
-              "counts": [
-                0,
-                0,
-                0,
-                2,
-                0,
-                0,
-                0,
-                4,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 96.0,
-              "pos": 8,
-              "zone": ""
-            },
-            {
-              "driverId": 264,
-              "name": "Ciano_harley",
-              "category": "Sport",
-              "pts": 53,
-              "races": 3,
-              "counts": [
-                1,
-                1,
-                0,
-                0,
-                0,
-                0,
-                0,
-                1,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 75.0,
-              "pos": 9,
-              "zone": ""
-            },
-            {
-              "driverId": 60,
-              "name": "BelleAbarth-FNX",
-              "category": "Sport",
-              "pts": 50,
-              "races": 4,
-              "counts": [
-                0,
-                1,
-                0,
-                1,
-                1,
-                0,
-                0,
-                0,
-                0,
-                1,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 49.0,
-              "pos": 10,
-              "zone": ""
-            },
-            {
-              "driverId": 107,
-              "name": "tony123230",
-              "category": "Sport",
-              "pts": 48,
-              "races": 6,
-              "counts": [
-                0,
-                0,
-                0,
-                1,
-                1,
-                2,
-                0,
-                0,
-                0,
-                0,
-                0,
-                1,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 51.0,
-              "pos": 11,
-              "zone": ""
-            },
-            {
-              "driverId": 80,
-              "name": "danilomarika89",
-              "category": "Sport",
-              "pts": 45,
-              "races": 7,
-              "counts": [
-                0,
-                1,
-                0,
-                0,
-                0,
-                0,
-                1,
-                0,
-                0,
-                0,
-                0,
-                4,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 23.0,
-              "pos": 12,
-              "zone": ""
-            },
-            {
-              "driverId": 66,
-              "name": "ICIOmnt",
-              "category": "Sport",
-              "pts": 45,
-              "races": 8,
-              "counts": [
-                0,
-                0,
-                0,
-                0,
-                0,
-                1,
-                0,
-                0,
-                2,
-                1,
-                3,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 8.0,
-              "pos": 13,
-              "zone": ""
-            },
-            {
-              "driverId": 263,
-              "name": "sibilo_eterno",
-              "category": "Sport",
-              "pts": 30,
-              "races": 4,
-              "counts": [
-                0,
-                0,
-                0,
-                0,
-                1,
-                1,
-                1,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 47.0,
-              "pos": 14,
-              "zone": ""
-            },
-            {
-              "driverId": 18,
-              "name": "ghostman_79",
-              "category": "Sport",
-              "pts": 25,
-              "races": 1,
-              "counts": [
-                1,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 40.0,
-              "pos": 15,
-              "zone": ""
-            },
-            {
-              "driverId": 131,
-              "name": "marcoalparco",
-              "category": "Sport",
-              "pts": 15,
-              "races": 2,
-              "counts": [
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                1,
-                0,
-                0,
-                1,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 2.0,
-              "pos": 16,
-              "zone": ""
-            },
-            {
-              "driverId": 74,
-              "name": "Dom_78_furious",
-              "category": "Sport",
-              "pts": 13,
-              "races": 3,
-              "counts": [
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                1,
-                0,
-                0,
-                1,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 0.0,
-              "pos": 17,
-              "zone": ""
-            },
-            {
-              "driverId": 113,
-              "name": "ony89traccia",
-              "category": "Sport",
-              "pts": 6,
-              "races": 2,
-              "counts": [
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                1,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 0.0,
-              "pos": 18,
-              "zone": ""
-            }
-          ],
-          "Rookie": [
-            {
-              "driverId": 36,
-              "name": "icehands1968_",
-              "category": "Rookie",
-              "pts": 96,
-              "races": 5,
-              "counts": [
-                0,
-                4,
-                1,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 46.0,
-              "pos": 1,
-              "zone": ""
-            },
-            {
-              "driverId": 86,
-              "name": "Aktarus1970",
-              "category": "Rookie",
-              "pts": 89,
-              "races": 8,
-              "counts": [
-                1,
-                0,
-                1,
-                1,
-                0,
-                1,
-                1,
-                2,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 35.0,
-              "pos": 2,
-              "zone": ""
-            },
-            {
-              "driverId": 234,
-              "name": "tessuto_ancorato",
-              "category": "Rookie",
-              "pts": 87,
-              "races": 6,
-              "counts": [
-                1,
-                1,
-                0,
-                1,
-                2,
-                0,
-                0,
-                0,
-                1,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 33.0,
-              "pos": 3,
-              "zone": ""
-            },
-            {
-              "driverId": 37,
-              "name": "lamonaca72",
-              "category": "Rookie",
-              "pts": 62,
-              "races": 6,
-              "counts": [
-                0,
-                0,
-                1,
-                1,
-                0,
-                0,
-                2,
-                1,
-                1,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 17.0,
-              "pos": 4,
-              "zone": ""
-            },
-            {
-              "driverId": 225,
-              "name": "freddo94",
-              "category": "Rookie",
-              "pts": 49,
-              "races": 6,
-              "counts": [
-                0,
-                0,
-                0,
-                1,
-                1,
-                0,
-                1,
-                0,
-                0,
-                1,
-                2,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 7.0,
-              "pos": 5,
-              "zone": ""
-            },
-            {
-              "driverId": 170,
-              "name": "Fantasmino7794",
-              "category": "Rookie",
-              "pts": 44,
-              "races": 4,
-              "counts": [
-                1,
-                0,
-                0,
-                0,
-                0,
-                1,
-                1,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 15.0,
-              "pos": 6,
-              "zone": ""
-            },
-            {
-              "driverId": 32,
-              "name": "ninok_90",
-              "category": "Rookie",
-              "pts": 40,
-              "races": 4,
-              "counts": [
-                0,
-                1,
-                0,
-                0,
-                1,
-                0,
-                1,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 26.0,
-              "pos": 7,
-              "zone": ""
-            },
-            {
-              "driverId": 239,
-              "name": "IGiangy_",
-              "category": "Rookie",
-              "pts": 40,
-              "races": 3,
-              "counts": [
-                0,
-                0,
-                1,
-                1,
-                1,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 11.0,
-              "pos": 8,
-              "zone": ""
-            },
-            {
-              "driverId": 51,
-              "name": "Tommy_2107_TS",
-              "category": "Rookie",
-              "pts": 38,
-              "races": 2,
-              "counts": [
-                1,
-                0,
-                0,
-                1,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 20.0,
-              "pos": 9,
-              "zone": ""
-            },
-            {
-              "driverId": 218,
-              "name": "barbablu_28",
-              "category": "Rookie",
-              "pts": 36,
-              "races": 2,
-              "counts": [
-                0,
-                1,
-                1,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 17.0,
-              "pos": 10,
-              "zone": ""
-            },
-            {
-              "driverId": 63,
-              "name": "dado1381",
-              "category": "Rookie",
-              "pts": 36,
-              "races": 2,
-              "counts": [
-                0,
-                1,
-                1,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 10.0,
-              "pos": 11,
-              "zone": ""
-            },
-            {
-              "driverId": 252,
-              "name": "Saroc01",
-              "category": "Rookie",
-              "pts": 35,
-              "races": 2,
-              "counts": [
-                1,
-                0,
-                0,
-                0,
-                0,
-                1,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 22.0,
-              "pos": 12,
-              "zone": ""
-            },
-            {
-              "driverId": 142,
-              "name": "premanugito",
-              "category": "Rookie",
-              "pts": 34,
-              "races": 5,
-              "counts": [
-                0,
-                0,
-                0,
-                0,
-                0,
-                1,
-                0,
-                0,
-                1,
-                2,
-                1,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 0.0,
-              "pos": 13,
-              "zone": ""
-            },
-            {
-              "driverId": 255,
-              "name": "Makuma0084",
-              "category": "Rookie",
-              "pts": 32,
-              "races": 3,
-              "counts": [
-                0,
-                0,
-                0,
-                1,
-                1,
-                0,
-                0,
-                1,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 4.0,
-              "pos": 14,
-              "zone": ""
-            },
-            {
-              "driverId": 238,
-              "name": "Tikitaka8422",
-              "category": "Rookie",
-              "pts": 30,
-              "races": 4,
-              "counts": [
-                0,
-                0,
-                0,
-                0,
-                0,
-                1,
-                1,
-                0,
-                1,
-                0,
-                0,
-                1,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 5.0,
-              "pos": 15,
-              "zone": ""
-            },
-            {
-              "driverId": 257,
-              "name": "il_fabiet",
-              "category": "Rookie",
-              "pts": 29,
-              "races": 5,
-              "counts": [
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                1,
-                1,
-                1,
-                0,
-                2,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 0.0,
-              "pos": 16,
-              "zone": ""
-            },
-            {
-              "driverId": 28,
-              "name": "Granata_93",
-              "category": "Rookie",
-              "pts": 25,
-              "races": 1,
-              "counts": [
-                1,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 11.0,
-              "pos": 17,
-              "zone": ""
-            },
-            {
-              "driverId": 192,
-              "name": "HellBoy8408",
-              "category": "Rookie",
-              "pts": 25,
-              "races": 1,
-              "counts": [
-                1,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 36.0,
-              "pos": 18,
-              "zone": ""
-            },
-            {
-              "driverId": 235,
-              "name": "nando_cf",
-              "category": "Rookie",
-              "pts": 25,
-              "races": 1,
-              "counts": [
-                1,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 10.0,
-              "pos": 19,
-              "zone": ""
-            },
-            {
-              "driverId": 146,
-              "name": "lucap1969",
-              "category": "Rookie",
-              "pts": 17,
-              "races": 5,
-              "counts": [
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                1,
-                0,
-                1,
-                0,
-                1,
-                1,
-                0
-              ],
-              "generalPoints": 0.0,
-              "pos": 20,
-              "zone": ""
-            },
-            {
-              "driverId": 189,
-              "name": "Luca_x90ct",
-              "category": "Rookie",
-              "pts": 16,
-              "races": 1,
-              "counts": [
-                0,
-                0,
-                1,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 14.0,
-              "pos": 21,
-              "zone": ""
-            },
-            {
-              "driverId": 103,
-              "name": "Donato-il-biondo",
-              "category": "Rookie",
-              "pts": 14,
-              "races": 2,
-              "counts": [
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                1,
-                0,
-                1,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 4.0,
-              "pos": 22,
-              "zone": ""
-            },
-            {
-              "driverId": 253,
-              "name": "Gualaz",
-              "category": "Rookie",
-              "pts": 12,
-              "races": 4,
-              "counts": [
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                1,
-                0,
-                1,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 0.0,
-              "pos": 23,
-              "zone": ""
-            },
-            {
-              "driverId": 203,
-              "name": "DOMIX90P",
-              "category": "Rookie",
-              "pts": 11,
-              "races": 1,
-              "counts": [
-                0,
-                0,
-                0,
-                0,
-                1,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 0.0,
-              "pos": 24,
-              "zone": ""
-            },
-            {
-              "driverId": 272,
-              "name": "Paulus-Primo",
-              "category": "Rookie",
-              "pts": 10,
-              "races": 1,
-              "counts": [
-                0,
-                0,
-                0,
-                0,
-                0,
-                1,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 4.0,
-              "pos": 25,
-              "zone": ""
-            },
-            {
-              "driverId": 261,
-              "name": "peppe83k",
-              "category": "Rookie",
-              "pts": 10,
-              "races": 1,
-              "counts": [
-                0,
-                0,
-                0,
-                0,
-                0,
-                1,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 0.0,
-              "pos": 26,
-              "zone": ""
-            },
-            {
-              "driverId": 75,
-              "name": "fia_nero",
-              "category": "Rookie",
-              "pts": 8,
-              "races": 1,
-              "counts": [
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                1,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 0.0,
-              "pos": 27,
-              "zone": ""
-            },
-            {
-              "driverId": 260,
-              "name": "Super-Simo77",
-              "category": "Rookie",
-              "pts": 7,
-              "races": 3,
-              "counts": [
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                1,
-                1,
-                0,
-                0
-              ],
-              "generalPoints": 0.0,
-              "pos": 28,
-              "zone": ""
-            },
-            {
-              "driverId": 271,
-              "name": "DandiMT",
-              "category": "Rookie",
-              "pts": 6,
-              "races": 1,
-              "counts": [
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                1,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 0.0,
-              "pos": 29,
-              "zone": ""
-            },
-            {
-              "driverId": 267,
-              "name": "napoli77",
-              "category": "Rookie",
-              "pts": 6,
-              "races": 1,
-              "counts": [
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                1,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 0.0,
-              "pos": 30,
-              "zone": ""
-            },
-            {
-              "driverId": 127,
-              "name": "AL1EN__999",
-              "category": "Rookie",
-              "pts": 3,
-              "races": 1,
-              "counts": [
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                1,
-                0,
-                0
-              ],
-              "generalPoints": 0.0,
-              "pos": 31,
-              "zone": ""
-            },
-            {
-              "driverId": 258,
-              "name": "Paolosogosettos",
-              "category": "Rookie",
-              "pts": 2,
-              "races": 3,
-              "counts": [
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                1,
-                0
-              ],
-              "generalPoints": 0.0,
-              "pos": 32,
-              "zone": ""
-            },
-            {
-              "driverId": 250,
-              "name": "J_F_Walker",
-              "category": "Rookie",
-              "pts": 0,
-              "races": 2,
-              "counts": [
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "generalPoints": 0.0,
-              "pos": 33,
-              "zone": ""
-            }
-          ]
-        },
-        "races": [
-          {
-            "eventId": 143,
-            "rows": [
-              {
-                "driverId": 8,
-                "name": "danwolk_68",
-                "pos": 1,
-                "points": 50.0,
-                "time": "24:17.789",
-                "car": "Swift Sport '17",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 1,
-                "classPoints": 25,
-                "generalPos": 1,
-                "generalPoints": 50.0
-              },
-              {
-                "driverId": 33,
-                "name": "Twitc_Simomazz86",
-                "pos": 2,
-                "points": 45.0,
-                "time": "24:22.797",
-                "car": "Swift Sport '17",
-                "session": "23:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 1,
-                "classPoints": 25,
-                "generalPos": 2,
-                "generalPoints": 45.0
-              },
-              {
-                "driverId": 137,
-                "name": "Izras1990",
-                "pos": 3,
-                "points": 43.0,
-                "time": "24:22.855",
-                "car": "Swift Sport '17",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 2,
-                "classPoints": 20,
-                "generalPos": 3,
-                "generalPoints": 43.0
-              },
-              {
-                "driverId": 6,
-                "name": "Caciotta_95",
-                "pos": 4,
-                "points": 40.0,
-                "time": "24:22.919",
-                "car": "Swift Sport '17",
-                "session": "21:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 2,
-                "classPoints": 20,
-                "generalPos": 4,
-                "generalPoints": 40.0
-              },
-              {
-                "driverId": 62,
-                "name": "Cinciripini79",
-                "pos": 5,
-                "points": 38.0,
-                "time": "24:23.603",
-                "car": "Swift Sport '17",
-                "session": "21:00",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 3,
-                "classPoints": 16,
-                "generalPos": 5,
-                "generalPoints": 38.0
-              },
-              {
-                "driverId": 29,
-                "name": "MMRT_CERQUI83",
-                "pos": 6,
-                "points": 36.0,
-                "time": "24:23.786",
-                "car": "Swift Sport '17",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 3,
-                "classPoints": 16,
-                "generalPos": 6,
-                "generalPoints": 36.0
-              },
-              {
-                "driverId": 11,
-                "name": "a88312alfa",
-                "pos": 7,
-                "points": 34.0,
-                "time": "24:24.000",
-                "car": "Swift Sport '17",
-                "session": "23:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 4,
-                "classPoints": 13,
-                "generalPos": 7,
-                "generalPoints": 34.0
-              },
-              {
-                "driverId": 220,
-                "name": "mezzo_tabacco",
-                "pos": 8,
-                "points": 32.0,
-                "time": "24:24.124",
-                "car": "Swift Sport '17",
-                "session": "23:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 5,
-                "classPoints": 11,
-                "generalPos": 8,
-                "generalPoints": 32.0
-              },
-              {
-                "driverId": 248,
-                "name": "Onofa_Chris05",
-                "pos": 9,
-                "points": 30.0,
-                "time": "24:24.523",
-                "car": "Swift Sport '17",
-                "session": "23:00",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 1,
-                "classPoints": 25,
-                "generalPos": 9,
-                "generalPoints": 30.0
-              },
-              {
-                "driverId": 1,
-                "name": "Spano19",
-                "pos": 10,
-                "points": 27.0,
-                "time": "24:26.315",
-                "car": "Swift Sport '17",
-                "session": "21:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 6,
-                "classPoints": 10,
-                "generalPos": 10,
-                "generalPoints": 27.0
-              },
-              {
-                "driverId": 15,
-                "name": "NICOLACI1966",
-                "pos": 11,
-                "points": 25.0,
-                "time": "24:26.516",
-                "car": "Swift Sport '17",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 7,
-                "classPoints": 9,
-                "generalPos": 11,
-                "generalPoints": 25.0
-              },
-              {
-                "driverId": 34,
-                "name": "brown_dsc",
-                "pos": 12,
-                "points": 22.0,
-                "time": "24:28.654",
-                "car": "Swift Sport '17",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 8,
-                "classPoints": 8,
-                "generalPos": 12,
-                "generalPoints": 22.0
-              },
-              {
-                "driverId": 35,
-                "name": "sorgialon",
-                "pos": 13,
-                "points": 20.0,
-                "time": "24:28.760",
-                "car": "Swift Sport '17",
-                "session": "21:00",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 4,
-                "classPoints": 13,
-                "generalPos": 13,
-                "generalPoints": 20.0
-              },
-              {
-                "driverId": 252,
-                "name": "Saroc01",
-                "pos": 14,
-                "points": 18.0,
-                "time": "24:30.782",
-                "car": "Swift Sport '17",
-                "session": "23:00",
-                "status": "FINITO",
-                "category": "Rookie",
-                "classPos": 1,
-                "classPoints": 25,
-                "generalPos": 14,
-                "generalPoints": 18.0
-              },
-              {
-                "driverId": 36,
-                "name": "icehands1968_",
-                "pos": 15,
-                "points": 16.0,
-                "time": "24:30.855",
-                "car": "Swift Sport '17",
-                "session": "15:00",
-                "status": "FINITO",
-                "category": "Rookie",
-                "classPos": 2,
-                "classPoints": 20,
-                "generalPos": 15,
-                "generalPoints": 16.0
-              },
-              {
-                "driverId": 12,
-                "name": "JONNYK7",
-                "pos": 16,
-                "points": 15.0,
-                "time": "24:31.848",
-                "car": "Swift Sport '17",
-                "session": "15:00",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 5,
-                "classPoints": 11,
-                "generalPos": 16,
-                "generalPoints": 15.0
-              },
-              {
-                "driverId": 189,
-                "name": "Luca_x90ct",
-                "pos": 17,
-                "points": 14.0,
-                "time": "24:33.054",
-                "car": "Swift Sport '17",
-                "session": "15:00",
-                "status": "FINITO",
-                "category": "Rookie",
-                "classPos": 3,
-                "classPoints": 16,
-                "generalPos": 17,
-                "generalPoints": 14.0
-              },
-              {
-                "driverId": 86,
-                "name": "Aktarus1970",
-                "pos": 18,
-                "points": 13.0,
-                "time": "24:33.955",
-                "car": "Swift Sport '17",
-                "session": "15:00",
-                "status": "FINITO",
-                "category": "Rookie",
-                "classPos": 4,
-                "classPoints": 13,
-                "generalPos": 18,
-                "generalPoints": 13.0
-              },
-              {
-                "driverId": 80,
-                "name": "danilomarika89",
-                "pos": 19,
-                "points": 12.0,
-                "time": "24:35.209",
-                "car": "Swift Sport '17",
-                "session": "21:00",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 2,
-                "classPoints": 20,
-                "generalPos": 19,
-                "generalPoints": 12.0
-              },
-              {
-                "driverId": 43,
-                "name": "Pasky_Alfa",
-                "pos": 20,
-                "points": 11.0,
-                "time": "24:36.339",
-                "car": "Swift Sport '17",
-                "session": "23:00",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 3,
-                "classPoints": 16,
-                "generalPos": 20,
-                "generalPoints": 11.0
-              },
-              {
-                "driverId": 30,
-                "name": "luglio88",
-                "pos": 21,
-                "points": 10.0,
-                "time": "24:38.533",
-                "car": "Swift Sport '17",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 6,
-                "classPoints": 10,
-                "generalPos": 21,
-                "generalPoints": 10.0
-              },
-              {
-                "driverId": 213,
-                "name": "Playaz-136",
-                "pos": 22,
-                "points": 9.0,
-                "time": "24:38.800",
-                "car": "Swift Sport '17",
-                "session": "15:00",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 7,
-                "classPoints": 9,
-                "generalPos": 22,
-                "generalPoints": 9.0
-              },
-              {
-                "driverId": 237,
-                "name": "Lisander_73",
-                "pos": 23,
-                "points": 8.0,
-                "time": "24:39.746",
-                "car": "Swift Sport '17",
-                "session": "21:00",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 4,
-                "classPoints": 13,
-                "generalPos": 23,
-                "generalPoints": 8.0
-              },
-              {
-                "driverId": 46,
-                "name": "Squilybrio",
-                "pos": 24,
-                "points": 7.0,
-                "time": "24:40.622",
-                "car": "Swift Sport '17",
-                "session": "23:00",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 8,
-                "classPoints": 8,
-                "generalPos": 24,
-                "generalPoints": 7.0
-              },
-              {
-                "driverId": 32,
-                "name": "ninok_90",
-                "pos": 25,
-                "points": 6.0,
-                "time": "24:41.247",
-                "car": "Swift Sport '17",
-                "session": "15:00",
-                "status": "FINITO",
-                "category": "Rookie",
-                "classPos": 5,
-                "classPoints": 11,
-                "generalPos": 25,
-                "generalPoints": 6.0
-              },
-              {
-                "driverId": 238,
-                "name": "Tikitaka8422",
-                "pos": 26,
-                "points": 5.0,
-                "time": "24:42.135",
-                "car": "Swift Sport '17",
-                "session": "21:00",
-                "status": "FINITO",
-                "category": "Rookie",
-                "classPos": 6,
-                "classPoints": 10,
-                "generalPos": 26,
-                "generalPoints": 5.0
-              },
-              {
-                "driverId": 107,
-                "name": "tony123230",
-                "pos": 27,
-                "points": 4.0,
-                "time": "24:42.167",
-                "car": "Swift Sport '17",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 5,
-                "classPoints": 11,
-                "generalPos": 27,
-                "generalPoints": 4.0
-              },
-              {
-                "driverId": 87,
-                "name": "MikaelDubbio",
-                "pos": 28,
-                "points": 3.0,
-                "time": "24:42.739",
-                "car": "Swift Sport '17",
-                "session": "21:00",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 9,
-                "classPoints": 7,
-                "generalPos": 28,
-                "generalPoints": 3.0
-              },
-              {
-                "driverId": 26,
-                "name": "jnior_billokillo",
-                "pos": 29,
-                "points": 2.0,
-                "time": "24:43.233",
-                "car": "Swift Sport '17",
-                "session": "21:00",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 10,
-                "classPoints": 6,
-                "generalPos": 29,
-                "generalPoints": 2.0
-              },
-              {
-                "driverId": 10,
-                "name": "gallo_opc_2",
-                "pos": 30,
-                "points": 1.0,
-                "time": "24:43.385",
-                "car": "Swift Sport '17",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 9,
-                "classPoints": 7,
-                "generalPos": 30,
-                "generalPoints": 1.0
-              },
-              {
-                "driverId": 16,
-                "name": "stoccametuttu",
-                "pos": 31,
-                "points": 0.0,
-                "time": "24:45.655",
-                "car": "Swift Sport '17",
-                "session": "15:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 10,
-                "classPoints": 6,
-                "generalPos": 31,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 37,
-                "name": "lamonaca72",
-                "pos": 32,
-                "points": 0.0,
-                "time": "24:46.144",
-                "car": "Swift Sport '17",
-                "session": "15:00",
-                "status": "FINITO",
-                "category": "Rookie",
-                "classPos": 7,
-                "classPoints": 9,
-                "generalPos": 32,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 136,
-                "name": "VanMike91",
-                "pos": 33,
-                "points": 0.0,
-                "time": "24:46.691",
-                "car": "Swift Sport '17",
-                "session": "15:00",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 11,
-                "classPoints": 5,
-                "generalPos": 33,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 66,
-                "name": "ICIOmnt",
-                "pos": 34,
-                "points": 0.0,
-                "time": "24:47.214",
-                "car": "Swift Sport '17",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 6,
-                "classPoints": 10,
-                "generalPos": 34,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 247,
-                "name": "raffage1988",
-                "pos": 35,
-                "points": 0.0,
-                "time": "24:47.699",
-                "car": "Swift Sport '17",
-                "session": "21:00",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 7,
-                "classPoints": 9,
-                "generalPos": 35,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 205,
-                "name": "kakovts",
-                "pos": 36,
-                "points": 0.0,
-                "time": "24:47.877",
-                "car": "Swift Sport '17",
-                "session": "23:00",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 12,
-                "classPoints": 4,
-                "generalPos": 36,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 74,
-                "name": "Dom_78_furious",
-                "pos": 37,
-                "points": 0.0,
-                "time": "24:47.979",
-                "car": "Swift Sport '17",
-                "session": "21:00",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 8,
-                "classPoints": 8,
-                "generalPos": 37,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 257,
-                "name": "il_fabiet",
-                "pos": 38,
-                "points": 0.0,
-                "time": "24:56.693",
-                "car": "Swift Sport '17",
-                "session": "23:00",
-                "status": "FINITO",
-                "category": "Rookie",
-                "classPos": 8,
-                "classPoints": 8,
-                "generalPos": 38,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 41,
-                "name": "illibrosnavi",
-                "pos": 39,
-                "points": 0.0,
-                "time": "24:57.457",
-                "car": "Swift Sport '17",
-                "session": "15:00",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 13,
-                "classPoints": 3,
-                "generalPos": 39,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 234,
-                "name": "tessuto_ancorato",
-                "pos": 40,
-                "points": 0.0,
-                "time": "25:04.202",
-                "car": "Swift Sport '17",
-                "session": "21:00",
-                "status": "FINITO",
-                "category": "Rookie",
-                "classPos": 9,
-                "classPoints": 7,
-                "generalPos": 40,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 142,
-                "name": "premanugito",
-                "pos": 41,
-                "points": 0.0,
-                "time": "",
-                "car": "Swift Sport '17",
-                "session": "15:00",
-                "status": "1 giro",
-                "category": "Rookie",
-                "classPos": 10,
-                "classPoints": 6,
-                "generalPos": 41,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 22,
-                "name": "Onmanuel-Btw_09",
-                "pos": 42,
-                "points": 0.0,
-                "time": "",
-                "car": "Swift Sport '17",
-                "session": "18:00",
-                "status": "1 giro",
-                "category": "Elite",
-                "classPos": 11,
-                "classPoints": 5,
-                "generalPos": 42,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 5,
-                "name": "MaxMossa",
-                "pos": 43,
-                "points": 0.0,
-                "time": "",
-                "car": "Swift Sport '17",
-                "session": "15:00",
-                "status": "DNF",
-                "category": "Elite",
-                "classPos": 12,
-                "classPoints": 0,
-                "generalPos": 43,
-                "generalPoints": 0.0
-              }
-            ]
-          },
-          {
-            "eventId": 144,
-            "rows": [
-              {
-                "driverId": 1,
-                "name": "Spano19",
-                "pos": 1,
-                "points": 50.0,
-                "time": "32:22.048",
-                "car": "208 GTi by Peugeot Sport '14",
-                "session": "21:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 1,
-                "classPoints": 25,
-                "generalPos": 1,
-                "generalPoints": 50.0
-              },
-              {
-                "driverId": 137,
-                "name": "Izras1990",
-                "pos": 2,
-                "points": 45.0,
-                "time": "32:22.836",
-                "car": "208 GTi by Peugeot Sport '14",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 1,
-                "classPoints": 25,
-                "generalPos": 2,
-                "generalPoints": 45.0
-              },
-              {
-                "driverId": 246,
-                "name": "manuz1109",
-                "pos": 3,
-                "points": 43.0,
-                "time": "32:27.081",
-                "car": "208 GTi by Peugeot Sport '14",
-                "session": "23:00",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 1,
-                "classPoints": 25,
-                "generalPos": 3,
-                "generalPoints": 43.0
-              },
-              {
-                "driverId": 5,
-                "name": "MaxMossa",
-                "pos": 4,
-                "points": 40.0,
-                "time": "32:27.735",
-                "car": "208 GTi by Peugeot Sport '14",
-                "session": "15:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 2,
-                "classPoints": 20,
-                "generalPos": 4,
-                "generalPoints": 40.0
-              },
-              {
-                "driverId": 8,
-                "name": "danwolk_68",
-                "pos": 5,
-                "points": 38.0,
-                "time": "32:28.167",
-                "car": "208 GTi by Peugeot Sport '14",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 2,
-                "classPoints": 20,
-                "generalPos": 5,
-                "generalPoints": 38.0
-              },
-              {
-                "driverId": 33,
-                "name": "Twitc_Simomazz86",
-                "pos": 6,
-                "points": 36.0,
-                "time": "32:34.652",
-                "car": "208 GTi by Peugeot Sport '14",
-                "session": "15:00 · Stanza 2",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 3,
-                "classPoints": 16,
-                "generalPos": 6,
-                "generalPoints": 36.0
-              },
-              {
-                "driverId": 62,
-                "name": "Cinciripini79",
-                "pos": 7,
-                "points": 34.0,
-                "time": "32:34.968",
-                "car": "208 GTi by Peugeot Sport '14",
-                "session": "21:00",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 3,
-                "classPoints": 16,
-                "generalPos": 7,
-                "generalPoints": 34.0
-              },
-              {
-                "driverId": 15,
-                "name": "NICOLACI1966",
-                "pos": 8,
-                "points": 32.0,
-                "time": "32:38.720",
-                "car": "208 GTi by Peugeot Sport '14",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 4,
-                "classPoints": 13,
-                "generalPos": 8,
-                "generalPoints": 32.0
-              },
-              {
-                "driverId": 237,
-                "name": "Lisander_73",
-                "pos": 9,
-                "points": 30.0,
-                "time": "32:42.480",
-                "car": "208 GTi by Peugeot Sport '14",
-                "session": "23:00",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 2,
-                "classPoints": 20,
-                "generalPos": 9,
-                "generalPoints": 30.0
-              },
-              {
-                "driverId": 30,
-                "name": "luglio88",
-                "pos": 10,
-                "points": 27.0,
-                "time": "32:45.695",
-                "car": "208 GTi by Peugeot Sport '14",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 4,
-                "classPoints": 13,
-                "generalPos": 10,
-                "generalPoints": 27.0
-              },
-              {
-                "driverId": 10,
-                "name": "gallo_opc_2",
-                "pos": 11,
-                "points": 25.0,
-                "time": "32:50.272",
-                "car": "208 GTi by Peugeot Sport '14",
-                "session": "15:00 · Stanza 2",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 5,
-                "classPoints": 11,
-                "generalPos": 11,
-                "generalPoints": 25.0
-              },
-              {
-                "driverId": 16,
-                "name": "stoccametuttu",
-                "pos": 12,
-                "points": 22.0,
-                "time": "32:51.647",
-                "car": "208 GTi by Peugeot Sport '14",
-                "session": "15:00 · Stanza 2",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 6,
-                "classPoints": 10,
-                "generalPos": 12,
-                "generalPoints": 22.0
-              },
-              {
-                "driverId": 136,
-                "name": "VanMike91",
-                "pos": 13,
-                "points": 20.0,
-                "time": "32:52.679",
-                "car": "208 GTi by Peugeot Sport '14",
-                "session": "15:00",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 5,
-                "classPoints": 11,
-                "generalPos": 13,
-                "generalPoints": 20.0
-              },
-              {
-                "driverId": 248,
-                "name": "Onofa_Chris05",
-                "pos": 14,
-                "points": 18.0,
-                "time": "32:53.941",
-                "car": "208 GTi by Peugeot Sport '14",
-                "session": "21:00",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 3,
-                "classPoints": 16,
-                "generalPos": 14,
-                "generalPoints": 18.0
-              },
-              {
-                "driverId": 86,
-                "name": "Aktarus1970",
-                "pos": 15,
-                "points": 16.0,
-                "time": "32:57.153",
-                "car": "208 GTi by Peugeot Sport '14",
-                "session": "15:00",
-                "status": "FINITO",
-                "category": "Rookie",
-                "classPos": 1,
-                "classPoints": 25,
-                "generalPos": 15,
-                "generalPoints": 16.0
-              },
-              {
-                "driverId": 107,
-                "name": "tony123230",
-                "pos": 16,
-                "points": 15.0,
-                "time": "32:57.857",
-                "car": "208 GTi by Peugeot Sport '14",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 4,
-                "classPoints": 13,
-                "generalPos": 16,
-                "generalPoints": 15.0
-              },
-              {
-                "driverId": 213,
-                "name": "Playaz-136",
-                "pos": 17,
-                "points": 14.0,
-                "time": "32:57.978",
-                "car": "208 GTi by Peugeot Sport '14",
-                "session": "15:00",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 6,
-                "classPoints": 10,
-                "generalPos": 17,
-                "generalPoints": 14.0
-              },
-              {
-                "driverId": 60,
-                "name": "BelleAbarth-FNX",
-                "pos": 18,
-                "points": 13.0,
-                "time": "32:58.325",
-                "car": "208 GTi by Peugeot Sport '14",
-                "session": "23:00",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 5,
-                "classPoints": 11,
-                "generalPos": 18,
-                "generalPoints": 13.0
-              },
-              {
-                "driverId": 36,
-                "name": "icehands1968_",
-                "pos": 19,
-                "points": 12.0,
-                "time": "32:59.530",
-                "car": "208 GTi by Peugeot Sport '14",
-                "session": "15:00 · Stanza 2",
-                "status": "FINITO",
-                "category": "Rookie",
-                "classPos": 2,
-                "classPoints": 20,
-                "generalPos": 19,
-                "generalPoints": 12.0
-              },
-              {
-                "driverId": 247,
-                "name": "raffage1988",
-                "pos": 20,
-                "points": 11.0,
-                "time": "32:59.765",
-                "car": "208 GTi by Peugeot Sport '14",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 6,
-                "classPoints": 10,
-                "generalPos": 20,
-                "generalPoints": 11.0
-              },
-              {
-                "driverId": 63,
-                "name": "dado1381",
-                "pos": 21,
-                "points": 10.0,
-                "time": "33:10.175",
-                "car": "208 GTi by Peugeot Sport '14",
-                "session": "23:00",
-                "status": "FINITO",
-                "category": "Rookie",
-                "classPos": 3,
-                "classPoints": 16,
-                "generalPos": 21,
-                "generalPoints": 10.0
-              },
-              {
-                "driverId": 87,
-                "name": "MikaelDubbio",
-                "pos": 22,
-                "points": 9.0,
-                "time": "33:12.220",
-                "car": "208 GTi by Peugeot Sport '14",
-                "session": "23:00",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 7,
-                "classPoints": 9,
-                "generalPos": 22,
-                "generalPoints": 9.0
-              },
-              {
-                "driverId": 37,
-                "name": "lamonaca72",
-                "pos": 23,
-                "points": 8.0,
-                "time": "33:15.869",
-                "car": "208 GTi by Peugeot Sport '14",
-                "session": "15:00 · Stanza 2",
-                "status": "FINITO",
-                "category": "Rookie",
-                "classPos": 4,
-                "classPoints": 13,
-                "generalPos": 23,
-                "generalPoints": 8.0
-              },
-              {
-                "driverId": 80,
-                "name": "danilomarika89",
-                "pos": 24,
-                "points": 7.0,
-                "time": "33:19.878",
-                "car": "208 GTi by Peugeot Sport '14",
-                "session": "21:00",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 7,
-                "classPoints": 9,
-                "generalPos": 24,
-                "generalPoints": 7.0
-              },
-              {
-                "driverId": 234,
-                "name": "tessuto_ancorato",
-                "pos": 25,
-                "points": 6.0,
-                "time": "33:20.243",
-                "car": "208 GTi by Peugeot Sport '14",
-                "session": "23:00",
-                "status": "FINITO",
-                "category": "Rookie",
-                "classPos": 5,
-                "classPoints": 11,
-                "generalPos": 25,
-                "generalPoints": 6.0
-              },
-              {
-                "driverId": 259,
-                "name": "Mattiz92_14",
-                "pos": 26,
-                "points": 5.0,
-                "time": "33:20.710",
-                "car": "208 GTi by Peugeot Sport '14",
-                "session": "23:00",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 8,
-                "classPoints": 8,
-                "generalPos": 26,
-                "generalPoints": 5.0
-              },
-              {
-                "driverId": 252,
-                "name": "Saroc01",
-                "pos": 27,
-                "points": 4.0,
-                "time": "33:23.658",
-                "car": "208 GTi by Peugeot Sport '14",
-                "session": "15:00",
-                "status": "FINITO",
-                "category": "Rookie",
-                "classPos": 6,
-                "classPoints": 10,
-                "generalPos": 27,
-                "generalPoints": 4.0
-              },
-              {
-                "driverId": 43,
-                "name": "Pasky_Alfa",
-                "pos": 28,
-                "points": 3.0,
-                "time": "33:37.049",
-                "car": "208 GTi by Peugeot Sport '14",
-                "session": "23:00",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 9,
-                "classPoints": 7,
-                "generalPos": 28,
-                "generalPoints": 3.0
-              },
-              {
-                "driverId": 225,
-                "name": "freddo94",
-                "pos": 29,
-                "points": 1.0,
-                "time": "",
-                "car": "208 GTi by Peugeot Sport '14",
-                "session": "15:00",
-                "status": "1giro",
-                "category": "Rookie",
-                "classPos": 7,
-                "classPoints": 9,
-                "generalPos": 29,
-                "generalPoints": 1.0
-              },
-              {
-                "driverId": 22,
-                "name": "Onmanuel-Btw_09",
-                "pos": 30,
-                "points": 1.0,
-                "time": "",
-                "car": "208 GTi by Peugeot Sport '14",
-                "session": "18:00",
-                "status": "1giro",
-                "category": "Elite",
-                "classPos": 7,
-                "classPoints": 9,
-                "generalPos": 30,
-                "generalPoints": 1.0
-              },
-              {
-                "driverId": 66,
-                "name": "ICIOmnt",
-                "pos": 31,
-                "points": 0.0,
-                "time": "",
-                "car": "208 GTi by Peugeot Sport '14",
-                "session": "18:00",
-                "status": "1giro",
-                "category": "Sport",
-                "classPos": 10,
-                "classPoints": 6,
-                "generalPos": 31,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 255,
-                "name": "Makuma0084",
-                "pos": 32,
-                "points": 0.0,
-                "time": "",
-                "car": "208 GTi by Peugeot Sport '14",
-                "session": "23:00",
-                "status": "1giro",
-                "category": "Rookie",
-                "classPos": 8,
-                "classPoints": 8,
-                "generalPos": 32,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 238,
-                "name": "Tikitaka8422",
-                "pos": 33,
-                "points": 0.0,
-                "time": "",
-                "car": "208 GTi by Peugeot Sport '14",
-                "session": "23:00",
-                "status": "1giro",
-                "category": "Rookie",
-                "classPos": 9,
-                "classPoints": 7,
-                "generalPos": 33,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 257,
-                "name": "il_fabiet",
-                "pos": 34,
-                "points": 0.0,
-                "time": "",
-                "car": "208 GTi by Peugeot Sport '14",
-                "session": "23:00",
-                "status": "2giri",
-                "category": "Rookie",
-                "classPos": 10,
-                "classPoints": 6,
-                "generalPos": 34,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 9,
-                "name": "AT29Andrea",
-                "pos": 35,
-                "points": 0.0,
-                "time": "",
-                "car": "208 GTi by Peugeot Sport '14",
-                "session": "15:00",
-                "status": "DNF",
-                "category": "Elite",
-                "classPos": 8,
-                "classPoints": 0,
-                "generalPos": 35,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 46,
-                "name": "Squilybrio",
-                "pos": 36,
-                "points": 0.0,
-                "time": "",
-                "car": "208 GTi by Peugeot Sport '14",
-                "session": "23:00",
-                "status": "DNF",
-                "category": "Pro",
-                "classPos": 8,
-                "classPoints": 0,
-                "generalPos": 36,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 258,
-                "name": "Paolosogosettos",
-                "pos": 37,
-                "points": 0.0,
-                "time": "",
-                "car": "208 GTi by Peugeot Sport '14",
-                "session": "23:00",
-                "status": "DSQ",
-                "category": "Rookie",
-                "classPos": 11,
-                "classPoints": 0,
-                "generalPos": 37,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 146,
-                "name": "lucap1969",
-                "pos": 38,
-                "points": 0.0,
-                "time": "",
-                "car": "208 GTi by Peugeot Sport '14",
-                "session": "23:00",
-                "status": "DSQ",
-                "category": "Rookie",
-                "classPos": 12,
-                "classPoints": 0,
-                "generalPos": 38,
-                "generalPoints": 0.0
-              }
-            ]
-          },
-          {
-            "eventId": 145,
-            "rows": [
-              {
-                "driverId": 1,
-                "name": "Spano19",
-                "pos": 1,
-                "points": 50.0,
-                "time": "27:39.866",
-                "car": "Megane Gr.4",
-                "session": "21:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 1,
-                "classPoints": 25,
-                "generalPos": 1,
-                "generalPoints": 50.0
-              },
-              {
-                "driverId": 6,
-                "name": "Caciotta_95",
-                "pos": 2,
-                "points": 45.0,
-                "time": "27:45.140",
-                "car": "Megane Gr.4",
-                "session": "21:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 2,
-                "classPoints": 20,
-                "generalPos": 2,
-                "generalPoints": 45.0
-              },
-              {
-                "driverId": 137,
-                "name": "Izras1990",
-                "pos": 3,
-                "points": 43.0,
-                "time": "27:47.603",
-                "car": "Megane Gr.4",
-                "session": "21:00",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 1,
-                "classPoints": 25,
-                "generalPos": 3,
-                "generalPoints": 43.0
-              },
-              {
-                "driverId": 18,
-                "name": "ghostman_79",
-                "pos": 4,
-                "points": 40.0,
-                "time": "27:52.581",
-                "car": "Megane Gr.4",
-                "session": "21:00",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 1,
-                "classPoints": 25,
-                "generalPos": 4,
-                "generalPoints": 40.0
-              },
-              {
-                "driverId": 14,
-                "name": "familydidoschy",
-                "pos": 5,
-                "points": 38.0,
-                "time": "27:55.652",
-                "car": "Megane Gr.4",
-                "session": "21:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 3,
-                "classPoints": 16,
-                "generalPos": 5,
-                "generalPoints": 38.0
-              },
-              {
-                "driverId": 246,
-                "name": "manuz1109",
-                "pos": 6,
-                "points": 36.0,
-                "time": "27:57.696",
-                "car": "Megane Gr.4",
-                "session": "23:00 · Stanza 2",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 2,
-                "classPoints": 20,
-                "generalPos": 6,
-                "generalPoints": 36.0
-              },
-              {
-                "driverId": 262,
-                "name": "D_PICHI",
-                "pos": 7,
-                "points": 34.0,
-                "time": "27:58.443",
-                "car": "Megane Gr.4",
-                "session": "23:00 · Stanza 2",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 3,
-                "classPoints": 16,
-                "generalPos": 7,
-                "generalPoints": 34.0
-              },
-              {
-                "driverId": 33,
-                "name": "Twitc_Simomazz86",
-                "pos": 8,
-                "points": 32.0,
-                "time": "27:58.795",
-                "car": "Megane Gr.4",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 4,
-                "classPoints": 13,
-                "generalPos": 8,
-                "generalPoints": 32.0
-              },
-              {
-                "driverId": 62,
-                "name": "Cinciripini79",
-                "pos": 9,
-                "points": 30.0,
-                "time": "28:00.688",
-                "car": "Megane Gr.4",
-                "session": "21:00",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 2,
-                "classPoints": 20,
-                "generalPos": 9,
-                "generalPoints": 30.0
-              },
-              {
-                "driverId": 5,
-                "name": "MaxMossa",
-                "pos": 10,
-                "points": 27.0,
-                "time": "28:01.118",
-                "car": "Megane Gr.4",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 5,
-                "classPoints": 11,
-                "generalPos": 10,
-                "generalPoints": 27.0
-              },
-              {
-                "driverId": 237,
-                "name": "Lisander_73",
-                "pos": 11,
-                "points": 25.0,
-                "time": "28:01.188",
-                "car": "Megane Gr.4",
-                "session": "23:00 · Stanza 2",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 4,
-                "classPoints": 13,
-                "generalPos": 11,
-                "generalPoints": 25.0
-              },
-              {
-                "driverId": 29,
-                "name": "MMRT_CERQUI83",
-                "pos": 12,
-                "points": 22.0,
-                "time": "28:02.098",
-                "car": "Megane Gr.4",
-                "session": "15:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 6,
-                "classPoints": 10,
-                "generalPos": 12,
-                "generalPoints": 22.0
-              },
-              {
-                "driverId": 248,
-                "name": "Onofa_Chris05",
-                "pos": 13,
-                "points": 20.0,
-                "time": "28:02.331",
-                "car": "Megane Gr.4",
-                "session": "21:00",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 5,
-                "classPoints": 11,
-                "generalPos": 13,
-                "generalPoints": 20.0
-              },
-              {
-                "driverId": 107,
-                "name": "tony123230",
-                "pos": 14,
-                "points": 18.0,
-                "time": "28:04.743",
-                "car": "Megane Gr.4",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 6,
-                "classPoints": 10,
-                "generalPos": 14,
-                "generalPoints": 18.0
-              },
-              {
-                "driverId": 136,
-                "name": "VanMike91",
-                "pos": 15,
-                "points": 16.0,
-                "time": "28:07.558",
-                "car": "Megane Gr.4",
-                "session": "15:00",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 3,
-                "classPoints": 16,
-                "generalPos": 15,
-                "generalPoints": 16.0
-              },
-              {
-                "driverId": 247,
-                "name": "raffage1988",
-                "pos": 16,
-                "points": 15.0,
-                "time": "28:08.407",
-                "car": "Megane Gr.4",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 7,
-                "classPoints": 9,
-                "generalPos": 16,
-                "generalPoints": 15.0
-              },
-              {
-                "driverId": 259,
-                "name": "Mattiz92_14",
-                "pos": 17,
-                "points": 14.0,
-                "time": "28:09.131",
-                "car": "Megane Gr.4",
-                "session": "23:00",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 8,
-                "classPoints": 8,
-                "generalPos": 17,
-                "generalPoints": 14.0
-              },
-              {
-                "driverId": 46,
-                "name": "Squilybrio",
-                "pos": 18,
-                "points": 13.0,
-                "time": "28:09.365",
-                "car": "Megane Gr.4",
-                "session": "23:00 · Stanza 2",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 4,
-                "classPoints": 13,
-                "generalPos": 18,
-                "generalPoints": 13.0
-              },
-              {
-                "driverId": 21,
-                "name": "gancio-criptico",
-                "pos": 19,
-                "points": 12.0,
-                "time": "28:12.932",
-                "car": "Megane Gr.4",
-                "session": "21:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 7,
-                "classPoints": 9,
-                "generalPos": 19,
-                "generalPoints": 12.0
-              },
-              {
-                "driverId": 28,
-                "name": "Granata_93",
-                "pos": 20,
-                "points": 11.0,
-                "time": "28:13.969",
-                "car": "Megane Gr.4",
-                "session": "23:00 · Stanza 2",
-                "status": "FINITO",
-                "category": "Rookie",
-                "classPos": 1,
-                "classPoints": 25,
-                "generalPos": 20,
-                "generalPoints": 11.0
-              },
-              {
-                "driverId": 26,
-                "name": "jnior_billokillo",
-                "pos": 21,
-                "points": 10.0,
-                "time": "28:17.033",
-                "car": "Megane Gr.4",
-                "session": "21:00",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 5,
-                "classPoints": 11,
-                "generalPos": 21,
-                "generalPoints": 10.0
-              },
-              {
-                "driverId": 36,
-                "name": "icehands1968_",
-                "pos": 22,
-                "points": 9.0,
-                "time": "28:17.802",
-                "car": "Megane Gr.4",
-                "session": "15:00",
-                "status": "FINITO",
-                "category": "Rookie",
-                "classPos": 2,
-                "classPoints": 20,
-                "generalPos": 22,
-                "generalPoints": 9.0
-              },
-              {
-                "driverId": 8,
-                "name": "danwolk_68",
-                "pos": 23,
-                "points": 8.0,
-                "time": "28:19.722",
-                "car": "Megane Gr.4",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 6,
-                "classPoints": 10,
-                "generalPos": 23,
-                "generalPoints": 8.0
-              },
-              {
-                "driverId": 12,
-                "name": "JONNYK7",
-                "pos": 24,
-                "points": 7.0,
-                "time": "28:20.224",
-                "car": "Megane Gr.4",
-                "session": "23:00",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 7,
-                "classPoints": 9,
-                "generalPos": 24,
-                "generalPoints": 7.0
-              },
-              {
-                "driverId": 11,
-                "name": "a88312alfa",
-                "pos": 25,
-                "points": 6.0,
-                "time": "28:20.787",
-                "car": "Megane Gr.4",
-                "session": "23:00 · Stanza 2",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 8,
-                "classPoints": 8,
-                "generalPos": 25,
-                "generalPoints": 6.0
-              },
-              {
-                "driverId": 20,
-                "name": "Vimdav",
-                "pos": 26,
-                "points": 5.0,
-                "time": "28:22.138",
-                "car": "Megane Gr.4",
-                "session": "21:00",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 8,
-                "classPoints": 8,
-                "generalPos": 26,
-                "generalPoints": 5.0
-              },
-              {
-                "driverId": 30,
-                "name": "luglio88",
-                "pos": 27,
-                "points": 4.0,
-                "time": "28:22.865",
-                "car": "Megane Gr.4",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 9,
-                "classPoints": 7,
-                "generalPos": 27,
-                "generalPoints": 4.0
-              },
-              {
-                "driverId": 15,
-                "name": "NICOLACI1966",
-                "pos": 28,
-                "points": 3.0,
-                "time": "28:22.974",
-                "car": "Megane Gr.4",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 9,
-                "classPoints": 7,
-                "generalPos": 28,
-                "generalPoints": 3.0
-              },
-              {
-                "driverId": 86,
-                "name": "Aktarus1970",
-                "pos": 29,
-                "points": 2.0,
-                "time": "28:23.630",
-                "car": "Megane Gr.4",
-                "session": "15:00",
-                "status": "FINITO",
-                "category": "Rookie",
-                "classPos": 3,
-                "classPoints": 16,
-                "generalPos": 29,
-                "generalPoints": 2.0
-              },
-              {
-                "driverId": 213,
-                "name": "Playaz-136",
-                "pos": 30,
-                "points": 1.0,
-                "time": "28:26.114",
-                "car": "Megane Gr.4",
-                "session": "15:00",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 10,
-                "classPoints": 6,
-                "generalPos": 30,
-                "generalPoints": 1.0
-              },
-              {
-                "driverId": 16,
-                "name": "stoccametuttu",
-                "pos": 31,
-                "points": 0.0,
-                "time": "28:28.729",
-                "car": "Megane Gr.4",
-                "session": "15:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 10,
-                "classPoints": 6,
-                "generalPos": 31,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 51,
-                "name": "Tommy_2107_TS",
-                "pos": 32,
-                "points": 0.0,
-                "time": "28:29.779",
-                "car": "Megane Gr.4",
-                "session": "23:00 · Stanza 2",
-                "status": "FINITO",
-                "category": "Rookie",
-                "classPos": 4,
-                "classPoints": 13,
-                "generalPos": 32,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 239,
-                "name": "IGiangy_",
-                "pos": 33,
-                "points": 0.0,
-                "time": "28:30.915",
-                "car": "Megane Gr.4",
-                "session": "23:00",
-                "status": "FINITO",
-                "category": "Rookie",
-                "classPos": 5,
-                "classPoints": 11,
-                "generalPos": 33,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 34,
-                "name": "brown_dsc",
-                "pos": 34,
-                "points": 0.0,
-                "time": "28:31.036",
-                "car": "Megane Gr.4",
-                "session": "15:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 11,
-                "classPoints": 5,
-                "generalPos": 34,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 261,
-                "name": "peppe83k",
-                "pos": 35,
-                "points": 0.0,
-                "time": "28:31.576",
-                "car": "Megane Gr.4",
-                "session": "15:00",
-                "status": "FINITO",
-                "category": "Rookie",
-                "classPos": 6,
-                "classPoints": 10,
-                "generalPos": 35,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 238,
-                "name": "Tikitaka8422",
-                "pos": 36,
-                "points": 0.0,
-                "time": "28:35.292",
-                "car": "Megane Gr.4",
-                "session": "23:00",
-                "status": "FINITO",
-                "category": "Rookie",
-                "classPos": 7,
-                "classPoints": 9,
-                "generalPos": 36,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 10,
-                "name": "gallo_opc_2",
-                "pos": 37,
-                "points": 0.0,
-                "time": "28:36.916",
-                "car": "Megane Gr.4",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 12,
-                "classPoints": 4,
-                "generalPos": 37,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 43,
-                "name": "Pasky_Alfa",
-                "pos": 38,
-                "points": 0.0,
-                "time": "28:37.476",
-                "car": "Megane Gr.4",
-                "session": "23:00 · Stanza 2",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 9,
-                "classPoints": 7,
-                "generalPos": 38,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 37,
-                "name": "lamonaca72",
-                "pos": 39,
-                "points": 0.0,
-                "time": "28:42.608",
-                "car": "Megane Gr.4",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Rookie",
-                "classPos": 8,
-                "classPoints": 8,
-                "generalPos": 39,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 205,
-                "name": "kakovts",
-                "pos": 40,
-                "points": 0.0,
-                "time": "28:49.537",
-                "car": "Megane Gr.4",
-                "session": "23:00",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 11,
-                "classPoints": 5,
-                "generalPos": 40,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 146,
-                "name": "lucap1969",
-                "pos": 41,
-                "points": 0.0,
-                "time": "28:52.807",
-                "car": "Megane Gr.4",
-                "session": "23:00 · Stanza 2",
-                "status": "FINITO",
-                "category": "Rookie",
-                "classPos": 9,
-                "classPoints": 7,
-                "generalPos": 41,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 142,
-                "name": "premanugito",
-                "pos": 42,
-                "points": 0.0,
-                "time": "",
-                "car": "Megane Gr.4",
-                "session": "15:00",
-                "status": "1 giro",
-                "category": "Rookie",
-                "classPos": 10,
-                "classPoints": 6,
-                "generalPos": 42,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 60,
-                "name": "BelleAbarth-FNX",
-                "pos": 43,
-                "points": 0.0,
-                "time": "",
-                "car": "Megane Gr.4",
-                "session": "15:00",
-                "status": "1 giro",
-                "category": "Sport",
-                "classPos": 10,
-                "classPoints": 6,
-                "generalPos": 43,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 225,
-                "name": "freddo94",
-                "pos": 44,
-                "points": 0.0,
-                "time": "",
-                "car": "Megane Gr.4",
-                "session": "15:00",
-                "status": "1 giro",
-                "category": "Rookie",
-                "classPos": 11,
-                "classPoints": 5,
-                "generalPos": 44,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 66,
-                "name": "ICIOmnt",
-                "pos": 45,
-                "points": 0.0,
-                "time": "",
-                "car": "Megane Gr.4",
-                "session": "18:00",
-                "status": "1giro",
-                "category": "Sport",
-                "classPos": 11,
-                "classPoints": 5,
-                "generalPos": 45,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 22,
-                "name": "Onmanuel-Btw_09",
-                "pos": 46,
-                "points": 0.0,
-                "time": "",
-                "car": "Megane Gr.4",
-                "session": "18:00",
-                "status": "1giro",
-                "category": "Elite",
-                "classPos": 13,
-                "classPoints": 3,
-                "generalPos": 46,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 80,
-                "name": "danilomarika89",
-                "pos": 47,
-                "points": 0.0,
-                "time": "",
-                "car": "Megane Gr.4",
-                "session": "21:00",
-                "status": "1 giro",
-                "category": "Sport",
-                "classPos": 12,
-                "classPoints": 4,
-                "generalPos": 47,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 257,
-                "name": "il_fabiet",
-                "pos": 48,
-                "points": 0.0,
-                "time": "",
-                "car": "Megane Gr.4",
-                "session": "23:00",
-                "status": "1giro",
-                "category": "Rookie",
-                "classPos": 12,
-                "classPoints": 4,
-                "generalPos": 48,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 260,
-                "name": "Super-Simo77",
-                "pos": 49,
-                "points": 0.0,
-                "time": "",
-                "car": "Megane Gr.4",
-                "session": "23:00",
-                "status": "1giro",
-                "category": "Rookie",
-                "classPos": 13,
-                "classPoints": 3,
-                "generalPos": 49,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 258,
-                "name": "Paolosogosettos",
-                "pos": 50,
-                "points": 0.0,
-                "time": "",
-                "car": "Megane Gr.4",
-                "session": "23:00",
-                "status": "1giro",
-                "category": "Rookie",
-                "classPos": 14,
-                "classPoints": 2,
-                "generalPos": 50,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 35,
-                "name": "sorgialon",
-                "pos": 51,
-                "points": 0.0,
-                "time": "",
-                "car": "Megane Gr.4",
-                "session": "21:00",
-                "status": "DNF",
-                "category": "Pro",
-                "classPos": 12,
-                "classPoints": 0,
-                "generalPos": 51,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 253,
-                "name": "Gualaz",
-                "pos": 52,
-                "points": 0.0,
-                "time": "",
-                "car": "Megane Gr.4",
-                "session": "21:00",
-                "status": "DSQ",
-                "category": "Rookie",
-                "classPos": 15,
-                "classPoints": 0,
-                "generalPos": 52,
-                "generalPoints": 0.0
-              }
-            ]
-          },
-          {
-            "eventId": 146,
-            "rows": [
-              {
-                "driverId": 1,
-                "name": "Spano19",
-                "pos": 1,
-                "points": 50.0,
-                "time": "31:58.150",
-                "car": "919 Hybrid '16",
-                "session": "23:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 1,
-                "classPoints": 25,
-                "generalPos": 1,
-                "generalPoints": 50.0
-              },
-              {
-                "driverId": 137,
-                "name": "Izras1990",
-                "pos": 2,
-                "points": 45.0,
-                "time": "32:02.307",
-                "car": "919 Hybrid '16",
-                "session": "15:00",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 1,
-                "classPoints": 25,
-                "generalPos": 2,
-                "generalPoints": 45.0
-              },
-              {
-                "driverId": 3,
-                "name": "SpeedSparco",
-                "pos": 3,
-                "points": 43.0,
-                "time": "32:05.641",
-                "car": "919 Hybrid '16",
-                "session": "15:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 2,
-                "classPoints": 20,
-                "generalPos": 3,
-                "generalPoints": 43.0
-              },
-              {
-                "driverId": 2,
-                "name": "forte984riso",
-                "pos": 4,
-                "points": 40.0,
-                "time": "32:08.367",
-                "car": "919 Hybrid '16",
-                "session": "15:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 3,
-                "classPoints": 16,
-                "generalPos": 4,
-                "generalPoints": 40.0
-              },
-              {
-                "driverId": 14,
-                "name": "familydidoschy",
-                "pos": 5,
-                "points": 38.0,
-                "time": "32:09.586",
-                "car": "919 Hybrid '16",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 4,
-                "classPoints": 13,
-                "generalPos": 5,
-                "generalPoints": 38.0
-              },
-              {
-                "driverId": 21,
-                "name": "gancio-criptico",
-                "pos": 6,
-                "points": 36.0,
-                "time": "32:17.330",
-                "car": "919 Hybrid '16",
-                "session": "21:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 5,
-                "classPoints": 11,
-                "generalPos": 6,
-                "generalPoints": 36.0
-              },
-              {
-                "driverId": 6,
-                "name": "Caciotta_95",
-                "pos": 7,
-                "points": 34.0,
-                "time": "32:19.595",
-                "car": "919 Hybrid '16",
-                "session": "21:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 6,
-                "classPoints": 10,
-                "generalPos": 7,
-                "generalPoints": 34.0
-              },
-              {
-                "driverId": 29,
-                "name": "MMRT_CERQUI83",
-                "pos": 8,
-                "points": 32.0,
-                "time": "32:21.291",
-                "car": "919 Hybrid '16",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 7,
-                "classPoints": 9,
-                "generalPos": 8,
-                "generalPoints": 32.0
-              },
-              {
-                "driverId": 264,
-                "name": "Ciano_harley",
-                "pos": 9,
-                "points": 30.0,
-                "time": "32:21.660",
-                "car": "919 Hybrid '16",
-                "session": "23:00",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 1,
-                "classPoints": 25,
-                "generalPos": 9,
-                "generalPoints": 30.0
-              },
-              {
-                "driverId": 33,
-                "name": "Twitc_Simomazz86",
-                "pos": 10,
-                "points": 27.0,
-                "time": "32:22.597",
-                "car": "919 Hybrid '16",
-                "session": "23:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 8,
-                "classPoints": 8,
-                "generalPos": 10,
-                "generalPoints": 27.0
-              },
-              {
-                "driverId": 11,
-                "name": "a88312alfa",
-                "pos": 11,
-                "points": 25.0,
-                "time": "32:23.225",
-                "car": "919 Hybrid '16",
-                "session": "23:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 9,
-                "classPoints": 7,
-                "generalPos": 11,
-                "generalPoints": 25.0
-              },
-              {
-                "driverId": 8,
-                "name": "danwolk_68",
-                "pos": 12,
-                "points": 22.0,
-                "time": "32:23.759",
-                "car": "919 Hybrid '16",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 2,
-                "classPoints": 20,
-                "generalPos": 12,
-                "generalPoints": 22.0
-              },
-              {
-                "driverId": 246,
-                "name": "manuz1109",
-                "pos": 13,
-                "points": 20.0,
-                "time": "32:24.714",
-                "car": "919 Hybrid '16",
-                "session": "15:00 · Stanza 2",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 2,
-                "classPoints": 20,
-                "generalPos": 13,
-                "generalPoints": 20.0
-              },
-              {
-                "driverId": 247,
-                "name": "raffage1988",
-                "pos": 14,
-                "points": 18.0,
-                "time": "32:27.194",
-                "car": "919 Hybrid '16",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 3,
-                "classPoints": 16,
-                "generalPos": 14,
-                "generalPoints": 18.0
-              },
-              {
-                "driverId": 262,
-                "name": "D_PICHI",
-                "pos": 15,
-                "points": 16.0,
-                "time": "32:27.903",
-                "car": "919 Hybrid '16",
-                "session": "15:00 · Stanza 2",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 4,
-                "classPoints": 13,
-                "generalPos": 15,
-                "generalPoints": 16.0
-              },
-              {
-                "driverId": 263,
-                "name": "sibilo_eterno",
-                "pos": 16,
-                "points": 15.0,
-                "time": "32:29.975",
-                "car": "919 Hybrid '16",
-                "session": "15:00 · Stanza 2",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 5,
-                "classPoints": 11,
-                "generalPos": 16,
-                "generalPoints": 15.0
-              },
-              {
-                "driverId": 107,
-                "name": "tony123230",
-                "pos": 17,
-                "points": 14.0,
-                "time": "32:37.936",
-                "car": "919 Hybrid '16",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 6,
-                "classPoints": 10,
-                "generalPos": 17,
-                "generalPoints": 14.0
-              },
-              {
-                "driverId": 17,
-                "name": "PYX69",
-                "pos": 18,
-                "points": 13.0,
-                "time": "32:38.976",
-                "car": "919 Hybrid '16",
-                "session": "23:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 10,
-                "classPoints": 6,
-                "generalPos": 18,
-                "generalPoints": 13.0
-              },
-              {
-                "driverId": 12,
-                "name": "JONNYK7",
-                "pos": 19,
-                "points": 12.0,
-                "time": "32:39.147",
-                "car": "919 Hybrid '16",
-                "session": "23:00",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 3,
-                "classPoints": 16,
-                "generalPos": 19,
-                "generalPoints": 12.0
-              },
-              {
-                "driverId": 10,
-                "name": "gallo_opc_2",
-                "pos": 20,
-                "points": 11.0,
-                "time": "32:39.699",
-                "car": "919 Hybrid '16",
-                "session": "15:00 · Stanza 2",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 11,
-                "classPoints": 5,
-                "generalPos": 20,
-                "generalPoints": 11.0
-              },
-              {
-                "driverId": 235,
-                "name": "nando_cf",
-                "pos": 21,
-                "points": 10.0,
-                "time": "32:39.718",
-                "car": "919 Hybrid '16",
-                "session": "15:00 · Stanza 2",
-                "status": "FINITO",
-                "category": "Rookie",
-                "classPos": 1,
-                "classPoints": 25,
-                "generalPos": 21,
-                "generalPoints": 10.0
-              },
-              {
-                "driverId": 36,
-                "name": "icehands1968_",
-                "pos": 22,
-                "points": 9.0,
-                "time": "32:41.188",
-                "car": "919 Hybrid '16",
-                "session": "15:00 · Stanza 2",
-                "status": "FINITO",
-                "category": "Rookie",
-                "classPos": 2,
-                "classPoints": 20,
-                "generalPos": 22,
-                "generalPoints": 9.0
-              },
-              {
-                "driverId": 248,
-                "name": "Onofa_Chris05",
-                "pos": 23,
-                "points": 8.0,
-                "time": "32:41.525",
-                "car": "919 Hybrid '16",
-                "session": "15:00",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 7,
-                "classPoints": 9,
-                "generalPos": 23,
-                "generalPoints": 8.0
-              },
-              {
-                "driverId": 259,
-                "name": "Mattiz92_14",
-                "pos": 24,
-                "points": 7.0,
-                "time": "32:46.728",
-                "car": "919 Hybrid '16",
-                "session": "15:00 · Stanza 2",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 8,
-                "classPoints": 8,
-                "generalPos": 24,
-                "generalPoints": 7.0
-              },
-              {
-                "driverId": 46,
-                "name": "Squilybrio",
-                "pos": 25,
-                "points": 6.0,
-                "time": "32:49.307",
-                "car": "919 Hybrid '16",
-                "session": "23:00",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 4,
-                "classPoints": 13,
-                "generalPos": 25,
-                "generalPoints": 6.0
-              },
-              {
-                "driverId": 237,
-                "name": "Lisander_73",
-                "pos": 26,
-                "points": 5.0,
-                "time": "32:50.517",
-                "car": "919 Hybrid '16",
-                "session": "21:00",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 9,
-                "classPoints": 7,
-                "generalPos": 26,
-                "generalPoints": 5.0
-              },
-              {
-                "driverId": 239,
-                "name": "IGiangy_",
-                "pos": 27,
-                "points": 4.0,
-                "time": "32:52.332",
-                "car": "919 Hybrid '16",
-                "session": "23:00",
-                "status": "FINITO",
-                "category": "Rookie",
-                "classPos": 3,
-                "classPoints": 16,
-                "generalPos": 27,
-                "generalPoints": 4.0
-              },
-              {
-                "driverId": 136,
-                "name": "VanMike91",
-                "pos": 28,
-                "points": 3.0,
-                "time": "32:52.685",
-                "car": "919 Hybrid '16",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 5,
-                "classPoints": 11,
-                "generalPos": 28,
-                "generalPoints": 3.0
-              },
-              {
-                "driverId": 225,
-                "name": "freddo94",
-                "pos": 29,
-                "points": 2.0,
-                "time": "32:54.748",
-                "car": "919 Hybrid '16",
-                "session": "15:00",
-                "status": "FINITO",
-                "category": "Rookie",
-                "classPos": 4,
-                "classPoints": 13,
-                "generalPos": 29,
-                "generalPoints": 2.0
-              },
-              {
-                "driverId": 20,
-                "name": "Vimdav",
-                "pos": 30,
-                "points": 1.0,
-                "time": "33:00.699",
-                "car": "919 Hybrid '16",
-                "session": "21:00",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 6,
-                "classPoints": 10,
-                "generalPos": 30,
-                "generalPoints": 1.0
-              },
-              {
-                "driverId": 255,
-                "name": "Makuma0084",
-                "pos": 31,
-                "points": 0.0,
-                "time": "33:04.481",
-                "car": "919 Hybrid '16",
-                "session": "15:00",
-                "status": "FINITO",
-                "category": "Rookie",
-                "classPos": 5,
-                "classPoints": 11,
-                "generalPos": 31,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 142,
-                "name": "premanugito",
-                "pos": 32,
-                "points": 0.0,
-                "time": "33:09.775",
-                "car": "919 Hybrid '16",
-                "session": "15:00 · Stanza 2",
-                "status": "FINITO",
-                "category": "Rookie",
-                "classPos": 6,
-                "classPoints": 10,
-                "generalPos": 32,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 86,
-                "name": "Aktarus1970",
-                "pos": 33,
-                "points": 0.0,
-                "time": "33:11.859",
-                "car": "919 Hybrid '16",
-                "session": "15:00 · Stanza 2",
-                "status": "FINITO",
-                "category": "Rookie",
-                "classPos": 7,
-                "classPoints": 9,
-                "generalPos": 33,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 75,
-                "name": "fia_nero",
-                "pos": 34,
-                "points": 0.0,
-                "time": "33:15.407",
-                "car": "919 Hybrid '16",
-                "session": "21:00",
-                "status": "FINITO",
-                "category": "Rookie",
-                "classPos": 8,
-                "classPoints": 8,
-                "generalPos": 34,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 37,
-                "name": "lamonaca72",
-                "pos": 35,
-                "points": 0.0,
-                "time": "33:15.675",
-                "car": "919 Hybrid '16",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Rookie",
-                "classPos": 9,
-                "classPoints": 7,
-                "generalPos": 35,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 103,
-                "name": "Donato-il-biondo",
-                "pos": 36,
-                "points": 0.0,
-                "time": "33:15.794",
-                "car": "919 Hybrid '16",
-                "session": "21:00",
-                "status": "FINITO",
-                "category": "Rookie",
-                "classPos": 10,
-                "classPoints": 6,
-                "generalPos": 36,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 253,
-                "name": "Gualaz",
-                "pos": 37,
-                "points": 0.0,
-                "time": "33:16.215",
-                "car": "919 Hybrid '16",
-                "session": "21:00",
-                "status": "FINITO",
-                "category": "Rookie",
-                "classPos": 11,
-                "classPoints": 5,
-                "generalPos": 37,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 238,
-                "name": "Tikitaka8422",
-                "pos": 38,
-                "points": 0.0,
-                "time": "33:21.627",
-                "car": "919 Hybrid '16",
-                "session": "15:00 · Stanza 2",
-                "status": "FINITO",
-                "category": "Rookie",
-                "classPos": 12,
-                "classPoints": 4,
-                "generalPos": 38,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 127,
-                "name": "AL1EN__999",
-                "pos": 39,
-                "points": 0.0,
-                "time": "33:22.427",
-                "car": "919 Hybrid '16",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Rookie",
-                "classPos": 13,
-                "classPoints": 3,
-                "generalPos": 39,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 26,
-                "name": "jnior_billokillo",
-                "pos": 40,
-                "points": 0.0,
-                "time": "33:23.727",
-                "car": "919 Hybrid '16",
-                "session": "21:00",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 7,
-                "classPoints": 9,
-                "generalPos": 40,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 87,
-                "name": "MikaelDubbio",
-                "pos": 41,
-                "points": 0.0,
-                "time": "33:30.015",
-                "car": "919 Hybrid '16",
-                "session": "15:00",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 8,
-                "classPoints": 8,
-                "generalPos": 41,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 113,
-                "name": "ony89traccia",
-                "pos": 42,
-                "points": 0.0,
-                "time": "33:30.873",
-                "car": "919 Hybrid '16",
-                "session": "15:00 · Stanza 2",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 10,
-                "classPoints": 6,
-                "generalPos": 42,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 43,
-                "name": "Pasky_Alfa",
-                "pos": 43,
-                "points": 0.0,
-                "time": "33:36.798",
-                "car": "919 Hybrid '16",
-                "session": "23:00",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 11,
-                "classPoints": 5,
-                "generalPos": 43,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 80,
-                "name": "danilomarika89",
-                "pos": 44,
-                "points": 0.0,
-                "time": "33:41.571",
-                "car": "919 Hybrid '16",
-                "session": "21:00",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 12,
-                "classPoints": 4,
-                "generalPos": 44,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 146,
-                "name": "lucap1969",
-                "pos": 45,
-                "points": 0.0,
-                "time": "",
-                "car": "919 Hybrid '16",
-                "session": "23:00",
-                "status": "1 giro",
-                "category": "Rookie",
-                "classPos": 14,
-                "classPoints": 2,
-                "generalPos": 45,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 66,
-                "name": "ICIOmnt",
-                "pos": 46,
-                "points": 0.0,
-                "time": "",
-                "car": "919 Hybrid '16",
-                "session": "15:00 · Stanza 2",
-                "status": "DNF",
-                "category": "Sport",
-                "classPos": 13,
-                "classPoints": 0,
-                "generalPos": 46,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 258,
-                "name": "Paolosogosettos",
-                "pos": 47,
-                "points": 0.0,
-                "time": "",
-                "car": "919 Hybrid '16",
-                "session": "15:00 · Stanza 2",
-                "status": "DNF",
-                "category": "Rookie",
-                "classPos": 15,
-                "classPoints": 0,
-                "generalPos": 47,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 22,
-                "name": "Onmanuel-Btw_09",
-                "pos": 48,
-                "points": 0.0,
-                "time": "",
-                "car": "919 Hybrid '16",
-                "session": "18:00",
-                "status": "DNF",
-                "category": "Elite",
-                "classPos": 12,
-                "classPoints": 0,
-                "generalPos": 48,
-                "generalPoints": 0.0
-              }
-            ]
-          },
-          {
-            "eventId": 147,
-            "rows": [
-              {
-                "driverId": 1,
-                "name": "Spano19",
-                "pos": 1,
-                "points": 50.0,
-                "time": "27:05.840",
-                "car": "Golf VII GTI '14",
-                "session": "21:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 1,
-                "classPoints": 25,
-                "generalPos": 1,
-                "generalPoints": 50.0
-              },
-              {
-                "driverId": 137,
-                "name": "Izras1990",
-                "pos": 2,
-                "points": 45.0,
-                "time": "27:08.460",
-                "car": "Golf VII GTI '14",
-                "session": "21:00",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 1,
-                "classPoints": 25,
-                "generalPos": 2,
-                "generalPoints": 45.0
-              },
-              {
-                "driverId": 246,
-                "name": "manuz1109",
-                "pos": 3,
-                "points": 43.0,
-                "time": "27:12.626",
-                "car": "Golf VII GTI '14",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 1,
-                "classPoints": 25,
-                "generalPos": 3,
-                "generalPoints": 43.0
-              },
-              {
-                "driverId": 33,
-                "name": "Twitc_Simomazz86",
-                "pos": 4,
-                "points": 40.0,
-                "time": "27:14.113",
-                "car": "Golf VII GTI '14",
-                "session": "23:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 2,
-                "classPoints": 20,
-                "generalPos": 4,
-                "generalPoints": 40.0
-              },
-              {
-                "driverId": 34,
-                "name": "brown_dsc",
-                "pos": 5,
-                "points": 38.0,
-                "time": "27:17.477",
-                "car": "Golf VII GTI '14",
-                "session": "23:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 3,
-                "classPoints": 16,
-                "generalPos": 5,
-                "generalPoints": 38.0
-              },
-              {
-                "driverId": 8,
-                "name": "danwolk_68",
-                "pos": 6,
-                "points": 36.0,
-                "time": "27:17.914",
-                "car": "Golf VII GTI '14",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 2,
-                "classPoints": 20,
-                "generalPos": 6,
-                "generalPoints": 36.0
-              },
-              {
-                "driverId": 220,
-                "name": "mezzo_tabacco",
-                "pos": 7,
-                "points": 34.0,
-                "time": "27:19.147",
-                "car": "Golf VII GTI '14",
-                "session": "23:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 4,
-                "classPoints": 13,
-                "generalPos": 7,
-                "generalPoints": 34.0
-              },
-              {
-                "driverId": 268,
-                "name": "As-uccio9",
-                "pos": 8,
-                "points": 32.0,
-                "time": "27:21.428",
-                "car": "Golf VII GTI '14",
-                "session": "21:00",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 2,
-                "classPoints": 20,
-                "generalPos": 8,
-                "generalPoints": 32.0
-              },
-              {
-                "driverId": 248,
-                "name": "Onofa_Chris05",
-                "pos": 9,
-                "points": 30.0,
-                "time": "27:23.342",
-                "car": "Golf VII GTI '14",
-                "session": "15:00",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 3,
-                "classPoints": 16,
-                "generalPos": 9,
-                "generalPoints": 30.0
-              },
-              {
-                "driverId": 259,
-                "name": "Mattiz92_14",
-                "pos": 10,
-                "points": 27.0,
-                "time": "27:25.917",
-                "car": "Golf VII GTI '14",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 4,
-                "classPoints": 13,
-                "generalPos": 10,
-                "generalPoints": 27.0
-              },
-              {
-                "driverId": 262,
-                "name": "D_PICHI",
-                "pos": 11,
-                "points": 25.0,
-                "time": "27:26.732",
-                "car": "Golf VII GTI '14",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 5,
-                "classPoints": 11,
-                "generalPos": 11,
-                "generalPoints": 25.0
-              },
-              {
-                "driverId": 247,
-                "name": "raffage1988",
-                "pos": 12,
-                "points": 22.0,
-                "time": "27:29.284",
-                "car": "Golf VII GTI '14",
-                "session": "23:00",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 6,
-                "classPoints": 10,
-                "generalPos": 12,
-                "generalPoints": 22.0
-              },
-              {
-                "driverId": 87,
-                "name": "MikaelDubbio",
-                "pos": 13,
-                "points": 20.0,
-                "time": "27:32.752",
-                "car": "Golf VII GTI '14",
-                "session": "15:00",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 3,
-                "classPoints": 16,
-                "generalPos": 13,
-                "generalPoints": 20.0
-              },
-              {
-                "driverId": 10,
-                "name": "gallo_opc_2",
-                "pos": 14,
-                "points": 18.0,
-                "time": "27:33.006",
-                "car": "Golf VII GTI '14",
-                "session": "15:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 5,
-                "classPoints": 11,
-                "generalPos": 14,
-                "generalPoints": 18.0
-              },
-              {
-                "driverId": 263,
-                "name": "sibilo_eterno",
-                "pos": 15,
-                "points": 16.0,
-                "time": "27:38.583",
-                "car": "Golf VII GTI '14",
-                "session": "23:00",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 7,
-                "classPoints": 9,
-                "generalPos": 15,
-                "generalPoints": 16.0
-              },
-              {
-                "driverId": 170,
-                "name": "Fantasmino7794",
-                "pos": 16,
-                "points": 15.0,
-                "time": "27:39.502",
-                "car": "Golf VII GTI '14",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Rookie",
-                "classPos": 1,
-                "classPoints": 25,
-                "generalPos": 16,
-                "generalPoints": 15.0
-              },
-              {
-                "driverId": 29,
-                "name": "MMRT_CERQUI83",
-                "pos": 17,
-                "points": 14.0,
-                "time": "27:39.663",
-                "car": "Golf VII GTI '14",
-                "session": "15:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 6,
-                "classPoints": 10,
-                "generalPos": 17,
-                "generalPoints": 14.0
-              },
-              {
-                "driverId": 136,
-                "name": "VanMike91",
-                "pos": 18,
-                "points": 13.0,
-                "time": "27:45.918",
-                "car": "Golf VII GTI '14",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 4,
-                "classPoints": 13,
-                "generalPos": 18,
-                "generalPoints": 13.0
-              },
-              {
-                "driverId": 46,
-                "name": "Squilybrio",
-                "pos": 19,
-                "points": 12.0,
-                "time": "27:49.170",
-                "car": "Golf VII GTI '14",
-                "session": "21:00",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 5,
-                "classPoints": 11,
-                "generalPos": 19,
-                "generalPoints": 12.0
-              },
-              {
-                "driverId": 234,
-                "name": "tessuto_ancorato",
-                "pos": 20,
-                "points": 11.0,
-                "time": "27:54.816",
-                "car": "Golf VII GTI '14",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Rookie",
-                "classPos": 2,
-                "classPoints": 20,
-                "generalPos": 20,
-                "generalPoints": 11.0
-              },
-              {
-                "driverId": 237,
-                "name": "Lisander_73",
-                "pos": 21,
-                "points": 10.0,
-                "time": "27:55.465",
-                "car": "Golf VII GTI '14",
-                "session": "23:00",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 8,
-                "classPoints": 8,
-                "generalPos": 21,
-                "generalPoints": 10.0
-              },
-              {
-                "driverId": 37,
-                "name": "lamonaca72",
-                "pos": 22,
-                "points": 9.0,
-                "time": "28:10.563",
-                "car": "Golf VII GTI '14",
-                "session": "15:00",
-                "status": "FINITO",
-                "category": "Rookie",
-                "classPos": 3,
-                "classPoints": 16,
-                "generalPos": 22,
-                "generalPoints": 9.0
-              },
-              {
-                "driverId": 255,
-                "name": "Makuma0084",
-                "pos": 23,
-                "points": 4.0,
-                "time": "",
-                "car": "Golf VII GTI '14",
-                "session": "15:00",
-                "status": "1giro",
-                "category": "Rookie",
-                "classPos": 4,
-                "classPoints": 13,
-                "generalPos": 23,
-                "generalPoints": 4.0
-              },
-              {
-                "driverId": 225,
-                "name": "freddo94",
-                "pos": 24,
-                "points": 4.0,
-                "time": "",
-                "car": "Golf VII GTI '14",
-                "session": "15:00",
-                "status": "1giro",
-                "category": "Rookie",
-                "classPos": 5,
-                "classPoints": 11,
-                "generalPos": 24,
-                "generalPoints": 4.0
-              },
-              {
-                "driverId": 86,
-                "name": "Aktarus1970",
-                "pos": 25,
-                "points": 4.0,
-                "time": "",
-                "car": "Golf VII GTI '14",
-                "session": "18:00",
-                "status": "1giro",
-                "category": "Rookie",
-                "classPos": 6,
-                "classPoints": 10,
-                "generalPos": 25,
-                "generalPoints": 4.0
-              },
-              {
-                "driverId": 66,
-                "name": "ICIOmnt",
-                "pos": 26,
-                "points": 4.0,
-                "time": "",
-                "car": "Golf VII GTI '14",
-                "session": "18:00",
-                "status": "1giro",
-                "category": "Sport",
-                "classPos": 9,
-                "classPoints": 7,
-                "generalPos": 26,
-                "generalPoints": 4.0
-              },
-              {
-                "driverId": 205,
-                "name": "kakovts",
-                "pos": 27,
-                "points": 4.0,
-                "time": "",
-                "car": "Golf VII GTI '14",
-                "session": "23:00",
-                "status": "1giro",
-                "category": "Pro",
-                "classPos": 6,
-                "classPoints": 10,
-                "generalPos": 27,
-                "generalPoints": 4.0
-              },
-              {
-                "driverId": 32,
-                "name": "ninok_90",
-                "pos": 28,
-                "points": 4.0,
-                "time": "",
-                "car": "Golf VII GTI '14",
-                "session": "23:00",
-                "status": "1giro",
-                "category": "Rookie",
-                "classPos": 7,
-                "classPoints": 9,
-                "generalPos": 28,
-                "generalPoints": 4.0
-              },
-              {
-                "driverId": 43,
-                "name": "Pasky_Alfa",
-                "pos": 29,
-                "points": 4.0,
-                "time": "",
-                "car": "Golf VII GTI '14",
-                "session": "23:00",
-                "status": "1giro",
-                "category": "Sport",
-                "classPos": 10,
-                "classPoints": 6,
-                "generalPos": 29,
-                "generalPoints": 4.0
-              },
-              {
-                "driverId": 103,
-                "name": "Donato-il-biondo",
-                "pos": 30,
-                "points": 4.0,
-                "time": "",
-                "car": "Golf VII GTI '14",
-                "session": "21:00",
-                "status": "1giro",
-                "category": "Rookie",
-                "classPos": 8,
-                "classPoints": 8,
-                "generalPos": 30,
-                "generalPoints": 4.0
-              },
-              {
-                "driverId": 257,
-                "name": "il_fabiet",
-                "pos": 31,
-                "points": 0.0,
-                "time": "",
-                "car": "Golf VII GTI '14",
-                "session": "18:00",
-                "status": "2giri",
-                "category": "Rookie",
-                "classPos": 9,
-                "classPoints": 7,
-                "generalPos": 31,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 267,
-                "name": "napoli77",
-                "pos": 32,
-                "points": 0.0,
-                "time": "",
-                "car": "Golf VII GTI '14",
-                "session": "23:00",
-                "status": "2 giri",
-                "category": "Rookie",
-                "classPos": 10,
-                "classPoints": 6,
-                "generalPos": 32,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 146,
-                "name": "lucap1969",
-                "pos": 33,
-                "points": 0.0,
-                "time": "",
-                "car": "Golf VII GTI '14",
-                "session": "23:00",
-                "status": "4 giri",
-                "category": "Rookie",
-                "classPos": 11,
-                "classPoints": 5,
-                "generalPos": 33,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 250,
-                "name": "J_F_Walker",
-                "pos": 34,
-                "points": 0.0,
-                "time": "",
-                "car": "Golf VII GTI '14",
-                "session": "15:00",
-                "status": "DNF",
-                "category": "Rookie",
-                "classPos": 12,
-                "classPoints": 0,
-                "generalPos": 34,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 260,
-                "name": "Super-Simo77",
-                "pos": 35,
-                "points": 0.0,
-                "time": "",
-                "car": "Golf VII GTI '14",
-                "session": "18:00",
-                "status": "DSQ",
-                "category": "Rookie",
-                "classPos": 13,
-                "classPoints": 0,
-                "generalPos": 35,
-                "generalPoints": 0.0
-              }
-            ]
-          },
-          {
-            "eventId": 148,
-            "rows": [
-              {
-                "driverId": 1,
-                "name": "Spano19",
-                "pos": 1,
-                "points": 50.0,
-                "time": "20:41.190",
-                "car": "Giulia GTAm '20",
-                "session": "21:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 1,
-                "classPoints": 25,
-                "generalPos": 1,
-                "generalPoints": 50.0
-              },
-              {
-                "driverId": 8,
-                "name": "danwolk_68",
-                "pos": 2,
-                "points": 45.0,
-                "time": "20:43.875",
-                "car": "Giulia GTAm '20",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 1,
-                "classPoints": 25,
-                "generalPos": 2,
-                "generalPoints": 45.0
-              },
-              {
-                "driverId": 33,
-                "name": "Twitc_Simomazz86",
-                "pos": 3,
-                "points": 43.0,
-                "time": "20:45.776",
-                "car": "Giulia GTAm '20",
-                "session": "23:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 2,
-                "classPoints": 20,
-                "generalPos": 3,
-                "generalPoints": 43.0
-              },
-              {
-                "driverId": 220,
-                "name": "mezzo_tabacco",
-                "pos": 4,
-                "points": 40.0,
-                "time": "20:50.652",
-                "car": "Giulia GTAm '20",
-                "session": "23:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 3,
-                "classPoints": 16,
-                "generalPos": 4,
-                "generalPoints": 40.0
-              },
-              {
-                "driverId": 268,
-                "name": "As-uccio9",
-                "pos": 5,
-                "points": 38.0,
-                "time": "20:53.656",
-                "car": "Giulia GTAm '20",
-                "session": "21:00",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 1,
-                "classPoints": 25,
-                "generalPos": 5,
-                "generalPoints": 38.0
-              },
-              {
-                "driverId": 10,
-                "name": "gallo_opc_2",
-                "pos": 6,
-                "points": 36.0,
-                "time": "20:54.993",
-                "car": "Giulia GTAm '20",
-                "session": "15:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 4,
-                "classPoints": 13,
-                "generalPos": 6,
-                "generalPoints": 36.0
-              },
-              {
-                "driverId": 29,
-                "name": "MMRT_CERQUI83",
-                "pos": 7,
-                "points": 34.0,
-                "time": "20:59.050",
-                "car": "Giulia GTAm '20",
-                "session": "15:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 5,
-                "classPoints": 11,
-                "generalPos": 7,
-                "generalPoints": 34.0
-              },
-              {
-                "driverId": 264,
-                "name": "Ciano_harley",
-                "pos": 8,
-                "points": 32.0,
-                "time": "21:00.297",
-                "car": "Giulia GTAm '20",
-                "session": "23:00",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 2,
-                "classPoints": 20,
-                "generalPos": 8,
-                "generalPoints": 32.0
-              },
-              {
-                "driverId": 237,
-                "name": "Lisander_73",
-                "pos": 9,
-                "points": 30.0,
-                "time": "21:02.327",
-                "car": "Giulia GTAm '20",
-                "session": "21:00",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 3,
-                "classPoints": 16,
-                "generalPos": 9,
-                "generalPoints": 30.0
-              },
-              {
-                "driverId": 137,
-                "name": "Izras1990",
-                "pos": 10,
-                "points": 27.0,
-                "time": "21:04.126",
-                "car": "Giulia GTAm '20",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 2,
-                "classPoints": 20,
-                "generalPos": 10,
-                "generalPoints": 27.0
-              },
-              {
-                "driverId": 15,
-                "name": "NICOLACI1966",
-                "pos": 11,
-                "points": 25.0,
-                "time": "21:07.415",
-                "car": "Giulia GTAm '20",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 6,
-                "classPoints": 10,
-                "generalPos": 11,
-                "generalPoints": 25.0
-              },
-              {
-                "driverId": 60,
-                "name": "BelleAbarth-FNX",
-                "pos": 12,
-                "points": 22.0,
-                "time": "21:10.393",
-                "car": "Giulia GTAm '20",
-                "session": "23:00",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 4,
-                "classPoints": 13,
-                "generalPos": 12,
-                "generalPoints": 22.0
-              },
-              {
-                "driverId": 248,
-                "name": "Onofa_Chris05",
-                "pos": 13,
-                "points": 20.0,
-                "time": "21:15.008",
-                "car": "Giulia GTAm '20",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 5,
-                "classPoints": 11,
-                "generalPos": 13,
-                "generalPoints": 20.0
-              },
-              {
-                "driverId": 30,
-                "name": "luglio88",
-                "pos": 14,
-                "points": 18.0,
-                "time": "21:28.613",
-                "car": "Giulia GTAm '20",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 3,
-                "classPoints": 16,
-                "generalPos": 14,
-                "generalPoints": 18.0
-              },
-              {
-                "driverId": 263,
-                "name": "sibilo_eterno",
-                "pos": 15,
-                "points": 16.0,
-                "time": "21:29.100",
-                "car": "Giulia GTAm '20",
-                "session": "21:00",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 6,
-                "classPoints": 10,
-                "generalPos": 15,
-                "generalPoints": 16.0
-              },
-              {
-                "driverId": 136,
-                "name": "VanMike91",
-                "pos": 16,
-                "points": 15.0,
-                "time": "21:34.628",
-                "car": "Giulia GTAm '20",
-                "session": "15:00",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 4,
-                "classPoints": 13,
-                "generalPos": 16,
-                "generalPoints": 15.0
-              },
-              {
-                "driverId": 246,
-                "name": "manuz1109",
-                "pos": 17,
-                "points": 11.0,
-                "time": "",
-                "car": "Giulia GTAm '20",
-                "session": "18:00",
-                "status": "1giro",
-                "category": "Sport",
-                "classPos": 7,
-                "classPoints": 9,
-                "generalPos": 17,
-                "generalPoints": 11.0
-              },
-              {
-                "driverId": 259,
-                "name": "Mattiz92_14",
-                "pos": 18,
-                "points": 11.0,
-                "time": "",
-                "car": "Giulia GTAm '20",
-                "session": "21:00",
-                "status": "1giro",
-                "category": "Sport",
-                "classPos": 8,
-                "classPoints": 8,
-                "generalPos": 18,
-                "generalPoints": 11.0
-              },
-              {
-                "driverId": 46,
-                "name": "Squilybrio",
-                "pos": 19,
-                "points": 11.0,
-                "time": "",
-                "car": "Giulia GTAm '20",
-                "session": "21:00",
-                "status": "1giro",
-                "category": "Pro",
-                "classPos": 5,
-                "classPoints": 11,
-                "generalPos": 19,
-                "generalPoints": 11.0
-              },
-              {
-                "driverId": 6,
-                "name": "Caciotta_95",
-                "pos": 20,
-                "points": 11.0,
-                "time": "",
-                "car": "Giulia GTAm '20",
-                "session": "21:00",
-                "status": "1giro",
-                "category": "Elite",
-                "classPos": 7,
-                "classPoints": 9,
-                "generalPos": 20,
-                "generalPoints": 11.0
-              },
-              {
-                "driverId": 234,
-                "name": "tessuto_ancorato",
-                "pos": 21,
-                "points": 11.0,
-                "time": "",
-                "car": "Giulia GTAm '20",
-                "session": "23:00",
-                "status": "1 giro",
-                "category": "Rookie",
-                "classPos": 1,
-                "classPoints": 25,
-                "generalPos": 21,
-                "generalPoints": 11.0
-              },
-              {
-                "driverId": 247,
-                "name": "raffage1988",
-                "pos": 22,
-                "points": 11.0,
-                "time": "",
-                "car": "Giulia GTAm '20",
-                "session": "23:00",
-                "status": "1 giro",
-                "category": "Sport",
-                "classPos": 9,
-                "classPoints": 7,
-                "generalPos": 22,
-                "generalPoints": 11.0
-              },
-              {
-                "driverId": 205,
-                "name": "kakovts",
-                "pos": 23,
-                "points": 11.0,
-                "time": "",
-                "car": "Giulia GTAm '20",
-                "session": "23:00",
-                "status": "1 Giro",
-                "category": "Pro",
-                "classPos": 6,
-                "classPoints": 10,
-                "generalPos": 23,
-                "generalPoints": 11.0
-              },
-              {
-                "driverId": 218,
-                "name": "barbablu_28",
-                "pos": 24,
-                "points": 6.0,
-                "time": "",
-                "car": "Giulia GTAm '20",
-                "session": "18:00",
-                "status": "2 giri",
-                "category": "Rookie",
-                "classPos": 2,
-                "classPoints": 20,
-                "generalPos": 24,
-                "generalPoints": 6.0
-              },
-              {
-                "driverId": 43,
-                "name": "Pasky_Alfa",
-                "pos": 25,
-                "points": 6.0,
-                "time": "",
-                "car": "Giulia GTAm '20",
-                "session": "23:00",
-                "status": "2 giro",
-                "category": "Sport",
-                "classPos": 10,
-                "classPoints": 6,
-                "generalPos": 25,
-                "generalPoints": 6.0
-              },
-              {
-                "driverId": 66,
-                "name": "ICIOmnt",
-                "pos": 26,
-                "points": 4.0,
-                "time": "",
-                "car": "Giulia GTAm '20",
-                "session": "21:00",
-                "status": "3giri",
-                "category": "Sport",
-                "classPos": 11,
-                "classPoints": 5,
-                "generalPos": 26,
-                "generalPoints": 4.0
-              },
-              {
-                "driverId": 80,
-                "name": "danilomarika89",
-                "pos": 27,
-                "points": 4.0,
-                "time": "",
-                "car": "Giulia GTAm '20",
-                "session": "21:00",
-                "status": "3giri",
-                "category": "Sport",
-                "classPos": 12,
-                "classPoints": 4,
-                "generalPos": 27,
-                "generalPoints": 4.0
-              },
-              {
-                "driverId": 22,
-                "name": "Onmanuel-Btw_09",
-                "pos": 28,
-                "points": 0.0,
-                "time": "",
-                "car": "Giulia GTAm '20",
-                "session": "18:00",
-                "status": "DNF",
-                "category": "Elite",
-                "classPos": 8,
-                "classPoints": 0,
-                "generalPos": 28,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 86,
-                "name": "Aktarus1970",
-                "pos": 29,
-                "points": 0.0,
-                "time": "",
-                "car": "Giulia GTAm '20",
-                "session": "18:00",
-                "status": "DNF",
-                "category": "Rookie",
-                "classPos": 3,
-                "classPoints": 0,
-                "generalPos": 29,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 170,
-                "name": "Fantasmino7794",
-                "pos": 30,
-                "points": 0.0,
-                "time": "",
-                "car": "Giulia GTAm '20",
-                "session": "18:00",
-                "status": "DNF",
-                "category": "Rookie",
-                "classPos": 4,
-                "classPoints": 0,
-                "generalPos": 30,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 32,
-                "name": "ninok_90",
-                "pos": 31,
-                "points": 0.0,
-                "time": "",
-                "car": "Giulia GTAm '20",
-                "session": "18:00",
-                "status": "DNF",
-                "category": "Rookie",
-                "classPos": 5,
-                "classPoints": 0,
-                "generalPos": 31,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 113,
-                "name": "ony89traccia",
-                "pos": 32,
-                "points": 0.0,
-                "time": "",
-                "car": "Giulia GTAm '20",
-                "session": "18:00",
-                "status": "DNF",
-                "category": "Sport",
-                "classPos": 13,
-                "classPoints": 0,
-                "generalPos": 32,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 107,
-                "name": "tony123230",
-                "pos": 33,
-                "points": 0.0,
-                "time": "",
-                "car": "Giulia GTAm '20",
-                "session": "18:00",
-                "status": "DNF",
-                "category": "Sport",
-                "classPos": 14,
-                "classPoints": 0,
-                "generalPos": 33,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 253,
-                "name": "Gualaz",
-                "pos": 34,
-                "points": 0.0,
-                "time": "",
-                "car": "Giulia GTAm '20",
-                "session": "15:00",
-                "status": "DSQ",
-                "category": "Rookie",
-                "classPos": 6,
-                "classPoints": 0,
-                "generalPos": 34,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 262,
-                "name": "D_PICHI",
-                "pos": 35,
-                "points": 0.0,
-                "time": "",
-                "car": "Giulia GTAm '20",
-                "session": "18:00",
-                "status": "DSQ",
-                "category": "Sport",
-                "classPos": 15,
-                "classPoints": 0,
-                "generalPos": 35,
-                "generalPoints": 0.0
-              }
-            ]
-          },
-          {
-            "eventId": 149,
-            "rows": [
-              {
-                "driverId": 2,
-                "name": "forte984riso",
-                "pos": 1,
-                "points": 50.0,
-                "time": "33:20.659",
-                "car": "Corvette C7 Gr.3",
-                "session": "23:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 1,
-                "classPoints": 25,
-                "generalPos": 1,
-                "generalPoints": 50.0
-              },
-              {
-                "driverId": 5,
-                "name": "MaxMossa",
-                "pos": 2,
-                "points": 45.0,
-                "time": "33:20.787",
-                "car": "Corvette C7 Gr.3",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 2,
-                "classPoints": 20,
-                "generalPos": 2,
-                "generalPoints": 45.0
-              },
-              {
-                "driverId": 14,
-                "name": "familydidoschy",
-                "pos": 3,
-                "points": 43.0,
-                "time": "33:24.135",
-                "car": "Corvette C7 Gr.3",
-                "session": "21:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 3,
-                "classPoints": 16,
-                "generalPos": 3,
-                "generalPoints": 43.0
-              },
-              {
-                "driverId": 137,
-                "name": "Izras1990",
-                "pos": 4,
-                "points": 40.0,
-                "time": "33:25.827",
-                "car": "Corvette C7 Gr.3",
-                "session": "21:00",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 1,
-                "classPoints": 25,
-                "generalPos": 4,
-                "generalPoints": 40.0
-              },
-              {
-                "driverId": 3,
-                "name": "SpeedSparco",
-                "pos": 5,
-                "points": 38.0,
-                "time": "33:27.432",
-                "car": "Corvette C7 Gr.3",
-                "session": "23:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 4,
-                "classPoints": 13,
-                "generalPos": 5,
-                "generalPoints": 38.0
-              },
-              {
-                "driverId": 192,
-                "name": "HellBoy8408",
-                "pos": 6,
-                "points": 36.0,
-                "time": "33:28.409",
-                "car": "Corvette C7 Gr.3",
-                "session": "15:00",
-                "status": "FINITO",
-                "category": "Rookie",
-                "classPos": 1,
-                "classPoints": 25,
-                "generalPos": 6,
-                "generalPoints": 36.0
-              },
-              {
-                "driverId": 1,
-                "name": "Spano19",
-                "pos": 7,
-                "points": 34.0,
-                "time": "33:29.425",
-                "car": "Corvette C7 Gr.3",
-                "session": "21:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 5,
-                "classPoints": 11,
-                "generalPos": 7,
-                "generalPoints": 34.0
-              },
-              {
-                "driverId": 4,
-                "name": "Knowhere_7",
-                "pos": 8,
-                "points": 32.0,
-                "time": "33:29.602",
-                "car": "Corvette C7 Gr.3",
-                "session": "23:00",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 2,
-                "classPoints": 20,
-                "generalPos": 8,
-                "generalPoints": 32.0
-              },
-              {
-                "driverId": 21,
-                "name": "gancio-criptico",
-                "pos": 9,
-                "points": 30.0,
-                "time": "33:37.507",
-                "car": "Corvette C7 Gr.3",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 6,
-                "classPoints": 10,
-                "generalPos": 9,
-                "generalPoints": 30.0
-              },
-              {
-                "driverId": 220,
-                "name": "mezzo_tabacco",
-                "pos": 10,
-                "points": 27.0,
-                "time": "33:37.983",
-                "car": "Corvette C7 Gr.3",
-                "session": "23:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 7,
-                "classPoints": 9,
-                "generalPos": 10,
-                "generalPoints": 27.0
-              },
-              {
-                "driverId": 8,
-                "name": "danwolk_68",
-                "pos": 11,
-                "points": 25.0,
-                "time": "33:38.450",
-                "car": "Corvette C7 Gr.3",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 3,
-                "classPoints": 16,
-                "generalPos": 11,
-                "generalPoints": 25.0
-              },
-              {
-                "driverId": 237,
-                "name": "Lisander_73",
-                "pos": 12,
-                "points": 22.0,
-                "time": "33:40.043",
-                "car": "Corvette C7 Gr.3",
-                "session": "15:00",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 1,
-                "classPoints": 25,
-                "generalPos": 12,
-                "generalPoints": 22.0
-              },
-              {
-                "driverId": 6,
-                "name": "Caciotta_95",
-                "pos": 13,
-                "points": 20.0,
-                "time": "33:40.905",
-                "car": "Corvette C7 Gr.3",
-                "session": "21:00 · Stanza 2",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 8,
-                "classPoints": 8,
-                "generalPos": 13,
-                "generalPoints": 20.0
-              },
-              {
-                "driverId": 16,
-                "name": "stoccametuttu",
-                "pos": 14,
-                "points": 18.0,
-                "time": "33:40.991",
-                "car": "Corvette C7 Gr.3",
-                "session": "21:00 · Stanza 2",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 9,
-                "classPoints": 7,
-                "generalPos": 14,
-                "generalPoints": 18.0
-              },
-              {
-                "driverId": 33,
-                "name": "Twitc_Simomazz86",
-                "pos": 15,
-                "points": 16.0,
-                "time": "33:42.460",
-                "car": "Corvette C7 Gr.3",
-                "session": "23:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 10,
-                "classPoints": 6,
-                "generalPos": 15,
-                "generalPoints": 16.0
-              },
-              {
-                "driverId": 29,
-                "name": "MMRT_CERQUI83",
-                "pos": 16,
-                "points": 15.0,
-                "time": "33:42.557",
-                "car": "Corvette C7 Gr.3",
-                "session": "15:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 11,
-                "classPoints": 5,
-                "generalPos": 16,
-                "generalPoints": 15.0
-              },
-              {
-                "driverId": 60,
-                "name": "BelleAbarth-FNX",
-                "pos": 17,
-                "points": 14.0,
-                "time": "33:43.708",
-                "car": "Corvette C7 Gr.3",
-                "session": "15:00",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 2,
-                "classPoints": 20,
-                "generalPos": 17,
-                "generalPoints": 14.0
-              },
-              {
-                "driverId": 12,
-                "name": "JONNYK7",
-                "pos": 18,
-                "points": 13.0,
-                "time": "33:45.641",
-                "car": "Corvette C7 Gr.3",
-                "session": "23:00",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 4,
-                "classPoints": 13,
-                "generalPos": 18,
-                "generalPoints": 13.0
-              },
-              {
-                "driverId": 10,
-                "name": "gallo_opc_2",
-                "pos": 19,
-                "points": 12.0,
-                "time": "33:48.312",
-                "car": "Corvette C7 Gr.3",
-                "session": "15:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 12,
-                "classPoints": 4,
-                "generalPos": 19,
-                "generalPoints": 12.0
-              },
-              {
-                "driverId": 34,
-                "name": "brown_dsc",
-                "pos": 20,
-                "points": 11.0,
-                "time": "33:49.478",
-                "car": "Corvette C7 Gr.3",
-                "session": "23:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 13,
-                "classPoints": 3,
-                "generalPos": 20,
-                "generalPoints": 11.0
-              },
-              {
-                "driverId": 262,
-                "name": "D_PICHI",
-                "pos": 21,
-                "points": 10.0,
-                "time": "33:50.326",
-                "car": "Corvette C7 Gr.3",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 3,
-                "classPoints": 16,
-                "generalPos": 21,
-                "generalPoints": 10.0
-              },
-              {
-                "driverId": 30,
-                "name": "luglio88",
-                "pos": 22,
-                "points": 9.0,
-                "time": "33:52.178",
-                "car": "Corvette C7 Gr.3",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 5,
-                "classPoints": 11,
-                "generalPos": 22,
-                "generalPoints": 9.0
-              },
-              {
-                "driverId": 87,
-                "name": "MikaelDubbio",
-                "pos": 23,
-                "points": 8.0,
-                "time": "33:55.424",
-                "car": "Corvette C7 Gr.3",
-                "session": "23:00",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 6,
-                "classPoints": 10,
-                "generalPos": 23,
-                "generalPoints": 8.0
-              },
-              {
-                "driverId": 35,
-                "name": "sorgialon",
-                "pos": 24,
-                "points": 7.0,
-                "time": "33:55.468",
-                "car": "Corvette C7 Gr.3",
-                "session": "21:00",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 7,
-                "classPoints": 9,
-                "generalPos": 24,
-                "generalPoints": 7.0
-              },
-              {
-                "driverId": 248,
-                "name": "Onofa_Chris05",
-                "pos": 25,
-                "points": 6.0,
-                "time": "33:56.142",
-                "car": "Corvette C7 Gr.3",
-                "session": "15:00",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 4,
-                "classPoints": 13,
-                "generalPos": 25,
-                "generalPoints": 6.0
-              },
-              {
-                "driverId": 247,
-                "name": "raffage1988",
-                "pos": 26,
-                "points": 5.0,
-                "time": "33:56.343",
-                "car": "Corvette C7 Gr.3",
-                "session": "23:00",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 5,
-                "classPoints": 11,
-                "generalPos": 26,
-                "generalPoints": 5.0
-              },
-              {
-                "driverId": 268,
-                "name": "As-uccio9",
-                "pos": 27,
-                "points": 4.0,
-                "time": "33:58.457",
-                "car": "Corvette C7 Gr.3",
-                "session": "21:00",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 6,
-                "classPoints": 10,
-                "generalPos": 27,
-                "generalPoints": 4.0
-              },
-              {
-                "driverId": 11,
-                "name": "a88312alfa",
-                "pos": 28,
-                "points": 3.0,
-                "time": "33:59.087",
-                "car": "Corvette C7 Gr.3",
-                "session": "23:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 14,
-                "classPoints": 2,
-                "generalPos": 28,
-                "generalPoints": 3.0
-              },
-              {
-                "driverId": 131,
-                "name": "marcoalparco",
-                "pos": 29,
-                "points": 2.0,
-                "time": "33:59.151",
-                "car": "Corvette C7 Gr.3",
-                "session": "21:00",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 7,
-                "classPoints": 9,
-                "generalPos": 29,
-                "generalPoints": 2.0
-              },
-              {
-                "driverId": 26,
-                "name": "jnior_billokillo",
-                "pos": 30,
-                "points": 1.0,
-                "time": "34:02.334",
-                "car": "Corvette C7 Gr.3",
-                "session": "21:00 · Stanza 2",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 8,
-                "classPoints": 8,
-                "generalPos": 30,
-                "generalPoints": 1.0
-              },
-              {
-                "driverId": 15,
-                "name": "NICOLACI1966",
-                "pos": 31,
-                "points": 0.0,
-                "time": "34:03.093",
-                "car": "Corvette C7 Gr.3",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 15,
-                "classPoints": 1,
-                "generalPos": 31,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 25,
-                "name": "andrecalimero73",
-                "pos": 32,
-                "points": 0.0,
-                "time": "34:03.746",
-                "car": "Corvette C7 Gr.3",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 9,
-                "classPoints": 7,
-                "generalPos": 32,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 63,
-                "name": "dado1381",
-                "pos": 33,
-                "points": 0.0,
-                "time": "34:07.773",
-                "car": "Corvette C7 Gr.3",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Rookie",
-                "classPos": 2,
-                "classPoints": 20,
-                "generalPos": 33,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 36,
-                "name": "icehands1968_",
-                "pos": 34,
-                "points": 0.0,
-                "time": "34:07.966",
-                "car": "Corvette C7 Gr.3",
-                "session": "15:00",
-                "status": "FINITO",
-                "category": "Rookie",
-                "classPos": 3,
-                "classPoints": 16,
-                "generalPos": 34,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 136,
-                "name": "VanMike91",
-                "pos": 35,
-                "points": 0.0,
-                "time": "34:08.011",
-                "car": "Corvette C7 Gr.3",
-                "session": "15:00",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 10,
-                "classPoints": 6,
-                "generalPos": 35,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 22,
-                "name": "Onmanuel-Btw_09",
-                "pos": 36,
-                "points": 0.0,
-                "time": "34:17.341",
-                "car": "Corvette C7 Gr.3",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 16,
-                "classPoints": 0,
-                "generalPos": 36,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 246,
-                "name": "manuz1109",
-                "pos": 37,
-                "points": 0.0,
-                "time": "34:21.619",
-                "car": "Corvette C7 Gr.3",
-                "session": "15:00",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 8,
-                "classPoints": 8,
-                "generalPos": 37,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 46,
-                "name": "Squilybrio",
-                "pos": 38,
-                "points": 0.0,
-                "time": "34:21.919",
-                "car": "Corvette C7 Gr.3",
-                "session": "21:00 · Stanza 2",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 11,
-                "classPoints": 5,
-                "generalPos": 38,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 234,
-                "name": "tessuto_ancorato",
-                "pos": 39,
-                "points": 0.0,
-                "time": "34:27.473",
-                "car": "Corvette C7 Gr.3",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Rookie",
-                "classPos": 4,
-                "classPoints": 13,
-                "generalPos": 39,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 203,
-                "name": "DOMIX90P",
-                "pos": 40,
-                "points": 0.0,
-                "time": "34:32.730",
-                "car": "Corvette C7 Gr.3",
-                "session": "21:00",
-                "status": "FINITO",
-                "category": "Rookie",
-                "classPos": 5,
-                "classPoints": 11,
-                "generalPos": 40,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 170,
-                "name": "Fantasmino7794",
-                "pos": 41,
-                "points": 0.0,
-                "time": "34:33.779",
-                "car": "Corvette C7 Gr.3",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Rookie",
-                "classPos": 6,
-                "classPoints": 10,
-                "generalPos": 41,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 66,
-                "name": "ICIOmnt",
-                "pos": 42,
-                "points": 0.0,
-                "time": "34:33.878",
-                "car": "Corvette C7 Gr.3",
-                "session": "21:00 · Stanza 2",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 9,
-                "classPoints": 7,
-                "generalPos": 42,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 37,
-                "name": "lamonaca72",
-                "pos": 43,
-                "points": 0.0,
-                "time": "34:35.748",
-                "car": "Corvette C7 Gr.3",
-                "session": "15:00",
-                "status": "FINITO",
-                "category": "Rookie",
-                "classPos": 7,
-                "classPoints": 9,
-                "generalPos": 43,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 86,
-                "name": "Aktarus1970",
-                "pos": 44,
-                "points": 0.0,
-                "time": "34:36.740",
-                "car": "Corvette C7 Gr.3",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Rookie",
-                "classPos": 8,
-                "classPoints": 8,
-                "generalPos": 44,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 43,
-                "name": "Pasky_Alfa",
-                "pos": 45,
-                "points": 0.0,
-                "time": "34:41.740",
-                "car": "Corvette C7 Gr.3",
-                "session": "23:00",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 10,
-                "classPoints": 6,
-                "generalPos": 45,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 20,
-                "name": "Vimdav",
-                "pos": 46,
-                "points": 0.0,
-                "time": "34:42.285",
-                "car": "Corvette C7 Gr.3",
-                "session": "21:00 · Stanza 2",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 12,
-                "classPoints": 4,
-                "generalPos": 46,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 213,
-                "name": "Playaz-136",
-                "pos": 47,
-                "points": 0.0,
-                "time": "34:49.570",
-                "car": "Corvette C7 Gr.3",
-                "session": "21:00 · Stanza 2",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 13,
-                "classPoints": 3,
-                "generalPos": 47,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 142,
-                "name": "premanugito",
-                "pos": 48,
-                "points": 0.0,
-                "time": "34:51.919",
-                "car": "Corvette C7 Gr.3",
-                "session": "15:00",
-                "status": "FINITO",
-                "category": "Rookie",
-                "classPos": 9,
-                "classPoints": 7,
-                "generalPos": 48,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 271,
-                "name": "DandiMT",
-                "pos": 49,
-                "points": 0.0,
-                "time": "34:55.509",
-                "car": "Corvette C7 Gr.3",
-                "session": "21:00",
-                "status": "FINITO",
-                "category": "Rookie",
-                "classPos": 10,
-                "classPoints": 6,
-                "generalPos": 49,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 205,
-                "name": "kakovts",
-                "pos": 50,
-                "points": 0.0,
-                "time": "34:55.603",
-                "car": "Corvette C7 Gr.3",
-                "session": "23:00",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 14,
-                "classPoints": 2,
-                "generalPos": 50,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 179,
-                "name": "Ivlaisdead",
-                "pos": 51,
-                "points": 0.0,
-                "time": "34:55.747",
-                "car": "Corvette C7 Gr.3",
-                "session": "23:00",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 15,
-                "classPoints": 1,
-                "generalPos": 51,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 74,
-                "name": "Dom_78_furious",
-                "pos": 52,
-                "points": 0.0,
-                "time": "35:06.725",
-                "car": "Corvette C7 Gr.3",
-                "session": "21:00 · Stanza 2",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 11,
-                "classPoints": 5,
-                "generalPos": 52,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 225,
-                "name": "freddo94",
-                "pos": 53,
-                "points": 0.0,
-                "time": "35:07.053",
-                "car": "Corvette C7 Gr.3",
-                "session": "15:00",
-                "status": "FINITO",
-                "category": "Rookie",
-                "classPos": 11,
-                "classPoints": 5,
-                "generalPos": 53,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 80,
-                "name": "danilomarika89",
-                "pos": 54,
-                "points": 0.0,
-                "time": "35:15.237",
-                "car": "Corvette C7 Gr.3",
-                "session": "21:00 · Stanza 2",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 12,
-                "classPoints": 4,
-                "generalPos": 54,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 257,
-                "name": "il_fabiet",
-                "pos": 55,
-                "points": 0.0,
-                "time": "",
-                "car": "Corvette C7 Gr.3",
-                "session": "18:00",
-                "status": "1giro",
-                "category": "Rookie",
-                "classPos": 12,
-                "classPoints": 4,
-                "generalPos": 55,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 250,
-                "name": "J_F_Walker",
-                "pos": 56,
-                "points": 0.0,
-                "time": "",
-                "car": "Corvette C7 Gr.3",
-                "session": "15:00",
-                "status": "DNF",
-                "category": "Rookie",
-                "classPos": 13,
-                "classPoints": 0,
-                "generalPos": 56,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 38,
-                "name": "giorobert",
-                "pos": 57,
-                "points": 0.0,
-                "time": "",
-                "car": "Corvette C7 Gr.3",
-                "session": "18:00",
-                "status": "DNF",
-                "category": "Pro",
-                "classPos": 16,
-                "classPoints": 0,
-                "generalPos": 57,
-                "generalPoints": 0.0
-              }
-            ]
-          },
-          {
-            "eventId": 150,
-            "rows": [
-              {
-                "driverId": 6,
-                "name": "Caciotta_95",
-                "pos": 1,
-                "points": 50.0,
-                "time": "27:16.073",
-                "car": "Viper Gr.4",
-                "session": "21:00 · Stanza 2",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 1,
-                "classPoints": 25,
-                "generalPos": 1,
-                "generalPoints": 50.0
-              },
-              {
-                "driverId": 247,
-                "name": "raffage1988",
-                "pos": 2,
-                "points": 45.0,
-                "time": "27:22.635",
-                "car": "Viper Gr.4",
-                "session": "23:00",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 1,
-                "classPoints": 25,
-                "generalPos": 2,
-                "generalPoints": 45.0
-              },
-              {
-                "driverId": 262,
-                "name": "D_PICHI",
-                "pos": 3,
-                "points": 43.0,
-                "time": "27:23.581",
-                "car": "Viper Gr.4",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 2,
-                "classPoints": 20,
-                "generalPos": 3,
-                "generalPoints": 43.0
-              },
-              {
-                "driverId": 9,
-                "name": "AT29Andrea",
-                "pos": 4,
-                "points": 40.0,
-                "time": "27:25.002",
-                "car": "Viper Gr.4",
-                "session": "15:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 2,
-                "classPoints": 20,
-                "generalPos": 4,
-                "generalPoints": 40.0
-              },
-              {
-                "driverId": 137,
-                "name": "Izras1990",
-                "pos": 5,
-                "points": 38.0,
-                "time": "27:25.308",
-                "car": "Viper Gr.4",
-                "session": "23:00",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 1,
-                "classPoints": 25,
-                "generalPos": 5,
-                "generalPoints": 38.0
-              },
-              {
-                "driverId": 268,
-                "name": "As-uccio9",
-                "pos": 6,
-                "points": 36.0,
-                "time": "27:26.602",
-                "car": "Viper Gr.4",
-                "session": "21:00",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 3,
-                "classPoints": 16,
-                "generalPos": 6,
-                "generalPoints": 36.0
-              },
-              {
-                "driverId": 8,
-                "name": "danwolk_68",
-                "pos": 7,
-                "points": 34.0,
-                "time": "27:28.883",
-                "car": "Viper Gr.4",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 2,
-                "classPoints": 20,
-                "generalPos": 7,
-                "generalPoints": 34.0
-              },
-              {
-                "driverId": 259,
-                "name": "Mattiz92_14",
-                "pos": 8,
-                "points": 32.0,
-                "time": "27:29.582",
-                "car": "Viper Gr.4",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 4,
-                "classPoints": 13,
-                "generalPos": 8,
-                "generalPoints": 32.0
-              },
-              {
-                "driverId": 246,
-                "name": "manuz1109",
-                "pos": 9,
-                "points": 30.0,
-                "time": "27:32.760",
-                "car": "Viper Gr.4",
-                "session": "15:00",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 5,
-                "classPoints": 11,
-                "generalPos": 9,
-                "generalPoints": 30.0
-              },
-              {
-                "driverId": 14,
-                "name": "familydidoschy",
-                "pos": 10,
-                "points": 27.0,
-                "time": "27:35.539",
-                "car": "Viper Gr.4",
-                "session": "23:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 3,
-                "classPoints": 16,
-                "generalPos": 10,
-                "generalPoints": 27.0
-              },
-              {
-                "driverId": 1,
-                "name": "Spano19",
-                "pos": 11,
-                "points": 25.0,
-                "time": "27:36.480",
-                "car": "Viper Gr.4",
-                "session": "21:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 4,
-                "classPoints": 13,
-                "generalPos": 11,
-                "generalPoints": 25.0
-              },
-              {
-                "driverId": 248,
-                "name": "Onofa_Chris05",
-                "pos": 12,
-                "points": 22.0,
-                "time": "27:37.141",
-                "car": "Viper Gr.4",
-                "session": "15:00",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 6,
-                "classPoints": 10,
-                "generalPos": 12,
-                "generalPoints": 22.0
-              },
-              {
-                "driverId": 51,
-                "name": "Tommy_2107_TS",
-                "pos": 13,
-                "points": 20.0,
-                "time": "27:38.636",
-                "car": "Viper Gr.4",
-                "session": "21:00 · Stanza 2",
-                "status": "FINITO",
-                "category": "Rookie",
-                "classPos": 1,
-                "classPoints": 25,
-                "generalPos": 13,
-                "generalPoints": 20.0
-              },
-              {
-                "driverId": 179,
-                "name": "Ivlaisdead",
-                "pos": 14,
-                "points": 18.0,
-                "time": "27:44.402",
-                "car": "Viper Gr.4",
-                "session": "23:00",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 3,
-                "classPoints": 16,
-                "generalPos": 14,
-                "generalPoints": 18.0
-              },
-              {
-                "driverId": 32,
-                "name": "ninok_90",
-                "pos": 15,
-                "points": 16.0,
-                "time": "27:44.633",
-                "car": "Viper Gr.4",
-                "session": "21:00",
-                "status": "FINITO",
-                "category": "Rookie",
-                "classPos": 2,
-                "classPoints": 20,
-                "generalPos": 15,
-                "generalPoints": 16.0
-              },
-              {
-                "driverId": 237,
-                "name": "Lisander_73",
-                "pos": 16,
-                "points": 15.0,
-                "time": "27:44.665",
-                "car": "Viper Gr.4",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 7,
-                "classPoints": 9,
-                "generalPos": 16,
-                "generalPoints": 15.0
-              },
-              {
-                "driverId": 10,
-                "name": "gallo_opc_2",
-                "pos": 17,
-                "points": 14.0,
-                "time": "27:46.825",
-                "car": "Viper Gr.4",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 5,
-                "classPoints": 11,
-                "generalPos": 17,
-                "generalPoints": 14.0
-              },
-              {
-                "driverId": 264,
-                "name": "Ciano_harley",
-                "pos": 18,
-                "points": 13.0,
-                "time": "27:47.525",
-                "car": "Viper Gr.4",
-                "session": "23:00",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 8,
-                "classPoints": 8,
-                "generalPos": 18,
-                "generalPoints": 13.0
-              },
-              {
-                "driverId": 15,
-                "name": "NICOLACI1966",
-                "pos": 19,
-                "points": 12.0,
-                "time": "27:48.301",
-                "car": "Viper Gr.4",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 6,
-                "classPoints": 10,
-                "generalPos": 19,
-                "generalPoints": 12.0
-              },
-              {
-                "driverId": 218,
-                "name": "barbablu_28",
-                "pos": 20,
-                "points": 11.0,
-                "time": "27:50.438",
-                "car": "Viper Gr.4",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Rookie",
-                "classPos": 3,
-                "classPoints": 16,
-                "generalPos": 20,
-                "generalPoints": 11.0
-              },
-              {
-                "driverId": 33,
-                "name": "Twitc_Simomazz86",
-                "pos": 21,
-                "points": 10.0,
-                "time": "27:51.824",
-                "car": "Viper Gr.4",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 7,
-                "classPoints": 9,
-                "generalPos": 21,
-                "generalPoints": 10.0
-              },
-              {
-                "driverId": 21,
-                "name": "gancio-criptico",
-                "pos": 22,
-                "points": 9.0,
-                "time": "27:54.441",
-                "car": "Viper Gr.4",
-                "session": "21:00 · Stanza 2",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 8,
-                "classPoints": 8,
-                "generalPos": 22,
-                "generalPoints": 9.0
-              },
-              {
-                "driverId": 16,
-                "name": "stoccametuttu",
-                "pos": 23,
-                "points": 8.0,
-                "time": "27:55.159",
-                "car": "Viper Gr.4",
-                "session": "21:00 · Stanza 2",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 9,
-                "classPoints": 7,
-                "generalPos": 23,
-                "generalPoints": 8.0
-              },
-              {
-                "driverId": 239,
-                "name": "IGiangy_",
-                "pos": 24,
-                "points": 7.0,
-                "time": "27:57.817",
-                "car": "Viper Gr.4",
-                "session": "23:00",
-                "status": "FINITO",
-                "category": "Rookie",
-                "classPos": 4,
-                "classPoints": 13,
-                "generalPos": 24,
-                "generalPoints": 7.0
-              },
-              {
-                "driverId": 29,
-                "name": "MMRT_CERQUI83",
-                "pos": 25,
-                "points": 6.0,
-                "time": "27:58.339",
-                "car": "Viper Gr.4",
-                "session": "15:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 10,
-                "classPoints": 6,
-                "generalPos": 25,
-                "generalPoints": 6.0
-              },
-              {
-                "driverId": 234,
-                "name": "tessuto_ancorato",
-                "pos": 26,
-                "points": 5.0,
-                "time": "27:58.923",
-                "car": "Viper Gr.4",
-                "session": "21:00",
-                "status": "FINITO",
-                "category": "Rookie",
-                "classPos": 5,
-                "classPoints": 11,
-                "generalPos": 26,
-                "generalPoints": 5.0
-              },
-              {
-                "driverId": 272,
-                "name": "Paulus-Primo",
-                "pos": 27,
-                "points": 4.0,
-                "time": "27:59.689",
-                "car": "Viper Gr.4",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Rookie",
-                "classPos": 6,
-                "classPoints": 10,
-                "generalPos": 27,
-                "generalPoints": 4.0
-              },
-              {
-                "driverId": 43,
-                "name": "Pasky_Alfa",
-                "pos": 28,
-                "points": 3.0,
-                "time": "28:01.357",
-                "car": "Viper Gr.4",
-                "session": "23:00",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 9,
-                "classPoints": 7,
-                "generalPos": 28,
-                "generalPoints": 3.0
-              },
-              {
-                "driverId": 11,
-                "name": "a88312alfa",
-                "pos": 29,
-                "points": 2.0,
-                "time": "28:01.934",
-                "car": "Viper Gr.4",
-                "session": "23:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 11,
-                "classPoints": 5,
-                "generalPos": 29,
-                "generalPoints": 2.0
-              },
-              {
-                "driverId": 205,
-                "name": "kakovts",
-                "pos": 30,
-                "points": 1.0,
-                "time": "28:03.281",
-                "car": "Viper Gr.4",
-                "session": "23:00",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 4,
-                "classPoints": 13,
-                "generalPos": 30,
-                "generalPoints": 1.0
-              },
-              {
-                "driverId": 22,
-                "name": "Onmanuel-Btw_09",
-                "pos": 31,
-                "points": 0.0,
-                "time": "28:04.605",
-                "car": "Viper Gr.4",
-                "session": "15:00",
-                "status": "FINITO",
-                "category": "Elite",
-                "classPos": 12,
-                "classPoints": 4,
-                "generalPos": 31,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 136,
-                "name": "VanMike91",
-                "pos": 32,
-                "points": 0.0,
-                "time": "28:05.237",
-                "car": "Viper Gr.4",
-                "session": "15:00",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 5,
-                "classPoints": 11,
-                "generalPos": 32,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 170,
-                "name": "Fantasmino7794",
-                "pos": 33,
-                "points": 0.0,
-                "time": "28:07.193",
-                "car": "Viper Gr.4",
-                "session": "15:00",
-                "status": "FINITO",
-                "category": "Rookie",
-                "classPos": 7,
-                "classPoints": 9,
-                "generalPos": 33,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 131,
-                "name": "marcoalparco",
-                "pos": 34,
-                "points": 0.0,
-                "time": "28:10.039",
-                "car": "Viper Gr.4",
-                "session": "21:00",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 10,
-                "classPoints": 6,
-                "generalPos": 34,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 86,
-                "name": "Aktarus1970",
-                "pos": 35,
-                "points": 0.0,
-                "time": "28:10.293",
-                "car": "Viper Gr.4",
-                "session": "21:00",
-                "status": "FINITO",
-                "category": "Rookie",
-                "classPos": 8,
-                "classPoints": 8,
-                "generalPos": 35,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 46,
-                "name": "Squilybrio",
-                "pos": 36,
-                "points": 0.0,
-                "time": "28:14.659",
-                "car": "Viper Gr.4",
-                "session": "21:00 · Stanza 2",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 6,
-                "classPoints": 10,
-                "generalPos": 36,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 253,
-                "name": "Gualaz",
-                "pos": 37,
-                "points": 0.0,
-                "time": "28:19.366",
-                "car": "Viper Gr.4",
-                "session": "15:00",
-                "status": "FINITO",
-                "category": "Rookie",
-                "classPos": 9,
-                "classPoints": 7,
-                "generalPos": 37,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 225,
-                "name": "freddo94",
-                "pos": 38,
-                "points": 0.0,
-                "time": "28:20.659",
-                "car": "Viper Gr.4",
-                "session": "15:00",
-                "status": "FINITO",
-                "category": "Rookie",
-                "classPos": 10,
-                "classPoints": 6,
-                "generalPos": 38,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 66,
-                "name": "ICIOmnt",
-                "pos": 39,
-                "points": 0.0,
-                "time": "28:26.890",
-                "car": "Viper Gr.4",
-                "session": "21:00 · Stanza 2",
-                "status": "FINITO",
-                "category": "Sport",
-                "classPos": 11,
-                "classPoints": 5,
-                "generalPos": 39,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 30,
-                "name": "luglio88",
-                "pos": 40,
-                "points": 0.0,
-                "time": "28:31.150",
-                "car": "Viper Gr.4",
-                "session": "18:00",
-                "status": "FINITO",
-                "category": "Pro",
-                "classPos": 7,
-                "classPoints": 9,
-                "generalPos": 40,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 142,
-                "name": "premanugito",
-                "pos": 41,
-                "points": 0.0,
-                "time": "",
-                "car": "Viper Gr.4",
-                "session": "15:00",
-                "status": "1giro",
-                "category": "Rookie",
-                "classPos": 11,
-                "classPoints": 5,
-                "generalPos": 41,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 260,
-                "name": "Super-Simo77",
-                "pos": 42,
-                "points": 0.0,
-                "time": "",
-                "car": "Viper Gr.4",
-                "session": "15:00",
-                "status": "1giro",
-                "category": "Rookie",
-                "classPos": 12,
-                "classPoints": 4,
-                "generalPos": 42,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 213,
-                "name": "Playaz-136",
-                "pos": 43,
-                "points": 0.0,
-                "time": "",
-                "car": "Viper Gr.4",
-                "session": "21:00",
-                "status": "1giro",
-                "category": "Pro",
-                "classPos": 8,
-                "classPoints": 8,
-                "generalPos": 43,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 26,
-                "name": "jnior_billokillo",
-                "pos": 44,
-                "points": 0.0,
-                "time": "",
-                "car": "Viper Gr.4",
-                "session": "21:00 · Stanza 2",
-                "status": "1giro",
-                "category": "Pro",
-                "classPos": 9,
-                "classPoints": 7,
-                "generalPos": 44,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 146,
-                "name": "lucap1969",
-                "pos": 45,
-                "points": 0.0,
-                "time": "",
-                "car": "Viper Gr.4",
-                "session": "23:00",
-                "status": "1giro",
-                "category": "Rookie",
-                "classPos": 13,
-                "classPoints": 3,
-                "generalPos": 45,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 107,
-                "name": "tony123230",
-                "pos": 46,
-                "points": 0.0,
-                "time": "",
-                "car": "Viper Gr.4",
-                "session": "18:00",
-                "status": "12giri",
-                "category": "Sport",
-                "classPos": 12,
-                "classPoints": 4,
-                "generalPos": 46,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 5,
-                "name": "MaxMossa",
-                "pos": 47,
-                "points": 0.0,
-                "time": "",
-                "car": "Viper Gr.4",
-                "session": "15:00",
-                "status": "DNF",
-                "category": "Elite",
-                "classPos": 13,
-                "classPoints": 0,
-                "generalPos": 47,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 80,
-                "name": "danilomarika89",
-                "pos": 48,
-                "points": 0.0,
-                "time": "",
-                "car": "Viper Gr.4",
-                "session": "21:00 · Stanza 2",
-                "status": "DNF",
-                "category": "Sport",
-                "classPos": 13,
-                "classPoints": 0,
-                "generalPos": 48,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 74,
-                "name": "Dom_78_furious",
-                "pos": 49,
-                "points": 0.0,
-                "time": "",
-                "car": "Viper Gr.4",
-                "session": "21:00 · Stanza 2",
-                "status": "DNF",
-                "category": "Sport",
-                "classPos": 14,
-                "classPoints": 0,
-                "generalPos": 49,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 220,
-                "name": "mezzo_tabacco",
-                "pos": 50,
-                "points": 0.0,
-                "time": "",
-                "car": "Viper Gr.4",
-                "session": "23:00",
-                "status": "DNF",
-                "category": "Elite",
-                "classPos": 14,
-                "classPoints": 0,
-                "generalPos": 50,
-                "generalPoints": 0.0
-              },
-              {
-                "driverId": 263,
-                "name": "sibilo_eterno",
-                "pos": 51,
-                "points": 0.0,
-                "time": "",
-                "car": "Viper Gr.4",
-                "session": "21:00",
-                "status": "DSQ",
-                "category": "Sport",
-                "classPos": 15,
-                "classPoints": 0,
-                "generalPos": 51,
-                "generalPoints": 0.0
-              }
-            ]
-          }
-        ],
-        "startsOn": "2026-12-21",
-        "closed": false,
-        "name": "RDA Torneo di Natale",
-        "transitions": []
-      },
-      "19": {
-        "mode": "official",
-        "standings": {
-          "Elite": [],
-          "Pro": [],
-          "Sport": [],
-          "Rookie": []
-        },
-        "races": [],
-        "startsOn": "2027-01-09",
-        "closed": false,
-        "name": "RDA Endurance GT3 Championship 2027 Edition",
-        "transitions": []
-      },
-      "20": {
-        "mode": "official",
-        "standings": {
-          "Elite": [],
-          "Pro": [],
-          "Sport": [],
-          "Rookie": []
-        },
-        "races": [],
-        "startsOn": "2027-01-11",
-        "closed": false,
-        "name": "RDA Gruppo C Championship",
-        "transitions": []
-      },
-      "21": {
-        "mode": "official",
-        "standings": {
-          "Elite": [],
-          "Pro": [],
-          "Sport": [],
-          "Rookie": []
-        },
-        "races": [],
-        "startsOn": "2027-01-14",
-        "closed": false,
-        "name": "RDA  BMW M2 CS Racing Cup Italy 2027",
-        "transitions": []
-      },
-      "22": {
-        "mode": "official",
-        "standings": {
-          "Elite": [],
-          "Pro": [],
-          "Sport": [],
-          "Rookie": []
-        },
-        "races": [],
-        "startsOn": "2027-01-12",
-        "closed": false,
-        "name": "RDA Casual Clothing Championship 2027",
-        "transitions": []
-      }
-    }
+    "championships": {}
   },
   "raceNewsEdition": {
     "eventId": "150",
