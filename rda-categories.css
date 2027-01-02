@@ -23,3 +23,9 @@
 .rda-my-categories p{display:flex;justify-content:space-between;gap:12px;font-size:.85em;border-top:1px solid #29445a;padding-top:10px}
 .rda-my-categories p strong{overflow-wrap:anywhere;min-width:0}
 .rda-my-categories p span{color:#8cedf2;white-space:nowrap}
+
+/* Approved compact chamfered chrome plaque; category hue comes from the frozen membership. */
+.rda-category-plate{isolation:isolate;border:0;border-radius:0;padding:12px 8px 13px;gap:7px;clip-path:polygon(10% 0,100% 0,100% 78%,90% 100%,0 100%,0 22%);background:linear-gradient(140deg,#f1f3f8,#909cac 26%,#dce4ef 47%,#6a7c92 64%,var(--category-accent) 94%);box-shadow:none}
+.rda-category-plate::before{content:"";position:absolute;inset:3px;z-index:-1;clip-path:polygon(10% 0,100% 0,100% 78%,90% 100%,0 100%,0 22%);background:linear-gradient(140deg,#26394c,#081323 54%,#263349)}
+.rda-category-label{font-size:8px;letter-spacing:2px}
+.rda-category-name{font-size:clamp(20px,5.1vw,29px);text-transform:none;letter-spacing:1px}
